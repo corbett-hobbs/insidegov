@@ -1,53 +1,5 @@
 {
   "checks": {
-    "15eb140927be959405a9": {
-      "at": "2026-11-27T08:06:54.891Z",
-      "keep": [
-        "https://thehill.com/homenews/administration/6244608-trump-revised-gdp-data-probe/",
-        "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
-        "https://nypost.com/2026/11/26/us-news/president-trump-calls-for-probe-into-why-economic-growth-figures-revised-up-so-sharply-after-election-alleges-purposeful-error/",
-        "https://www.foxbusiness.com/politics/trump-demands-probe-pre-election-gdp-data-revision",
-        "https://www.theguardian.com/us-news/2026/nov/26/trump-fake-economic-figures-midterms",
-        "https://www.washingtonexaminer.com/news/white-house/4816296/trump-investigation-commerce-department-gdp-figures/",
-        "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-        "https://www.newsweek.com/trump-calls-gdp-fake-his-white-house-called-it-a-surge-in-october-12772108",
-        "https://www.huffpost.com/entry/trump-probe-gdp-data-midterms_n_6b08d6efe4b01d8bd1dbcce0"
-      ],
-      "reason": "Most outlets reported Trump's demand for an investigation into the revised Q3 GDP data; headlines 1 and 2 covered the GDP revision itself, a different development, so they are excluded.",
-      "chart": ""
-    },
-    "0a8cf0197461803001d4": {
-      "at": "2026-11-27T08:06:54.891Z",
-      "keep": [
-        "https://www.huffpost.com/entry/trump-tariffs_n_6b06e042e4b03d2283613751",
-        "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
-      ],
-      "reason": "Headlines 2 and 4 both report the U.S. government's plan to raise tariffs, the most-reported current development; the others are a Democratic challenge, a different Huang story, or analysis.",
-      "chart": ""
-    },
-    "6ba9ce37d3d2ea7a33f1": {
-      "at": "2026-11-27T08:06:54.891Z",
-      "keep": [
-        "https://www.foxbusiness.com/economy/october-2026-pce-inflation",
-        "https://thehill.com/business/6239346-october-pce-inflation-data/",
-        "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-        "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation"
-      ],
-      "reason": "Four outlets report the same Nov. 25 release of October U.S. inflation (3.8%, PCE gauge); this is a PCE figure rather than the CPI measured by the chart, so the link is approximate.",
-      "chart": ""
-    },
-    "95ff4aa42304a4603029": {
-      "at": "2026-11-27T08:06:54.891Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments: a CNBC analysis of how tariff moves favor India, and a Bloomberg report on trade deal talks, so no single development is shared by multiple outlets.",
-      "chart": ""
-    },
-    "22503dcfa7ce2f1c8672": {
-      "at": "2026-11-27T08:06:54.891Z",
-      "keep": [],
-      "reason": "Headlines cover an Illinois governor's opt-out from a state-level education tax credit (state news) and a UK tax-cut opinion/analysis piece (foreign), so no qualifying national U.S. development and no chart measures them.",
-      "chart": ""
-    },
     "f87f3423b630b720734d": {
       "at": "2026-11-27T18:08:16.204Z",
       "keep": [
@@ -176,15 +128,15 @@
       "keep": [],
       "reason": "No single U.S. development is reported by several outlets: the Chinese chip rally is foreign, the S&P correction and \"Americans have more riding\" pieces are analysis, and the Nasdaq best-week item is one outlet's duplicate; no chart measures stock prices.",
       "chart": ""
+    },
+    "7bd1be5ecd111173acb8": {
+      "at": "2026-11-29T08:37:46.453Z",
+      "keep": [],
+      "reason": "Headlines cover three separate individual cases (a lottery winner's ICE detention, a DHS-California dispute, and an ICE agent's prosecution), none shared by most outlets or of clear national significance, and none is measured by the border encounters or ICE removals charts.",
+      "chart": ""
     }
   },
   "dispatched": {
-    "indicators-freshness.yml": {
-      "release": "https://thehill.com/homenews/administration/6244608-trump-revised-gdp-data-probe/",
-      "since": "2026-11-27T08:06:54.891Z",
-      "at": "2026-11-27T08:06:54.891Z",
-      "count": 1
-    },
     "energy-freshness.yml": {
       "release": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
       "since": "2026-11-27T18:08:16.204Z",
