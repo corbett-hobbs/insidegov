@@ -1,18 +1,32 @@
 {
-  "asOf": "2026-11-25",
+  "asOf": "2026-11-29",
   "stories": [
+    {
+      "id": "enforcement-2026-11-28",
+      "date": "2026-11-28",
+      "topic": "Immigration enforcement",
+      "headlines": [
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "ICE agent Gregory Morgan faces 6 years in prison in case that could open ‘floodgates’ for prosecutions, lawyers warn",
+          "url": "https://nypost.com/2026/11/29/us-news/ice-agent-gregory-morgan-faces-six-years-in-prison-in-case-that-could-open-floodgates-for-prosecutions-lawyers-warn/"
+        },
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "ICE agent faces six years in prison in case that could open 'floodgates' for prosecutions, lawyers warn",
+          "url": "https://www.foxnews.com/politics/ice-agent-faces-six-years-prison-case-could-open-floodgates-prosecutions-lawyers-warn"
+        }
+      ]
+    },
     {
       "id": "asylum_status-2026-11-25",
       "date": "2026-11-25",
       "topic": "Asylum and legal status",
       "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "Judge Blocks Trump's Second Attempt To Strip Birthright Citizenship",
-          "url": "https://www.huffpost.com/entry/trump-birthright-citizenship_n_6b0740c4e4b01d8bd1db4758"
-        },
         {
           "outletId": "thehill",
           "outlet": "The Hill",
@@ -34,6 +48,13 @@
       "date": "2026-11-25",
       "topic": "Immigration court rulings",
       "headlines": [
+        {
+          "outletId": "huffpost",
+          "outlet": "HuffPost",
+          "lean": "Left",
+          "title": "Judge Blocks Trump's Second Attempt To Strip Birthright Citizenship",
+          "url": "https://www.huffpost.com/entry/trump-birthright-citizenship_n_6b0740c4e4b01d8bd1db4758"
+        },
         {
           "outletId": "newsweek",
           "outlet": "Newsweek",
@@ -97,27 +118,6 @@
           "lean": "Lean Right",
           "title": "Kilmar Abrego Garcia to leave US immediately for Spain",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4814596/kilmar-abrego-garcia-leave-us-spain/"
-        }
-      ]
-    },
-    {
-      "id": "enforcement-2026-11-20",
-      "date": "2026-11-20",
-      "topic": "Immigration enforcement",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Federal judge denies request to release man shot by immigration agents in New York",
-          "url": "https://www.theguardian.com/us-news/2026/nov/21/new-york-judge-ice-shooting-immigration"
-        },
-        {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "Federal judge denies a request to release man shot by immigration agents in New York",
-          "url": "https://abcnews.com/US/wireStory/federal-judge-denies-request-release-man-shot-immigration-138336454"
         }
       ]
     },
