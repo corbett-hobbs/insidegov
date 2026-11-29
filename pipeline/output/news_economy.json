@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-28",
   "stories": [
     {
       "id": "markets-2026-11-27",
@@ -14,18 +14,18 @@
           "url": "https://apnews.com/article/stock-markets-tariffs-ai-profits-energy-c7ef10c1dbc5fa09668bd4fe0729c613?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         },
         {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Tech stocks finish Thanksgiving week on high note after rocky stint",
-          "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4816683/tech-stocks-finish-thanksgiving-week-high-note/"
-        },
-        {
           "outletId": "nypost",
           "outlet": "New York Post",
           "lean": "Right",
           "title": "Nasdaq marks best week in 7 months as tech stocks rebound",
           "url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/"
+        },
+        {
+          "outletId": "breitbart",
+          "outlet": "Breitbart",
+          "lean": "Right",
+          "title": "Stocks Surge Higher, Dow Up Nearly 600, Nasdaq Jumps 2.3%",
+          "url": "https://www.breitbart.com/economy/2026/11/27/stocks-surge-higher/"
         }
       ]
     },
@@ -94,11 +94,18 @@
           "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation"
         },
         {
-          "outletId": "breitbart",
-          "outlet": "Breitbart",
-          "lean": "Right",
-          "title": "U.S. Inflation Slowed in October, but Core Prices Kept Rising",
-          "url": "https://www.breitbart.com/economy/2026/11/25/u-s-inflation-slowed-in-october-but-core-prices-kept-rising/"
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Fed's preferred inflation metric rose in October as final 2026 rate meeting nears",
+          "url": "https://thehill.com/business/6239346-october-pce-inflation-data/"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Fed's favored inflation gauge rose in October ahead of expected Fed rate hike next month",
+          "url": "https://www.foxbusiness.com/economy/october-2026-pce-inflation"
         }
       ]
     },
