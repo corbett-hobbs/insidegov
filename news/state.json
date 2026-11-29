@@ -1,41 +1,5 @@
 {
   "checks": {
-    "f87f3423b630b720734d": {
-      "at": "2026-11-27T18:08:16.204Z",
-      "keep": [
-        "https://thehill.com/homenews/administration/6244608-trump-revised-gdp-data-probe/",
-        "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
-        "https://nypost.com/2026/11/26/us-news/president-trump-calls-for-probe-into-why-economic-growth-figures-revised-up-so-sharply-after-election-alleges-purposeful-error/",
-        "https://www.foxbusiness.com/politics/trump-demands-probe-pre-election-gdp-data-revision",
-        "https://www.washingtonexaminer.com/news/white-house/4816296/trump-investigation-commerce-department-gdp-figures/",
-        "https://www.huffpost.com/entry/trump-probe-gdp-data-midterms_n_6b08d6efe4b01d8bd1dbcce0",
-        "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
-      ],
-      "reason": "Most outlets reported Trump's demand for a probe into the revised pre-midterm GDP data, which is central to the quarterly GDP chart; the Q3 growth release itself was covered by only two outlets, and the Guardian newsletter and The Hill \"what to know\" piece were left out.",
-      "chart": ""
-    },
-    "a7e029bb7af5f4d6939d": {
-      "at": "2026-11-27T18:08:16.204Z",
-      "keep": [],
-      "reason": "Headline 1 reports a plan to hike tariffs, headline 2 covers threats pressuring partners to sign trade deals, and headline 3 is analysis, so no single development is clearly shared by the qualifying headlines.",
-      "chart": ""
-    },
-    "5aa06faf29d14c8f395f": {
-      "at": "2026-11-27T18:08:16.204Z",
-      "keep": [],
-      "reason": "Headlines come from only two outlets, each repeating one story; none is a single development reported by several outlets, and the WSJ oil-price and OPEC pieces are daily market or analysis coverage.",
-      "chart": ""
-    },
-    "01479c1b50205b1ff793": {
-      "at": "2026-11-27T18:08:16.204Z",
-      "keep": [
-        "https://www.foxbusiness.com/economy/october-2026-pce-inflation",
-        "https://thehill.com/business/6239346-october-pce-inflation-data/",
-        "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
-      ],
-      "reason": "Three outlets report the same new official figure: the Fed's preferred inflation gauge (PCE) rose in October. It is a related but different measure from the CPI chart, so this is a close match. Other headlines cover consumer confidence, a market sell-off, or non-U.S. inflation.",
-      "chart": ""
-    },
     "f0b670a2593b2dcdc9fd": {
       "at": "2026-11-28T01:52:55.408Z",
       "keep": [],
@@ -145,6 +109,12 @@
       "at": "2026-11-29T17:40:38.330Z",
       "keep": [],
       "reason": "Headlines cover Black Friday shopping and retailer pricing, not a new national inflation development or official CPI release.",
+      "chart": ""
+    },
+    "b71b016409016fbadc24": {
+      "at": "2026-11-29T23:58:35.711Z",
+      "keep": [],
+      "reason": "The headlines cover an OPEC+ meeting on output review and 2027 targets, a foreign development with no U.S. policy angle, and none of the candidate charts directly measures OPEC decisions.",
       "chart": ""
     }
   },
