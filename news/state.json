@@ -1,91 +1,5 @@
 {
   "checks": {
-    "34294b14f86db981244b": {
-      "at": "2026-11-26T23:43:15.416Z",
-      "keep": [
-        "https://www.huffpost.com/entry/trump-tariffs-subsidized-production_n_6b06b4b1e4b01a3571b9445d",
-        "https://www.wsj.com/logistics-report/china-and-other-countries-face-higher-u-s-tariffs-over-industrial-subsidies-399e2747?mod=pls_whats_news_us_business_f",
-        "https://www.axios.com/2026/11/25/trump-tariffs-china",
-        "https://www.nbcnews.com/business/economy/trump-country-specific-tariffs-excess-capacity-rcna611087",
-        "https://thehill.com/homenews/administration/6242105-trump-administration-new-tariffs-china-european-union/",
-        "https://www.foxbusiness.com/fox-news-global-economy/trump-admin-raise-tariffs-china-eu-other-trading-partners",
-        "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
-        "https://www.cbsnews.com/news/trump-administration-tariffs-14-trading-partners/",
-        "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss"
-      ],
-      "reason": "Headlines 1-9 all report the same U.S. government action: proposed new tariffs on China, the EU and other partners over subsidized production; headline 10 covers foreign reactions instead, so it is left out.",
-      "chart": ""
-    },
-    "f338919505f270c5b1e8": {
-      "at": "2026-11-26T23:43:15.416Z",
-      "keep": [],
-      "reason": "All headlines concern Nvidia's CEO reinstatement and related probes, not a U.S. trade deal, talks, or restriction; neither the trade balance nor tariffs chart measures this story.",
-      "chart": ""
-    },
-    "4ba66efd68f2b3b7a5aa": {
-      "at": "2026-11-26T23:43:15.416Z",
-      "keep": [
-        "https://www.washingtonexaminer.com/news/white-house/4814966/new-trump-administration-tariffs-china-eu/"
-      ],
-      "reason": "Only the Washington Examiner headline clearly reports the new tariffs announcement; HuffPost's vague \"plans to hike\" and CNBC's \"threats\" are unclear matches, and the BBC piece is analysis.",
-      "chart": ""
-    },
-    "629d25ac5659deaf62d8": {
-      "at": "2026-11-26T23:43:15.416Z",
-      "keep": [
-        "https://www.cbsnews.com/news/ice-detainee-lawsuits-justice-department-non-immigration-attorneys/",
-        "https://www.cbsnews.com/news/ice-detainee-lawsuits-justice-department-non-immigration-attorneys/",
-        "https://www.foxnews.com/politics/doj-lawyers-ordered-swarm-frivolous-97000-lawsuit-wave-ice-detainees",
-        "https://www.foxnews.com/politics/doj-lawyers-ordered-swarm-frivolous-97000-lawsuit-wave-ice-detainees"
-      ],
-      "reason": "Two outlets (CBS, Fox) reported the DOJ directive assigning litigators to ICE detainee lawsuits; the other stories are a single outlet's coverage or an individual arrest.",
-      "chart": ""
-    },
-    "966d214a6e237c6031ab": {
-      "at": "2026-11-26T23:43:15.416Z",
-      "keep": [
-        "https://www.foxbusiness.com/economy/october-2026-pce-inflation",
-        "https://thehill.com/business/6239346-october-pce-inflation-data/",
-        "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-        "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation"
-      ],
-      "reason": "Four headlines report the same official release: the October inflation gauge (PCE) rising to 3.8% over the year, which is central to the U.S. inflation chart.",
-      "chart": ""
-    },
-    "484d7a52ccdb07b53820": {
-      "at": "2026-11-26T23:43:15.416Z",
-      "keep": [
-        "https://www.bloomberg.com/news/articles/2026-11-26/trump-says-revised-gdp-numbers-fake-calls-for-investigation",
-        "https://thehill.com/homenews/administration/6244608-trump-revised-gdp-data-probe/",
-        "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
-        "https://nypost.com/2026/11/26/us-news/president-trump-calls-for-probe-into-why-economic-growth-figures-revised-up-so-sharply-after-election-alleges-purposeful-error/",
-        "https://www.foxbusiness.com/politics/trump-demands-probe-pre-election-gdp-data-revision",
-        "https://www.theguardian.com/us-news/2026/nov/26/trump-fake-economic-figures-midterms",
-        "https://www.washingtonexaminer.com/news/white-house/4816296/trump-investigation-commerce-department-gdp-figures/",
-        "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-        "https://www.cbsnews.com/news/trump-thanksgiving-commerce-department-gdp-investigation/",
-        "https://www.newsweek.com/trump-calls-gdp-fake-his-white-house-called-it-a-surge-in-october-12772108"
-      ],
-      "reason": "Most outlets reported Trump's demand for a probe into the revised Q3 GDP data; the Q3 growth-revision headlines (1, 2) are a separate development with fewer outlets, and the rest are off-topic.",
-      "chart": ""
-    },
-    "369eb32ba6c1b307870f": {
-      "at": "2026-11-26T23:43:15.416Z",
-      "keep": [
-        "https://www.wsj.com/world/middle-east/oil-prices-fall-as-traders-weigh-supply-outlook-renewed-middle-east-tensions-182b1198?mod=pls_whats_news_us_business_f",
-        "https://www.wsj.com/world/middle-east/oil-prices-fall-as-traders-weigh-supply-outlook-renewed-middle-east-tensions-182b1198?mod=pls_whats_news_us_business_f",
-        "https://www.wsj.com/business/energy-oil/oil-prices-mixed-as-traders-weigh-middle-east-supply-risks-opec-meeting-c234598a?mod=pls_whats_news_us_business_f",
-        "https://www.wsj.com/business/energy-oil/oil-prices-mixed-as-traders-weigh-middle-east-supply-risks-opec-meeting-c234598a?mod=pls_whats_news_us_business_f"
-      ],
-      "reason": "Wall Street Journal headlines report the same current oil price rise tied to Middle East tensions and the OPEC+ meeting; the OPEC surplus piece is analysis and the Alberta story is not U.S.",
-      "chart": ""
-    },
-    "e62c1b921517624bf42b": {
-      "at": "2026-11-26T23:43:15.416Z",
-      "keep": [],
-      "reason": "The Pritzker headlines concern a single state governor's decision on a tax-credit program, which is state-level news, and the Portugal headlines are foreign news with no U.S. angle; no pick_chart measures either story.",
-      "chart": ""
-    },
     "15eb140927be959405a9": {
       "at": "2026-11-27T08:06:54.891Z",
       "keep": [
@@ -250,6 +164,18 @@
       ],
       "reason": "Three outlets report the same U.S. market move: Nasdaq and tech stocks rebounding to their best week in months. No listed chart directly measures stock prices, so no chart is linked.",
       "chart": ""
+    },
+    "8cfcfd6493c8f45409d8": {
+      "at": "2026-11-29T00:28:01.486Z",
+      "keep": [],
+      "reason": "The most-covered story is one individual's ICE detention after a lottery win, which is human-interest rather than a national-significance policy development; the other two stories each have only two headlines and different developments.",
+      "chart": ""
+    },
+    "9aae764c624a286b5dbc": {
+      "at": "2026-11-29T00:28:01.486Z",
+      "keep": [],
+      "reason": "No single U.S. development is reported by several outlets: the Chinese chip rally is foreign, the S&P correction and \"Americans have more riding\" pieces are analysis, and the Nasdaq best-week item is one outlet's duplicate; no chart measures stock prices.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -262,8 +188,8 @@
     "energy-freshness.yml": {
       "release": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
       "since": "2026-11-27T18:08:16.204Z",
-      "at": "2026-11-28T18:49:57.478Z",
-      "count": 4
+      "at": "2026-11-29T00:28:01.486Z",
+      "count": 5
     }
   },
   "laws": {
@@ -272,7 +198,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     "119-pub-142": {
       "outlets": [
@@ -285,7 +211,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     "119-pub-43": {
       "outlets": [
