@@ -134,6 +134,18 @@
       "keep": [],
       "reason": "Headlines cover three separate individual cases (a lottery winner's ICE detention, a DHS-California dispute, and an ICE agent's prosecution), none shared by most outlets or of clear national significance, and none is measured by the border encounters or ICE removals charts.",
       "chart": ""
+    },
+    "1774f9d1f375575a1c31": {
+      "at": "2026-11-29T17:40:38.330Z",
+      "keep": [],
+      "reason": "Headlines cover different single-case stories (an individual's ICE detention after a lottery win, a California-DHS dispute, and a charge against an ICE agent), none reported by most outlets as one national development, and none is measured by the border encounters or ICE removals charts.",
+      "chart": ""
+    },
+    "135394e478ad08de42f8": {
+      "at": "2026-11-29T17:40:38.330Z",
+      "keep": [],
+      "reason": "Headlines cover Black Friday shopping and retailer pricing, not a new national inflation development or official CPI release.",
+      "chart": ""
     }
   },
   "dispatched": {
