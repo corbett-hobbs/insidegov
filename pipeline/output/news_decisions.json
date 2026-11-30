@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "stories": [
     {
       "id": "ruling_speech-religion-guns-2026-11-27",
@@ -14,6 +14,13 @@
           "lean": "Lean Left",
           "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
           "url": "https://abcnews.com/US/wireStory/supreme-court-decide-assault-weapons-bans-violate-amendment-138495369"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "Supreme Court Mulls ‘Assault Weapon’ Bans Sought by Shooting Victims",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/supreme-court-mulls-assault-weapon-bans-sought-by-shooting-victims"
         },
         {
           "outletId": "nypost",
