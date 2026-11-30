@@ -319,15 +319,15 @@
     {
       "congress": 119,
       "type": "hr",
-      "bytes": 33746122,
-      "last_modified": "Mon, 23 Nov 2026 16:26:58 GMT",
-      "public_law_bills": 71
+      "bytes": 33844941,
+      "last_modified": "Mon, 30 Nov 2026 20:21:43 GMT",
+      "public_law_bills": 78
     },
     {
       "congress": 119,
       "type": "s",
-      "bytes": 13832114,
-      "last_modified": "Mon, 23 Nov 2026 16:26:05 GMT",
+      "bytes": 13845249,
+      "last_modified": "Mon, 30 Nov 2026 20:21:50 GMT",
       "public_law_bills": 47
     },
     {
