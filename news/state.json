@@ -1,48 +1,5 @@
 {
   "checks": {
-    "f0b670a2593b2dcdc9fd": {
-      "at": "2026-11-28T01:52:55.408Z",
-      "keep": [],
-      "reason": "The headlines cover a senator's accusation against an Nvidia CEO and European opposition to proposed chip export curbs; neither is a trade deal or talk, and neither is measured by the tariff or trade balance charts.",
-      "chart": ""
-    },
-    "72d1e2468c5c96fe9939": {
-      "at": "2026-11-28T01:52:55.408Z",
-      "keep": [
-        "https://thehill.com/homenews/administration/6244608-trump-revised-gdp-data-probe/",
-        "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
-        "https://nypost.com/2026/11/26/us-news/president-trump-calls-for-probe-into-why-economic-growth-figures-revised-up-so-sharply-after-election-alleges-purposeful-error/",
-        "https://www.foxbusiness.com/politics/trump-demands-probe-pre-election-gdp-data-revision",
-        "https://www.washingtonexaminer.com/news/white-house/4816296/trump-investigation-commerce-department-gdp-figures/",
-        "https://www.huffpost.com/entry/trump-probe-gdp-data-midterms_n_6b08d6efe4b01d8bd1dbcce0",
-        "https://thehill.com/business/6245247-trump-demands-gdp-investigation-inflation/",
-        "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
-      ],
-      "reason": "Most outlets reported Trump's demand for a probe into the revised pre-midterm Q3 GDP data, a central current government action tied to the GDP chart.",
-      "chart": ""
-    },
-    "efffa7b7c97167821039": {
-      "at": "2026-11-28T01:52:55.408Z",
-      "keep": [
-        "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
-        "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
-        "https://www.washingtonexaminer.com/policy/finance-and-economy/4816683/tech-stocks-finish-thanksgiving-week-high-note/"
-      ],
-      "reason": "Three outlets report the same late-week tech rebound and Nasdaq gain, a notable U.S. market move; the CNBC correction pieces are analysis and are left out.",
-      "chart": ""
-    },
-    "a8544d8134eab25899b0": {
-      "at": "2026-11-28T01:52:55.408Z",
-      "keep": [],
-      "reason": "Headlines cover an individual lottery winner's ICE detention (human-interest case, not a national policy development) and a DHS-California dispute reported by only two outlets; neither clearly qualifies, so none kept.",
-      "chart": ""
-    },
-    "a426d754ab53850dbb07": {
-      "at": "2026-11-28T01:52:55.408Z",
-      "keep": [],
-      "reason": "Headlines are about Black Friday shopping, not a single current national inflation development; no qualifying story.",
-      "chart": ""
-    },
     "3a50f688405a707bacb4": {
       "at": "2026-11-28T10:12:02.336Z",
       "keep": [
@@ -116,6 +73,18 @@
       "keep": [],
       "reason": "The headlines cover an OPEC+ meeting on output review and 2027 targets, a foreign development with no U.S. policy angle, and none of the candidate charts directly measures OPEC decisions.",
       "chart": ""
+    },
+    "82c9faf94d05200934f5": {
+      "at": "2026-11-30T07:56:01.942Z",
+      "keep": [],
+      "reason": "No headline reports a single U.S. inflation development: the Black Friday stories are about holiday spending, not CPI, and the Bank of Japan item is foreign news with no U.S. policy angle.",
+      "chart": ""
+    },
+    "072637383065d6e9f72f": {
+      "at": "2026-11-30T07:56:01.942Z",
+      "keep": [],
+      "reason": "Headlines 1-2 are a WSJ analysis feature on talent pipelines, and 3-4 describe a single local ICE incident; neither is a national development. No chart's data directly measures these stories.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -132,7 +101,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-11-29"
+      "last": "2026-11-30"
     },
     "119-pub-142": {
       "outlets": [
@@ -145,7 +114,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-11-29"
+      "last": "2026-11-30"
     },
     "119-pub-43": {
       "outlets": [
