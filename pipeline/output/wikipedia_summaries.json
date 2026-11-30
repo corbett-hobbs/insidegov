@@ -47,10 +47,10 @@
   {
     "bioguide_id": "A000372",
     "title": "Rick Allen (politician)",
-    "extract": "Richard Wayne Allen is an American politician and businessman who has served as the Republican Party's U.S. representative for Georgia's 12th congressional district since 2015. Georgia's 12th district is in East Central Georgia and favors Republicans by seven points according to the 2025 Cook Partisan Voting Index.",
+    "extract": "Richard Wayne Allen is an American politician and businessman who has served as the U.S. representative for Georgia's 12th congressional district since 2015. A member of the Republican Party, Allen began his career as a project manager after graduating from Auburn in 1973 with a degree in building construction.",
     "url": "https://en.wikipedia.org/wiki/Rick_Allen_(politician)",
-    "revision": "1377260009",
-    "fetched_at": "2026-09-29",
+    "revision": "1388402119",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -452,10 +452,10 @@
   {
     "bioguide_id": "B001319",
     "title": "Katie Britt",
-    "extract": "Katie Elizabeth Boyd Britt is an American politician and attorney serving since 2023 as the junior United States senator from Alabama. A member of the Republican Party, Britt is the first woman to be elected to the U.S. Senate from Alabama and the youngest Republican woman to be elected to the Senate.",
+    "extract": "Katie Elizabeth Boyd Britt is an American politician and attorney serving since 2023 as the junior United States senator from Alabama.",
     "url": "https://en.wikipedia.org/wiki/Katie_Britt",
-    "revision": "1368838333",
-    "fetched_at": "2026-09-29",
+    "revision": "1388821808",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -722,10 +722,10 @@
   {
     "bioguide_id": "C001087",
     "title": "Rick Crawford (politician)",
-    "extract": "Eric Alan \"Rick\" Crawford is an American politician serving as the U.S. representative for Arkansas's 1st congressional district since 2011. He is a member of the Republican Party.",
+    "extract": "Eric Alan \"Rick\" Crawford is an American politician, rodeo cowboy, musician, and radio host serving as the U.S. representative for Arkansas's 1st congressional district since 2011. He is a member of the Republican Party.",
     "url": "https://en.wikipedia.org/wiki/Rick_Crawford_(politician)",
-    "revision": "1360595731",
-    "fetched_at": "2026-09-29",
+    "revision": "1388471855",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -848,10 +848,10 @@
   {
     "bioguide_id": "C001116",
     "title": "Andrew Clyde",
-    "extract": "Andrew Scott Clyde is an American politician and businessman serving since 2021 as U.S. representative from Georgia's 9th congressional district. A Republican, his district serves a large swath of exurban and rural territory northeast of Atlanta, including Gainesville, Toccoa, Hartwell and Dahlonega.",
+    "extract": "Andrew Scott Clyde is an American politician and businessman serving since 2021 as the U.S. representative from Georgia's 9th congressional district. A Republican, his district serves a large swath of exurban and rural territory northeast of Atlanta, including Gainesville, Toccoa, Hartwell and Dahlonega.",
     "url": "https://en.wikipedia.org/wiki/Andrew_Clyde",
-    "revision": "1369143269",
-    "fetched_at": "2026-09-29",
+    "revision": "1388764411",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -1784,10 +1784,10 @@
   {
     "bioguide_id": "G000608",
     "title": "Darline Graham",
-    "extract": "Darline Lettie Graham Nordone is an American politician and public administrator serving as the junior United States senator from South Carolina, a seat she has held since July 2026.",
+    "extract": "Darline Lettie Graham is an American politician and public administrator serving as the junior United States senator from South Carolina since July 2026.",
     "url": "https://en.wikipedia.org/wiki/Darline_Graham",
-    "revision": "1384971115",
-    "fetched_at": "2026-11-16",
+    "revision": "1387642044",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -1928,10 +1928,10 @@
   {
     "bioguide_id": "H001079",
     "title": "Cindy Hyde-Smith",
-    "extract": "Cindy Hyde-Smith is an American politician who has served as the junior United States senator from Mississippi since 2018. A member of the Republican Party, she served from 2000 to 2012 in the Mississippi State Senate, and from 2012 to 2018 as the Mississippi Commissioner of Agriculture and Commerce.",
+    "extract": "Cindy Hyde-Smith is an American politician who has served since 2018 as the junior United States senator from Mississippi. A member of the Republican Party, she served from 2000 to 2012 in the Mississippi State Senate and from 2012 to 2018 as the Mississippi Commissioner of Agriculture and Commerce.",
     "url": "https://en.wikipedia.org/wiki/Cindy_Hyde-Smith",
-    "revision": "1386772319",
-    "fetched_at": "2026-11-23",
+    "revision": "1388046383",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -1946,10 +1946,10 @@
   {
     "bioguide_id": "H001082",
     "title": "Kevin Hern",
-    "extract": "Kevin Ray Hern is an American politician and businessman who is a United States senator-elect from Oklahoma. A member of the Republican Party, he has represented Oklahoma's 1st congressional district in the United States House of Representatives since 2018.",
+    "extract": "Kevin Ray Hern is an American politician and businessman who is serving as the junior United States Senator from Oklahoma since 2026. A member of the Republican Party, he previously served as the U.S. representative from Oklahoma's 1st congressional district from 2018 to 2026.",
     "url": "https://en.wikipedia.org/wiki/Kevin_Hern",
-    "revision": "1384454960",
-    "fetched_at": "2026-11-09",
+    "revision": "1388921948",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -2126,10 +2126,10 @@
   {
     "bioguide_id": "J000289",
     "title": "Jim Jordan",
-    "extract": "James Daniel Jordan is an American politician, college wrestler, and former wrestling coach who has served in the U.S. House of Representatives as the representative for Ohio's 4th congressional district since 2007.",
+    "extract": "James Daniel Jordan is an American politician, former college wrestler, and former wrestling coach who has served in the U.S. House of Representatives as the representative for Ohio's 4th congressional district since 2007.",
     "url": "https://en.wikipedia.org/wiki/Jim_Jordan",
-    "revision": "1386043973",
-    "fetched_at": "2026-11-16",
+    "revision": "1388437950",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -2216,10 +2216,10 @@
   {
     "bioguide_id": "J000307",
     "title": "John James (Michigan politician)",
-    "extract": "John Edward James is an American politician, businessman, and former military officer serving as the U.S. representative for Michigan's 10th congressional district since 2023. A member of the Republican Party, he was the party's nominee for the U.S. Senate in 2018 and 2020.",
+    "extract": "John Edward James is an American politician, businessman, and former military officer serving as the U.S. representative for Michigan's 10th congressional district since 2023. A member of the Republican Party, he was the party's Michigan nominee for the U.S. Senate in 2018 and 2020 and for governor in 2026.",
     "url": "https://en.wikipedia.org/wiki/John_James_(Michigan_politician)",
-    "revision": "1381938115",
-    "fetched_at": "2026-10-26",
+    "revision": "1388354515",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -2675,10 +2675,10 @@
   {
     "bioguide_id": "L000602",
     "title": "Summer Lee",
-    "extract": "Summer Lynn Lee is an American politician and social activist serving as the U.S. representative for Pennsylvania's 12th congressional district since 2023. She is a member of the Democratic Party.",
+    "extract": "Summer Lynn Lee is an American politician and activist serving as the U.S. representative for Pennsylvania's 12th congressional district since 2023. She is a member of the Democratic Party.",
     "url": "https://en.wikipedia.org/wiki/Summer_Lee",
-    "revision": "1369168570",
-    "fetched_at": "2026-09-29",
+    "revision": "1388762126",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -2918,10 +2918,10 @@
   {
     "bioguide_id": "M001198",
     "title": "Roger Marshall",
-    "extract": "Roger Wayne Marshall is an American politician and physician serving as the junior United States senator from Kansas since 2021. A member of the Republican Party, he served as the U.S. representative for Kansas's 1st congressional district from 2017 until 2021.",
+    "extract": "Roger Wayne Marshall is an American politician and physician serving since 2021 as the junior United States senator from Kansas. A member of the Republican Party, he served as the U.S. representative for Kansas's 1st congressional district from 2017 until 2021.",
     "url": "https://en.wikipedia.org/wiki/Roger_Marshall",
-    "revision": "1387271307",
-    "fetched_at": "2026-11-23",
+    "revision": "1388822149",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -3395,10 +3395,10 @@
   {
     "bioguide_id": "O000172",
     "title": "Alexandria Ocasio-Cortez",
-    "extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served since 2019 as the U.S. representative for New York's 14th congressional district. She is a member of the Democratic Party and the Democratic Socialists of America.",
+    "extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served since 2019 as the U.S. representative for New York's 14th congressional district. She is a member of the Democratic Party and the Democratic Socialists of America (DSA).",
     "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
-    "revision": "1376456577",
-    "fetched_at": "2026-09-29",
+    "revision": "1388838035",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -3710,10 +3710,10 @@
   {
     "bioguide_id": "R000606",
     "title": "Jamie Raskin",
-    "extract": "Jamin Ben \"Jamie\" Raskin is an American attorney, law professor, and politician serving as U.S. representative for Maryland's 8th congressional district since 2017. A progressive member of the Democratic Party, he served in the Maryland State Senate from 2007 to 2016.",
+    "extract": "Jamin Ben \"Jamie\" Raskin is an American attorney, law professor, and politician serving as the U.S. representative for Maryland's 8th congressional district since 2017. A progressive member of the Democratic Party, he served in the Maryland State Senate from 2007 to 2016.",
     "url": "https://en.wikipedia.org/wiki/Jamie_Raskin",
-    "revision": "1384400215",
-    "fetched_at": "2026-11-09",
+    "revision": "1388781819",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -4034,10 +4034,10 @@
   {
     "bioguide_id": "S001195",
     "title": "Jason Smith (American politician)",
-    "extract": "Jason Thomas Smith is an American businessman and politician who has been the U.S. representative for Missouri's 8th congressional district since 2013. The district comprises 30 counties, covering just under 20,000 square miles of southeastern and southern Missouri.",
+    "extract": "Jason Thomas Smith is an American businessman and Republican politician who has been the U.S. representative for Missouri's 8th congressional district since 2013. The district comprises 30 counties, covering just under 20,000 square miles of southeastern and southern Missouri.",
     "url": "https://en.wikipedia.org/wiki/Jason_Smith_(American_politician)",
-    "revision": "1377520229",
-    "fetched_at": "2026-09-29",
+    "revision": "1388614163",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -4151,10 +4151,10 @@
   {
     "bioguide_id": "S001215",
     "title": "Haley Stevens",
-    "extract": "Haley Maria Stevens is an American politician serving as the U.S. representative from Michigan's 11th congressional district since 2019.",
+    "extract": "Haley Maria Stevens is an American politician serving as the U.S. representative from Michigan's 11th congressional district since 2019. A centrist Democrat, she has been described as having pro-Israel views.",
     "url": "https://en.wikipedia.org/wiki/Haley_Stevens",
-    "revision": "1387030669",
-    "fetched_at": "2026-11-23",
+    "revision": "1388916584",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
@@ -4277,10 +4277,10 @@
   {
     "bioguide_id": "S001231",
     "title": "Lateefah Simon",
-    "extract": "Lateefah Aaliyah Simon is an American politician who is the U.S. representative for California's 12th congressional district since January 2025.",
+    "extract": "Lateefah Aaliyah Simon is an American politician who is the U.S. representative for California's 12th congressional district since January 2025. A member of the Democratic Party, she is the first Muslim member of Congress from California and outside of the Midwestern United States.",
     "url": "https://en.wikipedia.org/wiki/Lateefah_Simon",
-    "revision": "1375875394",
-    "fetched_at": "2026-09-29",
+    "revision": "1387759907",
+    "fetched_at": "2026-11-30",
     "needs_review": false
   },
   {
