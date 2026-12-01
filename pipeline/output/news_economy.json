@@ -1,18 +1,11 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "stories": [
     {
       "id": "markets-2026-11-27",
       "date": "2026-11-27",
       "topic": "Stock market",
       "headlines": [
-        {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year",
-          "url": "https://apnews.com/article/stock-markets-tariffs-ai-profits-energy-c7ef10c1dbc5fa09668bd4fe0729c613?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
         {
           "outletId": "nypost",
           "outlet": "New York Post",
