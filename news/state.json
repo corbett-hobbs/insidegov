@@ -1,23 +1,5 @@
 {
   "checks": {
-    "8cfcfd6493c8f45409d8": {
-      "at": "2026-11-29T00:28:01.486Z",
-      "keep": [],
-      "reason": "The most-covered story is one individual's ICE detention after a lottery win, which is human-interest rather than a national-significance policy development; the other two stories each have only two headlines and different developments.",
-      "chart": ""
-    },
-    "9aae764c624a286b5dbc": {
-      "at": "2026-11-29T00:28:01.486Z",
-      "keep": [],
-      "reason": "No single U.S. development is reported by several outlets: the Chinese chip rally is foreign, the S&P correction and \"Americans have more riding\" pieces are analysis, and the Nasdaq best-week item is one outlet's duplicate; no chart measures stock prices.",
-      "chart": ""
-    },
-    "7bd1be5ecd111173acb8": {
-      "at": "2026-11-29T08:37:46.453Z",
-      "keep": [],
-      "reason": "Headlines cover three separate individual cases (a lottery winner's ICE detention, a DHS-California dispute, and an ICE agent's prosecution), none shared by most outlets or of clear national significance, and none is measured by the border encounters or ICE removals charts.",
-      "chart": ""
-    },
     "1774f9d1f375575a1c31": {
       "at": "2026-11-29T17:40:38.330Z",
       "keep": [],
@@ -101,23 +83,75 @@
       "keep": [],
       "reason": "Headlines are an investor's market prediction (opinion) and an Axios analysis piece, not a qualifying development; no listed chart directly measures a stock market move.",
       "chart": ""
+    },
+    "b03648075c71a8ce9a5d": {
+      "at": "2026-12-01T10:41:34.846Z",
+      "keep": [
+        "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
+        "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
+        "https://www.huffpost.com/entry/ice-video-dragging-man-grovcery-store_n_6b0dcacee4b0d91a1801ae42",
+        "https://www.huffpost.com/entry/ice-video-dragging-man-grovcery-store_n_6b0dcacee4b0d91a1801ae42",
+        "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html",
+        "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html"
+      ],
+      "reason": "CBS, HuffPost and NYT all report the same California grocery/market ICE arrest in which a man was dragged out, a current enforcement event; the WSJ pieces are analysis and the Carville item is commentary.",
+      "chart": ""
+    },
+    "63b7550568b50cc57a06": {
+      "at": "2026-12-01T10:41:34.846Z",
+      "keep": [],
+      "reason": "No headline reports a current national debt development; the debt-ceiling piece reads as analysis, and the rest are unrelated (Christmas decor, a poll, economy touting).",
+      "chart": ""
+    },
+    "3372d7065abf99a83a62": {
+      "at": "2026-12-01T10:41:34.846Z",
+      "keep": [],
+      "reason": "No single development is reported by multiple headlines: #1 is a year-in-review roundup, #2 is an individual human-interest case, and #3 is a single immigration judge ruling on one person.",
+      "chart": ""
+    },
+    "4fd8145c382b1dcd2531": {
+      "at": "2026-12-01T10:41:34.846Z",
+      "keep": [],
+      "reason": "No headline covers a U.S. inflation development; all concern Japan, India, the UK, the euro zone, or Australia, or are opinion or commentary.",
+      "chart": ""
+    },
+    "1a4d0cbc50e186afda10": {
+      "at": "2026-12-01T10:41:34.846Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains",
+        "https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains",
+        "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "reason": "Keeping the U.S. government business advisory on China (Bloomberg, BBC); the Nvidia items are company actions and are excluded as company news.",
+      "chart": ""
+    },
+    "a78940fade014788e103": {
+      "at": "2026-12-01T10:41:34.846Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments: a law firm weighing a suit over proposed duties, and Democrats weighing a tariff clawback. Neither is reported by both outlets, so no single shared development qualifies.",
+      "chart": ""
+    },
+    "4ada4cf1265b44afb3d2": {
+      "at": "2026-12-01T10:41:34.846Z",
+      "keep": [],
+      "reason": "Headlines cover separate OPEC+ developments (output review extension, Saudi comments on Iraq, daily oil settlement) with no single shared U.S. development; none of the pick_chart charts measures OPEC or global crude prices.",
+      "chart": ""
+    },
+    "f8ab7ff402be496863bb": {
+      "at": "2026-12-01T10:41:34.846Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments: an Argentina LNG project (foreign news, no U.S. policy angle) and a Bloomberg price-premium story reported by only one outlet, so no shared U.S. development qualifies.",
+      "chart": ""
     }
   },
-  "dispatched": {
-    "energy-freshness.yml": {
-      "release": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-      "since": "2026-11-27T18:08:16.204Z",
-      "at": "2026-11-29T00:28:01.486Z",
-      "count": 5
-    }
-  },
+  "dispatched": {},
   "laws": {
     "119-pub-133": {
       "outlets": [
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-11-30"
+      "last": "2026-12-01"
     },
     "119-pub-142": {
       "outlets": [
@@ -130,7 +164,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-11-30"
+      "last": "2026-12-01"
     },
     "119-pub-43": {
       "outlets": [
