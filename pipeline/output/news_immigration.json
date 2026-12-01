@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "stories": [
+    {
+      "id": "green_cards-2026-11-30",
+      "date": "2026-11-30",
+      "topic": "Green cards",
+      "chartId": "chart-green-cards",
+      "headlines": [
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Supreme Court grapples with whether revoked asylum status derails an immigrant’s ability to get a green card",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4817392/supreme-court-grapples-with-whether-revoked-asylum-status-derails-immigrant-ability-to-get-green-card/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Ketanji Brown Jackson shockingly grills pro-immigration plaintiffs in Supreme Court green card case",
+          "url": "https://nypost.com/2026/11/30/us-news/ketanji-brown-jackson-grills-pro-immigration-plaintiffs-in-supreme-court-green-card-case/"
+        }
+      ]
+    },
     {
       "id": "enforcement-2026-11-28",
       "date": "2026-11-28",
@@ -28,6 +50,13 @@
       "topic": "Asylum and legal status",
       "headlines": [
         {
+          "outletId": "huffpost",
+          "outlet": "HuffPost",
+          "lean": "Left",
+          "title": "Judge Blocks Trump's Second Attempt To Strip Birthright Citizenship",
+          "url": "https://www.huffpost.com/entry/trump-birthright-citizenship_n_6b0740c4e4b01d8bd1db4758"
+        },
+        {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
@@ -48,13 +77,6 @@
       "date": "2026-11-25",
       "topic": "Immigration court rulings",
       "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "Judge Blocks Trump's Second Attempt To Strip Birthright Citizenship",
-          "url": "https://www.huffpost.com/entry/trump-birthright-citizenship_n_6b0740c4e4b01d8bd1db4758"
-        },
         {
           "outletId": "newsweek",
           "outlet": "Newsweek",
@@ -106,11 +128,11 @@
           "url": "https://www.theguardian.com/us-news/2026/nov/24/kilmar-abrego-garcia-leaves-us"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
           "lean": "Center",
-          "title": "Van Hollen: Abrego Garcia leaving US, 'will be safe' amid self-deportation reports",
-          "url": "https://thehill.com/policy/international/6241572-kilmar-abrego-garcia-self-deports/"
+          "title": "Kilmar Abrego Garcia Is in Spain After Arranging Own Exit From U.S.",
+          "url": "https://www.wsj.com/us-news/law/kilmar-abrego-garcia-is-leaving-the-u-s-to-a-country-of-his-choosing-117cad88?mod=rss_usnews"
         },
         {
           "outletId": "washingtonexaminer",
@@ -118,27 +140,6 @@
           "lean": "Lean Right",
           "title": "Kilmar Abrego Garcia to leave US immediately for Spain",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4814596/kilmar-abrego-garcia-leave-us-spain/"
-        }
-      ]
-    },
-    {
-      "id": "asylum_status-2026-11-19",
-      "date": "2026-11-19",
-      "topic": "Asylum and legal status",
-      "headlines": [
-        {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "Appeals court grants Trump request to halt order restoring Venezuelan TPS",
-          "url": "https://abcnews.com/Politics/wireStory/appeals-court-grants-trump-request-halt-order-restoring-138291347"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Appeals court halts bid to revive Venezuelan temporary protected status after Trump goes to Supreme Court",
-          "url": "https://www.washingtonexaminer.com/news/justice/4808711/appeals-court-halts-bid-revive-venezuela-tps-trump-supreme-court/"
         }
       ]
     }
