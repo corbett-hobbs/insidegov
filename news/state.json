@@ -1,35 +1,5 @@
 {
   "checks": {
-    "1774f9d1f375575a1c31": {
-      "at": "2026-11-29T17:40:38.330Z",
-      "keep": [],
-      "reason": "Headlines cover different single-case stories (an individual's ICE detention after a lottery win, a California-DHS dispute, and a charge against an ICE agent), none reported by most outlets as one national development, and none is measured by the border encounters or ICE removals charts.",
-      "chart": ""
-    },
-    "135394e478ad08de42f8": {
-      "at": "2026-11-29T17:40:38.330Z",
-      "keep": [],
-      "reason": "Headlines cover Black Friday shopping and retailer pricing, not a new national inflation development or official CPI release.",
-      "chart": ""
-    },
-    "b71b016409016fbadc24": {
-      "at": "2026-11-29T23:58:35.711Z",
-      "keep": [],
-      "reason": "The headlines cover an OPEC+ meeting on output review and 2027 targets, a foreign development with no U.S. policy angle, and none of the candidate charts directly measures OPEC decisions.",
-      "chart": ""
-    },
-    "82c9faf94d05200934f5": {
-      "at": "2026-11-30T07:56:01.942Z",
-      "keep": [],
-      "reason": "No headline reports a single U.S. inflation development: the Black Friday stories are about holiday spending, not CPI, and the Bank of Japan item is foreign news with no U.S. policy angle.",
-      "chart": ""
-    },
-    "072637383065d6e9f72f": {
-      "at": "2026-11-30T07:56:01.942Z",
-      "keep": [],
-      "reason": "Headlines 1-2 are a WSJ analysis feature on talent pipelines, and 3-4 describe a single local ICE incident; neither is a national development. No chart's data directly measures these stories.",
-      "chart": ""
-    },
     "105d45557819640817b8": {
       "at": "2026-11-30T21:13:58.891Z",
       "keep": [],
@@ -142,6 +112,39 @@
       "keep": [],
       "reason": "The two headlines cover different developments: an Argentina LNG project (foreign news, no U.S. policy angle) and a Bloomberg price-premium story reported by only one outlet, so no shared U.S. development qualifies.",
       "chart": ""
+    },
+    "0aa971fcd4139e49958c": {
+      "at": "2026-12-02T08:47:31.745Z",
+      "keep": [],
+      "reason": "The headlines report a private study or analysis projecting U.S. population decline, not a government action, court ruling, or official figure, and the NYT ICE headline concerns a single individual case; no chart measures this story.",
+      "chart": ""
+    },
+    "20281e9e3abe602a6d62": {
+      "at": "2026-12-02T08:47:31.745Z",
+      "keep": [
+        "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
+        "https://thehill.com/business/6252264-oil-prices-drive-fuel-drop/"
+      ],
+      "reason": "Two outlets (NBC News, The Hill) report the same Dec 1 development: national average gas prices fell below $3.50 per gallon for the first time since March. Headline 1 reports prices only approaching $3.50, and headline 2 is about population.",
+      "chart": ""
+    },
+    "cc7e10da8c3411065703": {
+      "at": "2026-12-02T08:47:31.745Z",
+      "keep": [],
+      "reason": "Headlines center on Nvidia's own chip-export compliance moves and congressional commentary on Huang, not a government trade action, agreement, or ruling; no chart measures this.",
+      "chart": ""
+    },
+    "bc6ff5ec8e7fb28e92a3": {
+      "at": "2026-12-02T08:47:31.745Z",
+      "keep": [],
+      "reason": "Only two headlines, about different developments: an immigration judge ruling on one scholar's deportation (one outlet) and a media spat over a deported model (entertainment, not a national development), so no shared story qualifies.",
+      "chart": ""
+    },
+    "4989a0120009b4619008": {
+      "at": "2026-12-02T08:47:31.745Z",
+      "keep": [],
+      "reason": "None of the headlines reports a U.S. inflation development; they cover Japan, India, Australia, euro zone, UK, Peru, South Korea, and Switzerland, and the Black Friday story is about spending, not CPI.",
+      "chart": ""
     }
   },
   "dispatched": {},
@@ -151,7 +154,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-01"
+      "last": "2026-12-02"
     },
     "119-pub-142": {
       "outlets": [
@@ -164,7 +167,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-01"
+      "last": "2026-12-02"
     },
     "119-pub-43": {
       "outlets": [
