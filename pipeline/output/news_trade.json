@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-02",
   "stories": [
+    {
+      "id": "trade_deals-2026-11-30",
+      "date": "2026-11-30",
+      "topic": "Trade deals and talks",
+      "headlines": [
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "US Issues Business Advisory on China as New Rules Reshape Supply Chains",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains"
+        },
+        {
+          "outletId": "bbc",
+          "outlet": "BBC News",
+          "lean": "Center",
+          "title": "US issues rare warning over risks of doing business in China",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
     {
       "id": "tariff.all-2026-11-24",
       "date": "2026-11-24",
@@ -77,27 +98,6 @@
           "lean": "Lean Right",
           "title": "Trump admin adds Megaspeed to Commerce Department trade blacklist after Nvidia scandal",
           "url": "https://www.foxbusiness.com/politics/trump-admin-adds-megaspeed-commerce-department-trade-blacklist-after-nvidia-scandal"
-        }
-      ]
-    },
-    {
-      "id": "trade_deals-2026-11-17",
-      "date": "2026-11-17",
-      "topic": "Trade deals and talks",
-      "headlines": [
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "Thailand Opening Markets Wider to US to Secure Trade Deal",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-17/us-thailand-reach-substantial-conclusion-of-trade-deal"
-        },
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Trump signs trade pact with Thai leader",
-          "url": "https://www.washingtontimes.com/news/2026/nov/17/donald-trump-signs-trade-pact-thai-leader/"
         }
       ]
     }
