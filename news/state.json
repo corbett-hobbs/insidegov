@@ -1,118 +1,5 @@
 {
   "checks": {
-    "105d45557819640817b8": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "Both headlines concern the Thai and Indian central banks and economies, not a U.S. Federal Reserve development, so none qualify.",
-      "chart": ""
-    },
-    "357ced8ab414096d40c6": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "No headlines report a single current development on federal debt held by the public; the debt-ceiling piece is political analysis, and the rest concern Christmas decor or polling.",
-      "chart": ""
-    },
-    "775a59bf4337a406bb21": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "No qualifying development: the California grocery-store ICE arrest video is a local incident rather than a national government action, the WSJ talent-pipeline piece is analysis, and neither story is measured by the border encounters or ICE removals charts.",
-      "chart": ""
-    },
-    "4277cc043e19726e2430": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "Headline 1 is a year-end roundup of several stories, and headline 2 is a single individual case with no other outlet reporting the same development, so no story qualifies.",
-      "chart": ""
-    },
-    "9da2e97ea21694c44c2b": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "All headlines concern non-U.S. inflation (Japan, Poland, Italy, Germany, India) or a gold IRA opinion piece, so none report a U.S. development for the U.S. CPI chart.",
-      "chart": ""
-    },
-    "02f32b4378a8e6acdff7": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "Headlines center on Nvidia's own company compliance measures and chip export controls, which is company news rather than a government trade action, and neither the trade balance nor tariff chart measures export controls.",
-      "chart": ""
-    },
-    "7618d49bd159af02f6ee": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "Both headlines concern foreign LNG markets (China imports, an Argentine project) with no U.S. policy or U.S. export angle, and they do not report one shared development.",
-      "chart": ""
-    },
-    "2f1fb7ff970a60445b2e": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "Headlines cover OPEC+ meeting outcomes and an Iraq exit report, which is foreign news with no U.S. policy angle; no pick_chart entry directly measures OPEC activity, so no chart link.",
-      "chart": ""
-    },
-    "3924b3bff322a3974c8e": {
-      "at": "2026-11-30T21:13:58.891Z",
-      "keep": [],
-      "reason": "Headlines are an investor's market prediction (opinion) and an Axios analysis piece, not a qualifying development; no listed chart directly measures a stock market move.",
-      "chart": ""
-    },
-    "b03648075c71a8ce9a5d": {
-      "at": "2026-12-01T10:41:34.846Z",
-      "keep": [
-        "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
-        "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
-        "https://www.huffpost.com/entry/ice-video-dragging-man-grovcery-store_n_6b0dcacee4b0d91a1801ae42",
-        "https://www.huffpost.com/entry/ice-video-dragging-man-grovcery-store_n_6b0dcacee4b0d91a1801ae42",
-        "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html",
-        "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html"
-      ],
-      "reason": "CBS, HuffPost and NYT all report the same California grocery/market ICE arrest in which a man was dragged out, a current enforcement event; the WSJ pieces are analysis and the Carville item is commentary.",
-      "chart": ""
-    },
-    "63b7550568b50cc57a06": {
-      "at": "2026-12-01T10:41:34.846Z",
-      "keep": [],
-      "reason": "No headline reports a current national debt development; the debt-ceiling piece reads as analysis, and the rest are unrelated (Christmas decor, a poll, economy touting).",
-      "chart": ""
-    },
-    "3372d7065abf99a83a62": {
-      "at": "2026-12-01T10:41:34.846Z",
-      "keep": [],
-      "reason": "No single development is reported by multiple headlines: #1 is a year-in-review roundup, #2 is an individual human-interest case, and #3 is a single immigration judge ruling on one person.",
-      "chart": ""
-    },
-    "4fd8145c382b1dcd2531": {
-      "at": "2026-12-01T10:41:34.846Z",
-      "keep": [],
-      "reason": "No headline covers a U.S. inflation development; all concern Japan, India, the UK, the euro zone, or Australia, or are opinion or commentary.",
-      "chart": ""
-    },
-    "1a4d0cbc50e186afda10": {
-      "at": "2026-12-01T10:41:34.846Z",
-      "keep": [
-        "https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains",
-        "https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains",
-        "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
-      ],
-      "reason": "Keeping the U.S. government business advisory on China (Bloomberg, BBC); the Nvidia items are company actions and are excluded as company news.",
-      "chart": ""
-    },
-    "a78940fade014788e103": {
-      "at": "2026-12-01T10:41:34.846Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments: a law firm weighing a suit over proposed duties, and Democrats weighing a tariff clawback. Neither is reported by both outlets, so no single shared development qualifies.",
-      "chart": ""
-    },
-    "4ada4cf1265b44afb3d2": {
-      "at": "2026-12-01T10:41:34.846Z",
-      "keep": [],
-      "reason": "Headlines cover separate OPEC+ developments (output review extension, Saudi comments on Iraq, daily oil settlement) with no single shared U.S. development; none of the pick_chart charts measures OPEC or global crude prices.",
-      "chart": ""
-    },
-    "f8ab7ff402be496863bb": {
-      "at": "2026-12-01T10:41:34.846Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments: an Argentina LNG project (foreign news, no U.S. policy angle) and a Bloomberg price-premium story reported by only one outlet, so no shared U.S. development qualifies.",
-      "chart": ""
-    },
     "0aa971fcd4139e49958c": {
       "at": "2026-12-02T08:47:31.745Z",
       "keep": [],
@@ -145,16 +32,111 @@
       "keep": [],
       "reason": "None of the headlines reports a U.S. inflation development; they cover Japan, India, Australia, euro zone, UK, Peru, South Korea, and Switzerland, and the Black Friday story is about spending, not CPI.",
       "chart": ""
+    },
+    "6cf8293fff91fefa59f8": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+        "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+        "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html"
+      ],
+      "reason": "CNBC (two headlines) and the New York Times report the same new report finding the U.S. population will shrink in 2026 due to reduced immigration; the other items are single-outlet stories or different developments.",
+      "chart": ""
+    },
+    "5b3e3cd492108d0e0db6": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [
+        "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
+        "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
+        "https://thehill.com/policy/energy-environment/6255352-epa-limits-state-pipeline-authority/",
+        "https://thehill.com/policy/energy-environment/6255352-epa-limits-state-pipeline-authority/"
+      ],
+      "reason": "All four headlines report the same EPA action limiting state power to block pipelines under the Clean Water Act; no listed chart measures pipeline permitting, so no chart is linked.",
+      "chart": ""
+    },
+    "6f5249b7d1ae838bd2a5": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+        "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/",
+        "https://www.huffpost.com/entry/permitting-reform-baaja-house-passes_n_6b0ec668e4b0d91a180441dd",
+        "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+        "https://www.politico.com/live-updates/2026/12/01/congress/house-sends-landmark-permitting-reform-bill-to-trumps-desk-01187466",
+        "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html"
+      ],
+      "reason": "Headlines 1-6 all report the House passing the energy permitting reform bill and sending it to Trump; no listed chart directly measures permitting policy, so no chart link.",
+      "chart": ""
+    },
+    "b6d69496d3ce155e3b06": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [
+        "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
+        "https://nypost.com/2026/12/02/business/gasoline-prices-fall-below-3-50-a-gallon-for-first-time-since-march/"
+      ],
+      "reason": "Headlines 3 and 4 both report the same current development: the national average gas price falling below $3.50 for the first time in months. Headline 1 describes prices only approaching that level, and headline 2 is unrelated.",
+      "chart": ""
+    },
+    "f5c50554a325a002cea7": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [],
+      "reason": "No headline reports a single current U.S. government trade development; the Nvidia item is a company action, the copper item is trade-flow analysis, and the Anduril item is a feature, and none directly measures the trade balance or tariffs.",
+      "chart": ""
+    },
+    "ee76ee5db6b78ada4a14": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [],
+      "reason": "No single U.S. development shared across headlines: they cover Japan, India, euro zone, UK pay, and a White House idea to index capital gains, which is only a consideration and not a shared announcement.",
+      "chart": ""
+    },
+    "f1b3c95ddda334c83696": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [],
+      "reason": "Both headlines report the private ADP payroll estimate, which is not an official government figure and is a different series from the BLS nonfarm payroll chart.",
+      "chart": ""
+    },
+    "7fcff084f752381e765f": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments: a law firm weighing a lawsuit over proposed duties, and a Trump remark about tariffs. No single development is shared.",
+      "chart": ""
+    },
+    "3e1698cde5c246b4934e": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [],
+      "reason": "The two headlines describe different developments: a company refinery revamp (Exxon) and a Trump-Putin diesel deal story from Fox News, so no single shared development is reported by all.",
+      "chart": ""
+    },
+    "45d49995b7d162574319": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [
+        "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/",
+        "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/"
+      ],
+      "reason": "Both The Hill headlines report the same current congressional development, a plan to combine the NDAA with a stopgap spending bill amid shutdown stakes; the Fox headlines cover a New Jersey state gas tax cut, which is not national.",
+      "chart": ""
+    },
+    "e1a4752a35f6b855a6b4": {
+      "at": "2026-12-03T11:18:42.690Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments (an immigration judge's ruling on one scholar versus Afghan deportations generally), and no single development is reported by multiple outlets.",
+      "chart": ""
     }
   },
-  "dispatched": {},
+  "dispatched": {
+    "indicators-freshness.yml": {
+      "release": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "since": "2026-12-03T11:18:42.690Z",
+      "at": "2026-12-03T11:18:42.690Z",
+      "count": 1
+    }
+  },
   "laws": {
     "119-pub-133": {
       "outlets": [
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-02"
+      "last": "2026-12-03"
     },
     "119-pub-142": {
       "outlets": [
@@ -167,7 +149,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-02"
+      "last": "2026-12-03"
     },
     "119-pub-43": {
       "outlets": [
