@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "stories": [
+    {
+      "id": "diesel-2026-12-02",
+      "date": "2026-12-02",
+      "topic": "Diesel prices",
+      "chartId": "chart-diesel",
+      "headlines": [
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Russian diesel tankers blocked from entering New Jersey port",
+          "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/"
+        },
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Trump-Putin diesel deal on the brink as last tanker carrying 300,000 barrels retreats from US",
+          "url": "https://www.foxnews.com/us/trump-putin-diesel-deal-brink-tanker-carrying-300k-barrels-turns-us"
+        }
+      ]
+    },
     {
       "id": "gasoline-2026-12-01",
       "date": "2026-12-01",
@@ -20,6 +42,13 @@
           "lean": "Center",
           "title": "Gas prices dip below $3.50 for first time since early March: AAA",
           "url": "https://thehill.com/business/6252264-oil-prices-drive-fuel-drop/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Gasoline prices fall below $3.50 a gallon for first time since March",
+          "url": "https://nypost.com/2026/12/02/business/gasoline-prices-fall-below-3-50-a-gallon-for-first-time-since-march/"
         }
       ]
     },
@@ -113,28 +142,6 @@
           "lean": "Lean Right",
           "title": "US economy grew at a solid pace in third quarter, revised data shows",
           "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-second-estimate"
-        }
-      ]
-    },
-    {
-      "id": "inflation-2026-11-25",
-      "date": "2026-11-25",
-      "topic": "Inflation",
-      "chartId": "chart-infl",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "US inflation hits highest since May after prices climb 3.8% over the last year",
-          "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation"
-        },
-        {
-          "outletId": "breitbart",
-          "outlet": "Breitbart",
-          "lean": "Right",
-          "title": "U.S. Inflation Slowed in October, but Core Prices Kept Rising",
-          "url": "https://www.breitbart.com/economy/2026/11/25/u-s-inflation-slowed-in-october-but-core-prices-kept-rising/"
         }
       ]
     }
