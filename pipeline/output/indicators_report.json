@@ -1,8 +1,8 @@
 {
   "display_start": "1991-01-21",
   "counts": {
-    "GASREGW": 1887,
-    "GASDESW": 1706,
+    "GASREGW": 1888,
+    "GASDESW": 1707,
     "MORTGAGE30US": 2905,
     "FF": 3778,
     "WGS10YR": 3387,
@@ -19,11 +19,11 @@
     "FYFSD": 126,
     "FYGFDPUN": 226,
     "GFDEBTN": 242,
-    "USREC": 2063
+    "USREC": 2064
   },
   "last_observation": {
-    "GASREGW": "2026-11-23",
-    "GASDESW": "2026-11-23",
+    "GASREGW": "2026-11-30",
+    "GASDESW": "2026-11-30",
     "MORTGAGE30US": "2026-11-25",
     "FF": "2026-11-25",
     "WGS10YR": "2026-11-27",
@@ -40,7 +40,7 @@
     "FYFSD": "2026-09-30",
     "FYGFDPUN": "2026-04-01",
     "GFDEBTN": "2026-04-01",
-    "USREC": "2026-10-01"
+    "USREC": "2026-11-01"
   },
   "skipped_missing_values": {
     "GASREGW": [
