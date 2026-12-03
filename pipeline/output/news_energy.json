@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-03",
   "stories": [
+    {
+      "id": "drilling-2026-12-02",
+      "date": "2026-12-02",
+      "topic": "Drilling and pipelines",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act",
+          "url": "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "EPA restricts state authority to block energy projects like pipelines",
+          "url": "https://thehill.com/policy/energy-environment/6255352-epa-limits-state-pipeline-authority/"
+        }
+      ]
+    },
     {
       "id": "venezuela_oil-2026-11-23",
       "date": "2026-11-23",
