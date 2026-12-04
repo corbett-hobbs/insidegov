@@ -238,6 +238,52 @@
       ],
       "reason": "All four cover one court ruling ordering ICE to release a Princeton student with a pending asylum claim; legal status is central, though it is a single individual case.",
       "chart": ""
+    },
+    "d23771c1ae01f67f6814": {
+      "at": "2026-12-04T23:48:45.114Z",
+      "keep": [
+        "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
+        "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
+        "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+        "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
+      ],
+      "reason": "All four headlines report the same December 4 U.S. stock selloff driven by tech-sector worries, a notable market move.",
+      "chart": ""
+    },
+    "0ef9ecf549cbda8d3e78": {
+      "at": "2026-12-04T23:48:45.114Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+        "https://thehill.com/business/6257618-us-november-jobs-data/",
+        "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+      ],
+      "reason": "The official BLS November jobs report showing a 6,000 decline in nonfarm payrolls was reported by five outlets; other headlines are ADP data, previews, live blogs, analysis, or roundups.",
+      "chart": ""
+    },
+    "f814cfa4f9efcae88524": {
+      "at": "2026-12-04T23:48:45.114Z",
+      "keep": [],
+      "reason": "The headlines cover separate, mostly single-outlet items; the only overlap (Fox and NYT on one ICE arrest of a Canadian streamer) is an individual case, not a development of national significance.",
+      "chart": ""
+    },
+    "75484d9f4ce4ad18a7a6": {
+      "at": "2026-12-04T23:48:45.114Z",
+      "keep": [],
+      "reason": "The headlines cover separate local incidents (a San Antonio shooting by an ICE agent, a hunger strike, an LA River arrest), not one national government action, ruling, or official figure; no chart measures these.",
+      "chart": ""
+    },
+    "50ef088399e600c8231d": {
+      "at": "2026-12-04T23:48:45.114Z",
+      "keep": [
+        "https://www.foxnews.com/politics/gas-station-weed-gummies-trigger-next-government-shutdown",
+        "https://www.foxnews.com/politics/gas-station-weed-gummies-trigger-next-government-shutdown",
+        "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+        "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
+      ],
+      "reason": "Both Fox News and CNBC report the same current development, a potential federal government shutdown over funding; the Bowser tax-credit story is local DC news.",
+      "chart": ""
     }
   },
   "dispatched": {
