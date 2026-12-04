@@ -120,13 +120,90 @@
       "keep": [],
       "reason": "The two headlines cover different developments (an immigration judge's ruling on one scholar versus Afghan deportations generally), and no single development is reported by multiple outlets.",
       "chart": ""
+    },
+    "298d717429f7f09932df": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [],
+      "reason": "The matched headlines cover New Jersey's state action blocking Russian diesel tankers, which is state-level news that doesn't centrally concern U.S. retail diesel prices; the other headlines are company news or unrelated.",
+      "chart": ""
+    },
+    "e8012e91fbab4af3fe68": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [],
+      "reason": "Each development is covered by only one outlet, except the ICE arrest of a Canadian streamer, which is a minor individual case rather than a development of national significance; no chart measures these stories.",
+      "chart": ""
+    },
+    "f1801d450821d1d55a66": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [],
+      "reason": "Headlines 2 and 4 cover Trump's reported phone call with Fed Chair Warsh before a Fed meeting, which is not a rate decision or official Fed announcement; headlines 1 and 3 are about a Trump-Jeffries call and do not concern the Fed.",
+      "chart": ""
+    },
+    "038e26de05456f823e6c": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [
+        "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233"
+      ],
+      "reason": "Only one headline covers gas prices; the other two are about population and a political call, so no shared development.",
+      "chart": ""
+    },
+    "2130e2828a5da29c9ddb": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [],
+      "reason": "All headlines cover the Nvidia/Jensen Huang Senate hearing on a suspected Chinese spy and chip security, not trade deals, talks, or restrictions; neither the trade balance nor tariffs chart measures this story.",
+      "chart": ""
+    },
+    "9611a0e5b896a1269f80": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [
+        "https://www.newsweek.com/judge-orders-immediate-release-of-princeton-student-held-two-weeks-by-ice-12792444",
+        "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
+        "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
+        "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749"
+      ],
+      "reason": "Four outlets report the same federal judge order to release a Princeton student with a pending asylum claim from ICE detention; headline 1 covers a different case.",
+      "chart": ""
+    },
+    "753e8f27b16e71f6ddbc": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [],
+      "reason": "The only U.S. stories (Trump's account of a Warsh call praising the economy) concern Fed rate policy rather than the CPI inflation measure; the other items are foreign central bank or inflation news.",
+      "chart": ""
+    },
+    "7c38b03f371c70baa160": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [],
+      "reason": "Headlines 1 and 2 report the ADP private-sector payroll figure, a private company's survey rather than a government BLS figure; headline 3 is a preview and headline 4 is AI-impact analysis, so no qualifying development.",
+      "chart": ""
+    },
+    "6b601b29d9586510c487": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments: a law firm weighing a suit over proposed new duties (CNBC) and a suit seeking refunds of expired tariffs (Bloomberg), so no single development is shared.",
+      "chart": ""
+    },
+    "fd5406c7cfa0feca80d4": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
+        "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
+        "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
+      ],
+      "reason": "All three report the same new weekly jobless claims figure (a multidecade low) from the Labor Department; it is a unemployment-related official data release, though a weekly claims series rather than the monthly unemployment rate the chart shows.",
+      "chart": ""
+    },
+    "22f8b7d58ca2dd5ca6bb": {
+      "at": "2026-12-04T07:46:13.627Z",
+      "keep": [],
+      "reason": "The three headlines cover different developments (an individual immigration judge ruling, Afghan deportations, and an ICE training watchdog report), so no single development is shared by multiple outlets.",
+      "chart": ""
     }
   },
   "dispatched": {
     "indicators-freshness.yml": {
-      "release": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
-      "since": "2026-12-03T11:18:42.690Z",
-      "at": "2026-12-03T11:18:42.690Z",
+      "release": "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
+      "since": "2026-12-04T07:46:13.627Z",
+      "at": "2026-12-04T07:46:13.627Z",
       "count": 1
     }
   },
@@ -136,7 +213,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-03"
+      "last": "2026-12-04"
     },
     "119-pub-142": {
       "outlets": [
@@ -149,7 +226,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-03"
+      "last": "2026-12-04"
     },
     "119-pub-43": {
       "outlets": [
