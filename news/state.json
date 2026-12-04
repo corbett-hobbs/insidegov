@@ -1,38 +1,5 @@
 {
   "checks": {
-    "0aa971fcd4139e49958c": {
-      "at": "2026-12-02T08:47:31.745Z",
-      "keep": [],
-      "reason": "The headlines report a private study or analysis projecting U.S. population decline, not a government action, court ruling, or official figure, and the NYT ICE headline concerns a single individual case; no chart measures this story.",
-      "chart": ""
-    },
-    "20281e9e3abe602a6d62": {
-      "at": "2026-12-02T08:47:31.745Z",
-      "keep": [
-        "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
-        "https://thehill.com/business/6252264-oil-prices-drive-fuel-drop/"
-      ],
-      "reason": "Two outlets (NBC News, The Hill) report the same Dec 1 development: national average gas prices fell below $3.50 per gallon for the first time since March. Headline 1 reports prices only approaching $3.50, and headline 2 is about population.",
-      "chart": ""
-    },
-    "cc7e10da8c3411065703": {
-      "at": "2026-12-02T08:47:31.745Z",
-      "keep": [],
-      "reason": "Headlines center on Nvidia's own chip-export compliance moves and congressional commentary on Huang, not a government trade action, agreement, or ruling; no chart measures this.",
-      "chart": ""
-    },
-    "bc6ff5ec8e7fb28e92a3": {
-      "at": "2026-12-02T08:47:31.745Z",
-      "keep": [],
-      "reason": "Only two headlines, about different developments: an immigration judge ruling on one scholar's deportation (one outlet) and a media spat over a deported model (entertainment, not a national development), so no shared story qualifies.",
-      "chart": ""
-    },
-    "4989a0120009b4619008": {
-      "at": "2026-12-02T08:47:31.745Z",
-      "keep": [],
-      "reason": "None of the headlines reports a U.S. inflation development; they cover Japan, India, Australia, euro zone, UK, Peru, South Korea, and Switzerland, and the Black Friday story is about spending, not CPI.",
-      "chart": ""
-    },
     "6cf8293fff91fefa59f8": {
       "at": "2026-12-03T11:18:42.690Z",
       "keep": [
@@ -197,13 +164,87 @@
       "keep": [],
       "reason": "The three headlines cover different developments (an individual immigration judge ruling, Afghan deportations, and an ICE training watchdog report), so no single development is shared by multiple outlets.",
       "chart": ""
+    },
+    "5464aba2caaa400f5263": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [],
+      "reason": "The development is Trump's batch of 63 pardons and commutations; the Clean Air Act angle appears in only some headlines and is incidental to the emissions-rules topic, and no pick_chart entry directly measures pardons or emissions rules.",
+      "chart": ""
+    },
+    "69964eb73d5439a4a976": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [],
+      "reason": "Headlines 2, 4, and 5 cover New Jersey blocking Russian diesel tankers, a state-level action tied to a federal deal; its national significance is unclear and the story is not about retail diesel prices, so I left it out. Headline 1 (Exxon production) and 3 (Vin Diesel) are unrelated.",
+      "chart": ""
+    },
+    "67070141f23a0e5318ed": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [],
+      "reason": "Each development appears in only one outlet, except the Canadian streamer arrest (Fox News and NYT), which is a single individual arrest rather than a development of national significance; no pick_chart measures ICE arrests, so no chart is linked.",
+      "chart": ""
+    },
+    "f35d43a18530b1fc1db5": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [
+        "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
+        "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
+        "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+        "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
+      ],
+      "reason": "Both outlets report the same Dec 4, 2026 U.S. stock selloff (Nasdaq/stocks drop), though they attribute it to tech worries and weak jobs data; CNBC's jobs-drop headline is a separate development and is excluded.",
+      "chart": ""
+    },
+    "5d5d084e753df765c442": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [
+        "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
+        "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
+      ],
+      "reason": "Axios and Fox Business both report the same official weekly jobless claims figure falling to a multidecade low; the November jobs report appears in only one headline, and the NYT piece is analysis.",
+      "chart": ""
+    },
+    "7e1c6336c60ba72ae1dc": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+        "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/",
+        "https://thehill.com/business/6257618-us-november-jobs-data/",
+        "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+      ],
+      "reason": "Six outlets report the same BLS November jobs report showing a 6,000 payroll decline; other items are ADP data, previews, live blogs, analysis, or Fed commentary.",
+      "chart": ""
+    },
+    "f88dc5cbaf85619a7277": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [],
+      "reason": "Headlines cover Trump's phone calls with Jeffries and Warsh; none reports a Fed rate decision, policy action, or official figure, so the fed funds rate topic is not central.",
+      "chart": ""
+    },
+    "e03e810542622e33b454": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [],
+      "reason": "No single development where CPI is central: the Trump–Fed Warsh call stories concern Fed rates and the economy, with inflation only incidental, and the remaining headlines are foreign, opinion-like, or about other topics.",
+      "chart": ""
+    },
+    "e143b0446bc13724216f": {
+      "at": "2026-12-04T16:53:00.939Z",
+      "keep": [
+        "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
+        "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
+        "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
+        "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
+      ],
+      "reason": "All four cover one court ruling ordering ICE to release a Princeton student with a pending asylum claim; legal status is central, though it is a single individual case.",
+      "chart": ""
     }
   },
   "dispatched": {
     "indicators-freshness.yml": {
-      "release": "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
-      "since": "2026-12-04T07:46:13.627Z",
-      "at": "2026-12-04T07:46:13.627Z",
+      "release": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "since": "2026-12-04T16:53:00.939Z",
+      "at": "2026-12-04T16:53:00.939Z",
       "count": 1
     }
   },
