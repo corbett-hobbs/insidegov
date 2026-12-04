@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "stories": [
+    {
+      "id": "asylum_status-2026-12-03",
+      "date": "2026-12-03",
+      "topic": "Asylum and legal status",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Judge orders ICE to release Princeton Ph.D. student with pending asylum claim",
+          "url": "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749"
+        },
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Judge orders immediate release of Princeton student detained by ICE",
+          "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/"
+        }
+      ]
+    },
     {
       "id": "green_cards-2026-11-30",
       "date": "2026-11-30",
@@ -111,35 +132,6 @@
           "lean": "Right",
           "title": "DOJ lawyers ordered to swarm 'frivolous' 97,000-lawsuit wave from ICE detainees",
           "url": "https://www.foxnews.com/politics/doj-lawyers-ordered-swarm-frivolous-97000-lawsuit-wave-ice-detainees"
-        }
-      ]
-    },
-    {
-      "id": "removals-2026-11-24",
-      "date": "2026-11-24",
-      "topic": "Deportations",
-      "chartId": "chart-removals",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Kilmar Ábrego García, man at center of Trump deportation battle, leaves US",
-          "url": "https://www.theguardian.com/us-news/2026/nov/24/kilmar-abrego-garcia-leaves-us"
-        },
-        {
-          "outletId": "bbc",
-          "outlet": "BBC News",
-          "lean": "Center",
-          "title": "Kilmar Ábrego García arrives in Spain, ending Trump deportation battle",
-          "url": "https://www.bbc.co.uk/news/articles/c6808pyy5dl9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "Kilmar Ábrego García lands in Spain, ending deportation battle with Trump administration",
-          "url": "https://www.foxnews.com/politics/kilmar-abrego-garcia-leave-us-voluntarily-europe-avoiding-forced-deportation"
         }
       ]
     }

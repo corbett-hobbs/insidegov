@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "stories": [
     {
       "id": "drilling-2026-12-02",
@@ -23,6 +23,34 @@
       ]
     },
     {
+      "id": "power_sources-2026-12-01",
+      "date": "2026-12-01",
+      "topic": "Nuclear, coal and renewables",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
+          "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html"
+        },
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+          "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "House passes landmark permitting reform bill, sending it to Trump's desk",
+          "url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/"
+        }
+      ]
+    },
+    {
       "id": "venezuela_oil-2026-11-23",
       "date": "2026-11-23",
       "topic": "Venezuelan oil",
@@ -41,56 +69,6 @@
           "lean": "Center",
           "title": "Democrat opens investigation into Venezuela oil deal with reported tie to Vance",
           "url": "https://thehill.com/homenews/senate/6241094-hassan-investigates-vance-vitol/"
-        }
-      ]
-    },
-    {
-      "id": "electricity-2026-11-19",
-      "date": "2026-11-19",
-      "topic": "Electricity",
-      "chartId": "electricity",
-      "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "Senate Approves Bill To Speed Up Permitting Reviews, Force Data Centers To Pay For Energy Costs",
-          "url": "https://www.huffpost.com/entry/congress-energy-permitting_n_6affcee5e4b0976dc4a2a97b"
-        },
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "Senate Passes Measure Designed to Speed Up Energy Projects, Lower Consumer Costs",
-          "url": "https://www.wsj.com/politics/policy/senate-passes-measure-designed-to-speed-up-energy-projects-lower-consumer-costs-dcacc9c6?mod=rss_usnews"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Senate approves bipartisan bill to force data centers to pay for energy, speed up permitting reviews",
-          "url": "https://nypost.com/2026/11/20/us-news/senate-approves-bipartisan-bill-to-speed-up-permitting-reviews-force-data-centers-to-pay-for-energy/"
-        }
-      ]
-    },
-    {
-      "id": "power_sources-2026-11-19",
-      "date": "2026-11-19",
-      "topic": "Nuclear, coal and renewables",
-      "headlines": [
-        {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Senate passes bipartisan permitting bill designed to boost energy projects",
-          "url": "https://www.cbsnews.com/news/senate-bipartisan-permitting-reform-bill-energy-baaja-trump/"
-        },
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Senate passes BAAJA permitting reform bill backed by AI, energy sectors",
-          "url": "https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html"
         }
       ]
     }
