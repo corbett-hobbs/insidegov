@@ -1,25 +1,32 @@
 {
-  "asOf": "2026-11-26",
+  "asOf": "2026-12-04",
   "stories": [
     {
-      "id": "new_laws-2026-11-19",
-      "date": "2026-11-19",
+      "id": "new_laws-2026-12-03",
+      "date": "2026-12-03",
       "topic": "Bills signed into law",
       "chartId": "how-many-laws-does-congress-pass",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Senate Passes Major Permitting Bill to Speed Up Energy Projects",
-          "url": "https://www.nytimes.com/2026/11/19/climate/senate-passes-baaja-permitting-bill-energy.html"
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law"
         },
         {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "Senate passes Trump-backed permitting bill",
-          "url": "https://www.axios.com/2026/11/20/senate-passes-energy-permitting-bill"
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump signs major permitting reform bill into law",
+          "url": "https://thehill.com/policy/energy-environment/6256492-trump-bipartisan-permitting-reform-bill-baaja/"
+        },
+        {
+          "outletId": "breitbart",
+          "outlet": "Breitbart",
+          "lean": "Right",
+          "title": "Trump Signs Permitting Reform Bill Estimated to Unlock Trillions of Dollars Worth of Projects, Lower Consumers' Energy Costs",
+          "url": "https://www.breitbart.com/politics/2026/12/03/trump-signs-permitting-reform-bill-estimated-to-unlock-trillions-of-dollars-worth-of-projects-lower-consumers-energy-costs/"
         }
       ]
     }

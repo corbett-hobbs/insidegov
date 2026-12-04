@@ -1,6 +1,35 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "stories": [
+    {
+      "id": "unemployment-2026-12-03",
+      "date": "2026-12-03",
+      "topic": "Unemployment",
+      "chartId": "chart-un",
+      "headlines": [
+        {
+          "outletId": "axios",
+          "outlet": "Axios",
+          "lean": "Lean Left",
+          "title": "Jobless claims fall to multidecade low",
+          "url": "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism"
+        },
+        {
+          "outletId": "abcnews",
+          "outlet": "ABC News",
+          "lean": "Lean Left",
+          "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+          "url": "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Jobless claims plunge to lowest level since 1969",
+          "url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
+        }
+      ]
+    },
     {
       "id": "diesel-2026-12-02",
       "date": "2026-12-02",
@@ -113,35 +142,6 @@
           "lean": "Lean Left",
           "title": "Inflation remains stubbornly high, despite a drop in gas prices",
           "url": "https://www.pbs.org/newshour/economy/inflation-remains-stubbornly-high-despite-a-drop-in-gas-prices"
-        }
-      ]
-    },
-    {
-      "id": "gdp-2026-11-25",
-      "date": "2026-11-25",
-      "topic": "Economic growth",
-      "chartId": "chart-gdp",
-      "headlines": [
-        {
-          "outletId": "bea",
-          "outlet": "Bureau of Economic Analysis",
-          "lean": "Data",
-          "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-          "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
-        },
-        {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "U.S. economy grew at rapid 4.3% pace in third quarter",
-          "url": "https://www.axios.com/2026/11/25/economy-gdp-inflation-ai"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "US economy grew at a solid pace in third quarter, revised data shows",
-          "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-second-estimate"
         }
       ]
     }
