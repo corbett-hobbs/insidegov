@@ -262,6 +262,18 @@
       "keep": [],
       "reason": "No qualifying development: the Bowser tax credit item is local DC news, the weed-gummies and \"3 ways to avoid a shutdown\" pieces are speculative explainers, and none reports a concrete national government action.",
       "chart": ""
+    },
+    "5855ed0c28410a90b3e7": {
+      "at": "2026-12-05T23:04:28.769Z",
+      "keep": [],
+      "reason": "The pardon batch is the development; emissions rules (Clean Air Act violations) are incidental to it, and the Sierra Club item is a reaction piece. No pick_chart entry measures pardons or emissions rules.",
+      "chart": ""
+    },
+    "d480fa6ec7b5394ceb79": {
+      "at": "2026-12-05T23:04:28.769Z",
+      "keep": [],
+      "reason": "All six headlines cover one local incident, an ICE agent shooting a man in Texas, which is not a national policy development. Neither chart measures shootings or enforcement incidents.",
+      "chart": ""
     }
   },
   "dispatched": {
