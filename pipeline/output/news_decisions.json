@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "stories": [
     {
       "id": "ruling_crime-policing-2026-12-04",
@@ -16,18 +16,18 @@
           "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
         },
         {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Supreme Court allows Fort Hood shooter’s execution to move forward",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189"
+        },
+        {
           "outletId": "wsj",
           "outlet": "Wall Street Journal",
           "lean": "Center",
           "title": "Supreme Court Lets Execution of Fort Hood Shooter Proceed",
           "url": "https://www.wsj.com/us-news/law/supreme-court-lets-fort-hood-shooters-execution-proceed-1de4a9a2?mod=rss_usnews"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Nidal Hasan’s Supreme Court Hail Mary fails: Firing squad execution to take place Saturday",
-          "url": "https://www.washingtonexaminer.com/policy/defense/4822414/supreme-court-rules-hasan-execution-army-happen-saturday/"
         }
       ]
     },

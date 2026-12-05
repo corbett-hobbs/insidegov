@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "stories": [
     {
       "id": "new_laws-2026-12-03",
@@ -15,18 +15,18 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law"
         },
         {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
+          "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html"
+        },
+        {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
           "title": "Trump signs major permitting reform bill into law",
           "url": "https://thehill.com/policy/energy-environment/6256492-trump-bipartisan-permitting-reform-bill-baaja/"
-        },
-        {
-          "outletId": "breitbart",
-          "outlet": "Breitbart",
-          "lean": "Right",
-          "title": "Trump Signs Permitting Reform Bill Estimated to Unlock Trillions of Dollars Worth of Projects, Lower Consumers' Energy Costs",
-          "url": "https://www.breitbart.com/politics/2026/12/03/trump-signs-permitting-reform-bill-estimated-to-unlock-trillions-of-dollars-worth-of-projects-lower-consumers-energy-costs/"
         }
       ]
     }
