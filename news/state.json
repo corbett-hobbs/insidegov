@@ -1,93 +1,5 @@
 {
   "checks": {
-    "6cf8293fff91fefa59f8": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-        "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-        "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html"
-      ],
-      "reason": "CNBC (two headlines) and the New York Times report the same new report finding the U.S. population will shrink in 2026 due to reduced immigration; the other items are single-outlet stories or different developments.",
-      "chart": ""
-    },
-    "5b3e3cd492108d0e0db6": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [
-        "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
-        "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
-        "https://thehill.com/policy/energy-environment/6255352-epa-limits-state-pipeline-authority/",
-        "https://thehill.com/policy/energy-environment/6255352-epa-limits-state-pipeline-authority/"
-      ],
-      "reason": "All four headlines report the same EPA action limiting state power to block pipelines under the Clean Water Act; no listed chart measures pipeline permitting, so no chart is linked.",
-      "chart": ""
-    },
-    "6f5249b7d1ae838bd2a5": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [
-        "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
-        "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/",
-        "https://www.huffpost.com/entry/permitting-reform-baaja-house-passes_n_6b0ec668e4b0d91a180441dd",
-        "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-        "https://www.politico.com/live-updates/2026/12/01/congress/house-sends-landmark-permitting-reform-bill-to-trumps-desk-01187466",
-        "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html"
-      ],
-      "reason": "Headlines 1-6 all report the House passing the energy permitting reform bill and sending it to Trump; no listed chart directly measures permitting policy, so no chart link.",
-      "chart": ""
-    },
-    "b6d69496d3ce155e3b06": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [
-        "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
-        "https://nypost.com/2026/12/02/business/gasoline-prices-fall-below-3-50-a-gallon-for-first-time-since-march/"
-      ],
-      "reason": "Headlines 3 and 4 both report the same current development: the national average gas price falling below $3.50 for the first time in months. Headline 1 describes prices only approaching that level, and headline 2 is unrelated.",
-      "chart": ""
-    },
-    "f5c50554a325a002cea7": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [],
-      "reason": "No headline reports a single current U.S. government trade development; the Nvidia item is a company action, the copper item is trade-flow analysis, and the Anduril item is a feature, and none directly measures the trade balance or tariffs.",
-      "chart": ""
-    },
-    "ee76ee5db6b78ada4a14": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [],
-      "reason": "No single U.S. development shared across headlines: they cover Japan, India, euro zone, UK pay, and a White House idea to index capital gains, which is only a consideration and not a shared announcement.",
-      "chart": ""
-    },
-    "f1b3c95ddda334c83696": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [],
-      "reason": "Both headlines report the private ADP payroll estimate, which is not an official government figure and is a different series from the BLS nonfarm payroll chart.",
-      "chart": ""
-    },
-    "7fcff084f752381e765f": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments: a law firm weighing a lawsuit over proposed duties, and a Trump remark about tariffs. No single development is shared.",
-      "chart": ""
-    },
-    "3e1698cde5c246b4934e": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [],
-      "reason": "The two headlines describe different developments: a company refinery revamp (Exxon) and a Trump-Putin diesel deal story from Fox News, so no single shared development is reported by all.",
-      "chart": ""
-    },
-    "45d49995b7d162574319": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [
-        "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/",
-        "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/"
-      ],
-      "reason": "Both The Hill headlines report the same current congressional development, a plan to combine the NDAA with a stopgap spending bill amid shutdown stakes; the Fox headlines cover a New Jersey state gas tax cut, which is not national.",
-      "chart": ""
-    },
-    "e1a4752a35f6b855a6b4": {
-      "at": "2026-12-03T11:18:42.690Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments (an immigration judge's ruling on one scholar versus Afghan deportations generally), and no single development is reported by multiple outlets.",
-      "chart": ""
-    },
     "298d717429f7f09932df": {
       "at": "2026-12-04T07:46:13.627Z",
       "keep": [],
@@ -313,6 +225,42 @@
       "at": "2026-12-05T07:28:14.827Z",
       "keep": [],
       "reason": "No single U.S. development is reported by multiple outlets: the two Trump-Fed headlines cover different angles, and the rest concern India, the UK, or a jobs story.",
+      "chart": ""
+    },
+    "ac14f7c146f90a398a2a": {
+      "at": "2026-12-05T17:02:58.655Z",
+      "keep": [],
+      "reason": "The story is Trump's broad batch of 60+ pardons and commutations; Clean Air Act violations are only one incidental mention, and the emissions-focused headlines are a Sierra Club reaction, so no single emissions development qualifies.",
+      "chart": ""
+    },
+    "97ee72988604cd1daba0": {
+      "at": "2026-12-05T17:02:58.655Z",
+      "keep": [],
+      "reason": "All headlines cover a local police-reported shooting by an ICE agent in San Antonio, which is local news and does not center on border encounters or ICE removals.",
+      "chart": ""
+    },
+    "bc9e68f82e9ba0f77f62": {
+      "at": "2026-12-05T17:02:58.655Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+        "https://thehill.com/business/6257618-us-november-jobs-data/",
+        "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+      ],
+      "reason": "Five outlets reported the same BLS November jobs report showing a 6,000 job loss, which is central to the nonfarm payroll chart; excluded the ADP story, the preview, the Fed-focused piece, the AI commentary, and the Bloomberg live roundup.",
+      "chart": ""
+    },
+    "2c75a6fb6b5700162e8d": {
+      "at": "2026-12-05T17:02:58.655Z",
+      "keep": [],
+      "reason": "Neither headline reports a single government action, ruling, agreement, or official figure; one is a remark about messaging and the other is a retailer-impact feature.",
+      "chart": ""
+    },
+    "d93759c377a5cf4b084b": {
+      "at": "2026-12-05T17:02:58.655Z",
+      "keep": [],
+      "reason": "No qualifying development: the Bowser tax credit item is local DC news, the weed-gummies and \"3 ways to avoid a shutdown\" pieces are speculative explainers, and none reports a concrete national government action.",
       "chart": ""
     }
   },
