@@ -2,6 +2,92 @@
   "asOf": "2026-12-04",
   "stories": [
     {
+      "id": "jobs-2026-12-04",
+      "date": "2026-12-04",
+      "topic": "Jobs report",
+      "chartId": "chart-jobs",
+      "headlines": [
+        {
+          "outletId": "bls",
+          "outlet": "Bureau of Labor Statistics",
+          "lean": "Data",
+          "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "US economy unexpectedly shed 6,000 jobs in November",
+          "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+        }
+      ]
+    },
+    {
+      "id": "markets-2026-12-04",
+      "date": "2026-12-04",
+      "topic": "Stock market",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+          "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
+        },
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+          "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Nasdaq drops 2%, Dow plummets as OpenAI, Nvidia face new struggles",
+          "url": "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/"
+        }
+      ]
+    },
+    {
+      "id": "diesel-2026-12-02",
+      "date": "2026-12-03",
+      "topic": "Diesel prices",
+      "chartId": "chart-diesel",
+      "headlines": [
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Russian diesel tankers blocked from entering New Jersey port",
+          "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "New Jersey turns away tankers carrying Russian diesel",
+          "url": "https://thehill.com/policy/energy-environment/6257867-nj-turns-away-russian-diesel/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Sherrill calls Trump diesel deal with Putin ‘illegal’ and blocks Russian oil tanker from New Jersey ports",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4822016/sherrill-alerted-port-operators-trump-diesel-deal-illegal-block-russian-oil-tanker-new-jersey/"
+        }
+      ]
+    },
+    {
       "id": "unemployment-2026-12-03",
       "date": "2026-12-03",
       "topic": "Unemployment",
@@ -27,28 +113,6 @@
           "lean": "Lean Right",
           "title": "Jobless claims plunge to lowest level since 1969",
           "url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
-        }
-      ]
-    },
-    {
-      "id": "diesel-2026-12-02",
-      "date": "2026-12-02",
-      "topic": "Diesel prices",
-      "chartId": "chart-diesel",
-      "headlines": [
-        {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Russian diesel tankers blocked from entering New Jersey port",
-          "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/"
-        },
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "Trump-Putin diesel deal on the brink as last tanker carrying 300,000 barrels retreats from US",
-          "url": "https://www.foxnews.com/us/trump-putin-diesel-deal-brink-tanker-carrying-300k-barrels-turns-us"
         }
       ]
     },
@@ -99,49 +163,6 @@
           "lean": "Lean Left",
           "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
           "url": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations"
-        }
-      ]
-    },
-    {
-      "id": "markets-2026-11-27",
-      "date": "2026-11-27",
-      "topic": "Stock market",
-      "headlines": [
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Nasdaq marks best week in 7 months as tech stocks rebound",
-          "url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/"
-        },
-        {
-          "outletId": "breitbart",
-          "outlet": "Breitbart",
-          "lean": "Right",
-          "title": "Stocks Surge Higher, Dow Up Nearly 600, Nasdaq Jumps 2.3%",
-          "url": "https://www.breitbart.com/economy/2026/11/27/stocks-surge-higher/"
-        }
-      ]
-    },
-    {
-      "id": "gasoline-2026-11-25",
-      "date": "2026-11-25",
-      "topic": "Gas prices",
-      "chartId": "chart-gas",
-      "headlines": [
-        {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "Inflation remains uncomfortably high despite a retreat in gas prices as challenges mount for the Fed",
-          "url": "https://apnews.com/article/consumer-spending-prices-inflation-tariffs-31fab1e32dda1ad3a29c192f620d5733?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "outletId": "pbsnewshour",
-          "outlet": "PBS NewsHour",
-          "lean": "Lean Left",
-          "title": "Inflation remains stubbornly high, despite a drop in gas prices",
-          "url": "https://www.pbs.org/newshour/economy/inflation-remains-stubbornly-high-despite-a-drop-in-gas-prices"
         }
       ]
     }

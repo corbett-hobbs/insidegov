@@ -2,6 +2,34 @@
   "asOf": "2026-12-04",
   "stories": [
     {
+      "id": "enforcement-2026-12-04",
+      "date": "2026-12-04",
+      "topic": "Immigration enforcement",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Chinese Princeton student ordered to be released from ICE detention facility",
+          "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release"
+        },
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Princeton student released from ICE custody after judge's order",
+          "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "ICE releases Chinese Princeton graduate student after judge’s order",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4823909/ice-release-chinese-graduate-student-judge-order-princeton/"
+        }
+      ]
+    },
+    {
       "id": "asylum_status-2026-12-03",
       "date": "2026-12-03",
       "topic": "Asylum and legal status",
@@ -14,11 +42,11 @@
           "url": "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749"
         },
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
+          "outletId": "nytimes",
+          "outlet": "New York Times",
           "lean": "Lean Left",
-          "title": "Judge orders immediate release of Princeton student detained by ICE",
-          "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/"
+          "title": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
+          "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
         }
       ]
     },
@@ -50,18 +78,18 @@
       "topic": "Immigration enforcement",
       "headlines": [
         {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "ICE agent Gregory Morgan faces 6 years in prison in case that could open ‘floodgates’ for prosecutions, lawyers warn",
-          "url": "https://nypost.com/2026/11/29/us-news/ice-agent-gregory-morgan-faces-six-years-in-prison-in-case-that-could-open-floodgates-for-prosecutions-lawyers-warn/"
-        },
-        {
           "outletId": "foxnews",
           "outlet": "Fox News",
           "lean": "Right",
           "title": "ICE agent faces six years in prison in case that could open 'floodgates' for prosecutions, lawyers warn",
           "url": "https://www.foxnews.com/politics/ice-agent-faces-six-years-prison-case-could-open-floodgates-prosecutions-lawyers-warn"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "ICE agent Gregory Morgan faces 6 years in prison in case that could open ‘floodgates’ for prosecutions, lawyers warn",
+          "url": "https://nypost.com/2026/11/29/us-news/ice-agent-gregory-morgan-faces-six-years-in-prison-in-case-that-could-open-floodgates-for-prosecutions-lawyers-warn/"
         }
       ]
     },
@@ -111,27 +139,6 @@
           "lean": "Right",
           "title": "Trump's birthright citizenship restrictions struck down again by DC federal judge he called 'hater'",
           "url": "https://www.foxnews.com/politics/trumps-birthright-citizenship-restrictions-struck-down-dc-federal-judge-called-hater"
-        }
-      ]
-    },
-    {
-      "id": "enforcement-2026-11-24",
-      "date": "2026-11-24",
-      "topic": "Immigration enforcement",
-      "headlines": [
-        {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "DOJ directs array of litigators to help with ICE detainee lawsuits",
-          "url": "https://www.cbsnews.com/news/ice-detainee-lawsuits-justice-department-non-immigration-attorneys/"
-        },
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "DOJ lawyers ordered to swarm 'frivolous' 97,000-lawsuit wave from ICE detainees",
-          "url": "https://www.foxnews.com/politics/doj-lawyers-ordered-swarm-frivolous-97000-lawsuit-wave-ice-detainees"
         }
       ]
     }
