@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "stories": [
     {
       "id": "jobs-2026-12-04",
@@ -41,13 +41,6 @@
           "lean": "Lean Left",
           "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
           "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
-        },
-        {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-          "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         },
         {
           "outletId": "nypost",
