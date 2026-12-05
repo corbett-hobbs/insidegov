@@ -284,6 +284,36 @@
       ],
       "reason": "Both Fox News and CNBC report the same current development, a potential federal government shutdown over funding; the Bowser tax-credit story is local DC news.",
       "chart": ""
+    },
+    "5563579f3e2ebac74c5f": {
+      "at": "2026-12-05T07:28:14.827Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+        "https://thehill.com/business/6257618-us-november-jobs-data/",
+        "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+      ],
+      "reason": "Most outlets reported the same BLS November jobs report showing a 6,000 payroll decline, which is the central subject of the monthly nonfarm payroll chart.",
+      "chart": ""
+    },
+    "b4d1269c30ff654be311": {
+      "at": "2026-12-05T07:28:14.827Z",
+      "keep": [],
+      "reason": "Each headline is a different single-outlet story (economy report, airport arrests, detention deaths inquiry, streamer arrest, Princeton student release), so no development is reported by multiple outlets.",
+      "chart": ""
+    },
+    "6594b70d4b0dbf70ce6a": {
+      "at": "2026-12-05T07:28:14.827Z",
+      "keep": [],
+      "reason": "The headlines cover a single local police-reported shooting by an ICE agent in Texas, which is a local incident rather than a national government action or announcement; the hunger-strike story is a different development reported by only one outlet; and neither border encounters nor ICE removals measures shootings, so no chart fits.",
+      "chart": ""
+    },
+    "1f8ddf21158d6b4c8a72": {
+      "at": "2026-12-05T07:28:14.827Z",
+      "keep": [],
+      "reason": "No single U.S. development is reported by multiple outlets: the two Trump-Fed headlines cover different angles, and the rest concern India, the UK, or a jobs story.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -300,7 +330,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-04"
+      "last": "2026-12-05"
     },
     "119-pub-142": {
       "outlets": [
@@ -313,7 +343,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-04"
+      "last": "2026-12-05"
     },
     "119-pub-43": {
       "outlets": [
