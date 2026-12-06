@@ -1,6 +1,35 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "stories": [
+    {
+      "id": "fed_rates-2026-12-06",
+      "date": "2026-12-06",
+      "topic": "Federal Reserve and interest rates",
+      "chartId": "chart-ff",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+          "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence'",
+          "url": "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence"
+        }
+      ]
+    },
     {
       "id": "jobs-2026-12-04",
       "date": "2026-12-04",
@@ -135,27 +164,6 @@
           "lean": "Right",
           "title": "Gasoline prices fall below $3.50 a gallon for first time since March",
           "url": "https://nypost.com/2026/12/02/business/gasoline-prices-fall-below-3-50-a-gallon-for-first-time-since-march/"
-        }
-      ]
-    },
-    {
-      "id": "budget_taxes-2026-11-30",
-      "date": "2026-11-30",
-      "topic": "Federal budget and taxes",
-      "headlines": [
-        {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Congress returns with short timeline to avoid government shutdown",
-          "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
-        },
-        {
-          "outletId": "npr",
-          "outlet": "NPR",
-          "lean": "Lean Left",
-          "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations"
         }
       ]
     }
