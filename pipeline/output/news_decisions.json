@@ -9,18 +9,18 @@
       "groupId": "crime-policing",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
-        },
-        {
           "outletId": "nbcnews",
           "outlet": "NBC News",
           "lean": "Lean Left",
           "title": "Supreme Court allows Fort Hood shooter’s execution to move forward",
           "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189"
+        },
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Supreme Court declines to stop execution of Fort Hood shooter",
+          "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/"
         },
         {
           "outletId": "wsj",
