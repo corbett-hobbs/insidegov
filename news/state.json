@@ -1,79 +1,5 @@
 {
   "checks": {
-    "5464aba2caaa400f5263": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [],
-      "reason": "The development is Trump's batch of 63 pardons and commutations; the Clean Air Act angle appears in only some headlines and is incidental to the emissions-rules topic, and no pick_chart entry directly measures pardons or emissions rules.",
-      "chart": ""
-    },
-    "69964eb73d5439a4a976": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [],
-      "reason": "Headlines 2, 4, and 5 cover New Jersey blocking Russian diesel tankers, a state-level action tied to a federal deal; its national significance is unclear and the story is not about retail diesel prices, so I left it out. Headline 1 (Exxon production) and 3 (Vin Diesel) are unrelated.",
-      "chart": ""
-    },
-    "67070141f23a0e5318ed": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [],
-      "reason": "Each development appears in only one outlet, except the Canadian streamer arrest (Fox News and NYT), which is a single individual arrest rather than a development of national significance; no pick_chart measures ICE arrests, so no chart is linked.",
-      "chart": ""
-    },
-    "f35d43a18530b1fc1db5": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [
-        "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
-        "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/",
-        "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
-        "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
-      ],
-      "reason": "Both outlets report the same Dec 4, 2026 U.S. stock selloff (Nasdaq/stocks drop), though they attribute it to tech worries and weak jobs data; CNBC's jobs-drop headline is a separate development and is excluded.",
-      "chart": ""
-    },
-    "5d5d084e753df765c442": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [
-        "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
-        "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
-      ],
-      "reason": "Axios and Fox Business both report the same official weekly jobless claims figure falling to a multidecade low; the November jobs report appears in only one headline, and the NYT piece is analysis.",
-      "chart": ""
-    },
-    "7e1c6336c60ba72ae1dc": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [
-        "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
-        "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/",
-        "https://thehill.com/business/6257618-us-november-jobs-data/",
-        "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-        "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
-      ],
-      "reason": "Six outlets report the same BLS November jobs report showing a 6,000 payroll decline; other items are ADP data, previews, live blogs, analysis, or Fed commentary.",
-      "chart": ""
-    },
-    "f88dc5cbaf85619a7277": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [],
-      "reason": "Headlines cover Trump's phone calls with Jeffries and Warsh; none reports a Fed rate decision, policy action, or official figure, so the fed funds rate topic is not central.",
-      "chart": ""
-    },
-    "e03e810542622e33b454": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [],
-      "reason": "No single development where CPI is central: the Trump–Fed Warsh call stories concern Fed rates and the economy, with inflation only incidental, and the remaining headlines are foreign, opinion-like, or about other topics.",
-      "chart": ""
-    },
-    "e143b0446bc13724216f": {
-      "at": "2026-12-04T16:53:00.939Z",
-      "keep": [
-        "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-        "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
-        "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
-        "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
-      ],
-      "reason": "All four cover one court ruling ordering ICE to release a Princeton student with a pending asylum claim; legal status is central, though it is a single individual case.",
-      "chart": ""
-    },
     "d23771c1ae01f67f6814": {
       "at": "2026-12-04T23:48:45.114Z",
       "keep": [
@@ -215,16 +141,31 @@
       "keep": [],
       "reason": "The headlines cover a single local police-reported shooting involving an ICE agent in San Antonio, which is local news rather than a national development, and neither chart measures shootings.",
       "chart": ""
+    },
+    "f20d52c77c56ce95d344": {
+      "at": "2026-12-06T21:46:13.175Z",
+      "keep": [],
+      "reason": "Headlines 1-2 are local DC news on a tax credit opt-in, headline 3 is about a venture fund, and headlines 4-5 (one HuffPost headline, duplicated) center on war-powers leverage with shutdown only as context; no single shared federal budget development is clearly central, and no listed chart measures a shutdown.",
+      "chart": ""
+    },
+    "20403a88d5b808072349": {
+      "at": "2026-12-06T21:46:13.175Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike",
+        "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence",
+        "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+      ],
+      "reason": "Three outlets report the same December 6 development: Trump publicly demanding a \"giant\" Fed rate cut, which is central to the federal funds rate chart. Headline 1 covers a different development (a phone call from Warsh), so it is excluded.",
+      "chart": ""
+    },
+    "9ff18be3f19e047dbff6": {
+      "at": "2026-12-06T21:46:13.175Z",
+      "keep": [],
+      "reason": "Headlines concern congressional pressure and a threat over Nvidia chip export controls, which is not a trade deal or talks story, and neither the trade balance nor the tariff chart measures it.",
+      "chart": ""
     }
   },
-  "dispatched": {
-    "indicators-freshness.yml": {
-      "release": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "since": "2026-12-04T16:53:00.939Z",
-      "at": "2026-12-04T16:53:00.939Z",
-      "count": 1
-    }
-  },
+  "dispatched": {},
   "laws": {
     "119-pub-133": {
       "outlets": [
