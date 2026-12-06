@@ -274,6 +274,18 @@
       "keep": [],
       "reason": "All six headlines cover one local incident, an ICE agent shooting a man in Texas, which is not a national policy development. Neither chart measures shootings or enforcement incidents.",
       "chart": ""
+    },
+    "fee6a4fcb9d09dab8c35": {
+      "at": "2026-12-06T03:52:37.782Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+        "https://thehill.com/business/6257618-us-november-jobs-data/",
+        "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+      ],
+      "reason": "Five outlets report the same current development: the BLS November jobs report showed a 6,000 job loss, directly the payroll change the chart measures. Excluded ADP reports, previews, analysis, a Fed-focus piece, and the Bloomberg live blog.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -290,7 +302,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-05"
+      "last": "2026-12-06"
     },
     "119-pub-142": {
       "outlets": [
@@ -303,7 +315,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-05"
+      "last": "2026-12-06"
     },
     "119-pub-43": {
       "outlets": [
