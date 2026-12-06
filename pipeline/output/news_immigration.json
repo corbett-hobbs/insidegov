@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "stories": [
     {
       "id": "enforcement-2026-12-04",
@@ -47,13 +47,6 @@
           "lean": "Lean Left",
           "title": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
           "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "ICE releases Chinese Princeton graduate student after judge’s order",
-          "url": "https://www.washingtonexaminer.com/policy/immigration/4823909/ice-release-chinese-graduate-student-judge-order-princeton/"
         }
       ]
     },
