@@ -1,35 +1,5 @@
 {
   "checks": {
-    "5563579f3e2ebac74c5f": {
-      "at": "2026-12-05T07:28:14.827Z",
-      "keep": [
-        "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
-        "https://thehill.com/business/6257618-us-november-jobs-data/",
-        "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-        "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
-      ],
-      "reason": "Most outlets reported the same BLS November jobs report showing a 6,000 payroll decline, which is the central subject of the monthly nonfarm payroll chart.",
-      "chart": ""
-    },
-    "b4d1269c30ff654be311": {
-      "at": "2026-12-05T07:28:14.827Z",
-      "keep": [],
-      "reason": "Each headline is a different single-outlet story (economy report, airport arrests, detention deaths inquiry, streamer arrest, Princeton student release), so no development is reported by multiple outlets.",
-      "chart": ""
-    },
-    "6594b70d4b0dbf70ce6a": {
-      "at": "2026-12-05T07:28:14.827Z",
-      "keep": [],
-      "reason": "The headlines cover a single local police-reported shooting by an ICE agent in Texas, which is a local incident rather than a national government action or announcement; the hunger-strike story is a different development reported by only one outlet; and neither border encounters nor ICE removals measures shootings, so no chart fits.",
-      "chart": ""
-    },
-    "1f8ddf21158d6b4c8a72": {
-      "at": "2026-12-05T07:28:14.827Z",
-      "keep": [],
-      "reason": "No single U.S. development is reported by multiple outlets: the two Trump-Fed headlines cover different angles, and the rest concern India, the UK, or a jobs story.",
-      "chart": ""
-    },
     "ac14f7c146f90a398a2a": {
       "at": "2026-12-05T17:02:58.655Z",
       "keep": [],
@@ -125,6 +95,36 @@
         "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
       ],
       "reason": "Headlines 2 and 3 both report Trump's public demand for a 'giant' Fed rate cut; headline 1 covers a different development (a Warsh phone call).",
+      "chart": ""
+    },
+    "dcc84a2ae0fcb1e49cfd": {
+      "at": "2026-12-07T15:01:48.222Z",
+      "keep": [
+        "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence",
+        "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+      ],
+      "reason": "Two outlets report the same current development: Trump publicly demanding a \"giant\" Fed rate cut; headline 1 (Warsh call) and 4 (Fed-hike preview/analysis) are different developments or analysis.",
+      "chart": ""
+    },
+    "bf115b8195b590ad35dc": {
+      "at": "2026-12-07T15:01:48.222Z",
+      "keep": [],
+      "reason": "Neither headline reports a U.S. inflation development: one is a lifestyle piece on dating costs, and the other is about a European Central Bank official.",
+      "chart": ""
+    },
+    "ec6c8eb4d507d1ada5a5": {
+      "at": "2026-12-07T15:01:48.222Z",
+      "keep": [],
+      "reason": "Only one headline is about a U.S. Venezuela oil development (a White House warning, from a single outlet), and the total-imports chart does not directly measure it; the HuffPost headline is about an unrelated book deal.",
+      "chart": ""
+    },
+    "13a1561cb05cfc208730": {
+      "at": "2026-12-07T15:01:48.222Z",
+      "keep": [
+        "https://thehill.com/regulation/court-battles/6263166-supreme-court-geo-group-minimum-wage-detainees/",
+        "https://thehill.com/regulation/court-battles/6263166-supreme-court-geo-group-minimum-wage-detainees/"
+      ],
+      "reason": "Both The Hill headlines report the Supreme Court declining a detainee wage case against an ICE facility operator, a court action where ICE detention is central; the Texas shooting is a local police incident and the Madigan item is unrelated.",
       "chart": ""
     }
   },
