@@ -12567,6 +12567,12 @@
 "119-pub-146": [["HSAS",[],["referred to"]],["SSAS",[],["discharged from","referred to"]]],
 "119-pub-147": [["HSII",[],["referred to"]],["SSEG",[],["markup by","referred to","reported by"]]],
 "119-pub-148": [["HSWM",[],["markup by","referred to","reported by"]],["SSFI",[],["discharged from","referred to"]]],
-"119-pub-149": [["HSVR",["HSVR09"],["referred to"]]]
+"119-pub-149": [["HSVR",["HSVR09"],["referred to"]]],
+"119-pub-150": [["HSII",["HSII24"],["discharged from","markup by","referred to","reported by"]],["SLIA",[],["markup by","referred to","reported by"]]],
+"119-pub-151": [["HSII",["HSII24"],["discharged from","markup by","referred to","reported by"]],["SLIA",[],["hearings by (full committee)","markup by","referred to","reported by"]]],
+"119-pub-152": [["HSII",["HSII10"],["discharged from","markup by","referred to","reported by"]],["SSEG",["SSEG04"],["markup by","referred to","reported by"]]],
+"119-pub-153": [["HSJU",[],["markup by","referred to","reported by"]]],
+"119-pub-154": [["HSII",["HSII10"],["markup by","referred to","reported by"]]],
+"119-pub-155": [["HSWM",[],["markup by","referred to","reported by"]]]
 }
 }
