@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "stories": [
     {
       "id": "ruling_crime-policing-2026-12-04",
@@ -16,18 +16,18 @@
           "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189"
         },
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Supreme Court declines to stop execution of Fort Hood shooter",
-          "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/"
-        },
-        {
           "outletId": "wsj",
           "outlet": "Wall Street Journal",
           "lean": "Center",
           "title": "Supreme Court Lets Execution of Fort Hood Shooter Proceed",
           "url": "https://www.wsj.com/us-news/law/supreme-court-lets-fort-hood-shooters-execution-proceed-1de4a9a2?mod=rss_usnews"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/"
         }
       ]
     },
