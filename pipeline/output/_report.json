@@ -2,13 +2,13 @@
   "sources": [
     {
       "path": "pipeline/raw/voteview/HSall_members.csv",
-      "bytes": 6201422,
-      "sha256": "d78f55120b59534e99f30541469325059f953b210f0ddb6ebb54601c9303c0f6"
+      "bytes": 6201777,
+      "sha256": "b474f38de05b881780b0c9e5bea0cbf467dfaae8de287469771d35fdc5d6d847"
     },
     {
       "path": "pipeline/raw/voteview/HSall_parties.csv",
-      "bytes": 59787,
-      "sha256": "2e87975b147d75a4f5ee5490e939d39f535840cd6734630b3e7912e35f8e8ae4"
+      "bytes": 59802,
+      "sha256": "be635991884bce15f81a8e53969ca4196aedf59abe10915de9f776a853c421b1"
     },
     {
       "path": "pipeline/raw/congress-legislators/legislators-current.yaml",
@@ -39,9 +39,9 @@
       "withBirthday": 12228
     },
     "crosswalk": {
-      "entries": 12632,
+      "entries": 12633,
       "fromCongressLegislators": 12298,
-      "fromVoteview": 334,
+      "fromVoteview": 335,
       "conflicts": 0,
       "voteviewIcpsrsUnresolvable": 3
     },
@@ -59,9 +59,9 @@
       "missingParty": 462
     },
     "ideologyScores": {
-      "total": 50932,
+      "total": 50934,
       "resolution": {
-        "agree": 50932,
+        "agree": 50934,
         "crosswalk": 0,
         "voteview": 0
       },
@@ -118,7 +118,7 @@
         "Donna Christensen [C000380] C106 house VI",
         "Donna Christensen [C000380] C107 house VI"
       ],
-      "scoresWithoutTerm": 156
+      "scoresWithoutTerm": 158
     }
   },
   "committees": {

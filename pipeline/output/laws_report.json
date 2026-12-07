@@ -1049,14 +1049,13 @@
         "chamber_votes": 1582,
         "roll": 423,
         "tally_from_text": 423,
-        "check_exact": 419,
-        "join_clerk": 421,
+        "check_exact": 421,
+        "join_clerk": 423,
         "consent": 617,
         "voice": 505,
         "unstated": 37,
         "check_minor": 2,
-        "nonroll_with_a_voteview_vote_on_the_bill_that_day": 1,
-        "check_unchecked": 2
+        "nonroll_with_a_voteview_vote_on_the_bill_that_day": 1
       }
     },
     "band_counts_by_decade": {
