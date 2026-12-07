@@ -1,10 +1,10 @@
 {
-  "laws": 12649,
+  "laws": 12655,
   "congresses": "93-119",
   "partial_congresses": [
     119
   ],
-  "data_through": "2026-11-23",
+  "data_through": "2026-12-03",
   "sources": [
     {
       "source": "congress-gov",
@@ -280,7 +280,7 @@
       "list_rows_beyond_laws": null,
       "independent_count": 383,
       "pending_without_signing_date": [],
-      "fetched": "2026-11-23",
+      "fetched": "2026-12-07",
       "source_corrections": [],
       "multiple_became_law_dates": []
     },
@@ -358,7 +358,7 @@
       "list_rows_beyond_laws": null,
       "independent_count": 362,
       "pending_without_signing_date": [],
-      "fetched": "2026-11-23",
+      "fetched": "2026-12-07",
       "source_corrections": [],
       "multiple_became_law_dates": []
     },
@@ -371,20 +371,20 @@
       "list_rows_beyond_laws": null,
       "independent_count": 274,
       "pending_without_signing_date": [],
-      "fetched": "2026-11-23",
+      "fetched": "2026-12-07",
       "source_corrections": [],
       "multiple_became_law_dates": []
     },
     {
       "congress": 119,
       "source": "govinfo-billstatus",
-      "laws": 149,
-      "highest_number": 149,
+      "laws": 155,
+      "highest_number": 155,
       "list_rows": null,
       "list_rows_beyond_laws": null,
       "independent_count": null,
       "pending_without_signing_date": [],
-      "fetched": "2026-11-30",
+      "fetched": "2026-12-07",
       "source_corrections": [
         "119-pub-120: Bill Status also lists it on HR 766, which has no signing action; kept S 766"
       ],
@@ -415,22 +415,22 @@
   "policy_areas": {
     "by_name": {
       "Government Operations and Politics": 1825,
-      "Public Lands and Natural Resources": 1353,
+      "Public Lands and Natural Resources": 1355,
       "Commemorations": 1146,
       "Armed Forces and National Security": 907,
       "Economics and Public Finance": 679,
       "Health": 584,
       "International Affairs": 493,
       "Transportation and Public Works": 482,
-      "Native Americans": 409,
-      "Crime and Law Enforcement": 404,
+      "Native Americans": 411,
+      "Crime and Law Enforcement": 405,
       "Agriculture and Food": 288,
       "Finance and Financial Sector": 276,
       "Commerce": 273,
       "Energy": 240,
       "Education": 235,
       "Water Resources Development": 220,
-      "Environmental Protection": 214,
+      "Environmental Protection": 215,
       "Science, Technology, Communications": 214,
       "Law": 201,
       "Foreign Trade and International Finance": 198,
@@ -1045,17 +1045,18 @@
         "check_minor": 3
       },
       "2020s": {
-        "laws": 785,
-        "chamber_votes": 1570,
-        "roll": 421,
-        "tally_from_text": 421,
+        "laws": 791,
+        "chamber_votes": 1582,
+        "roll": 423,
+        "tally_from_text": 423,
         "check_exact": 419,
         "join_clerk": 421,
-        "consent": 612,
-        "voice": 500,
+        "consent": 617,
+        "voice": 505,
         "unstated": 37,
         "check_minor": 2,
-        "nonroll_with_a_voteview_vote_on_the_bill_that_day": 1
+        "nonroll_with_a_voteview_vote_on_the_bill_that_day": 1,
+        "check_unchecked": 2
       }
     },
     "band_counts_by_decade": {
@@ -1095,8 +1096,8 @@
         388
       ],
       "2020s": [
-        452,
-        51,
+        457,
+        52,
         20,
         48,
         214
@@ -1286,8 +1287,8 @@
         62
       ],
       "119": [
-        85,
-        29,
+        90,
+        30,
         6,
         5,
         24
@@ -1417,10 +1418,10 @@
         "fill": "67%"
       },
       "2020s": {
-        "laws": 785,
-        "with_sentence": 726,
+        "laws": 791,
+        "with_sentence": 732,
         "too-long": 59,
-        "fill": "92%"
+        "fill": "93%"
       }
     },
     "length_median": 162,
@@ -1496,7 +1497,7 @@
       "117": 13,
       "118": 8
     },
-    "laws_not_yet_assessed": 149
+    "laws_not_yet_assessed": 155
   },
   "veto_overrides": [
     "93-pub-148 1973-11-07",
@@ -1552,13 +1553,13 @@
       "111-pub-139"
     ],
     "not_in_legislators": [],
-    "resolved": 12634
+    "resolved": 12640
   },
   "cosponsors": {
-    "laws_with_cosponsors": 9435
+    "laws_with_cosponsors": 9438
   },
   "committees": {
-    "laws_with_a_committee": 12180,
+    "laws_with_a_committee": 12186,
     "distinct_ids": 386,
     "ids_with_a_page": 156,
     "share_of_committee_links_with_a_page_by_decade": {
@@ -1567,7 +1568,7 @@
       "1990s": "92% of 3815",
       "2000s": "100% of 3760",
       "2010s": "100% of 2983",
-      "2020s": "100% of 1193"
+      "2020s": "100% of 1202"
     },
     "ids_with_more_than_one_name": [
       "HSED: Education and Workforce Committee / Education and the Workforce Committee",
