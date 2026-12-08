@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-08",
  "endOfBidenPending": 10418,
  "proclamations": [
   {
@@ -554,8 +554,8 @@
   {
    "fy": 2027,
    "term": "trump2",
-   "pardons": 3,
-   "commutations": 0,
+   "pardons": 65,
+   "commutations": 3,
    "group": 0,
    "respites": 0,
    "received": null,
