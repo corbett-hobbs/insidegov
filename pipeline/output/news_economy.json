@@ -1,6 +1,56 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "stories": [
+    {
+      "id": "budget_taxes-2026-12-07",
+      "date": "2026-12-07",
+      "topic": "Federal budget and taxes",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding"
+        },
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+        },
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Trump warns Democrats forcing government shutdown would trigger overseas troop withdrawals, halt foreign aid",
+          "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"
+        }
+      ]
+    },
+    {
+      "id": "inflation-2026-12-07",
+      "date": "2026-12-07",
+      "topic": "Inflation",
+      "chartId": "chart-infl",
+      "headlines": [
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "Consumers’ Inflation Expectations Dip, New York Fed Survey Finds",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds"
+        },
+        {
+          "outletId": "breitbart",
+          "outlet": "Breitbart",
+          "lean": "Right",
+          "title": "Inflation Expectations Fall as Spending Outlook Strengthens",
+          "url": "https://www.breitbart.com/economy/2026/12/07/inflation-expectations-fall-as-spending-outlook-strengthens/"
+        }
+      ]
+    },
     {
       "id": "fed_rates-2026-12-06",
       "date": "2026-12-06",
@@ -99,64 +149,6 @@
           "lean": "Lean Right",
           "title": "Sherrill calls Trump diesel deal with Putin ‘illegal’ and blocks Russian oil tanker from New Jersey ports",
           "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4822016/sherrill-alerted-port-operators-trump-diesel-deal-illegal-block-russian-oil-tanker-new-jersey/"
-        }
-      ]
-    },
-    {
-      "id": "unemployment-2026-12-03",
-      "date": "2026-12-03",
-      "topic": "Unemployment",
-      "chartId": "chart-un",
-      "headlines": [
-        {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "Jobless claims fall to multidecade low",
-          "url": "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism"
-        },
-        {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
-          "url": "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Jobless claims plunge to lowest level since 1969",
-          "url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
-        }
-      ]
-    },
-    {
-      "id": "gasoline-2026-12-01",
-      "date": "2026-12-01",
-      "topic": "Gas prices",
-      "chartId": "chart-gas",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Gas prices fall below $3.50 for the first time since early days of Iran war",
-          "url": "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Gas prices dip below $3.50 for first time since early March: AAA",
-          "url": "https://thehill.com/business/6252264-oil-prices-drive-fuel-drop/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Gasoline prices fall below $3.50 a gallon for first time since March",
-          "url": "https://nypost.com/2026/12/02/business/gasoline-prices-fall-below-3-50-a-gallon-for-first-time-since-march/"
         }
       ]
     }
