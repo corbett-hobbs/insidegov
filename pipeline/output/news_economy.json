@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "stories": [
     {
       "id": "budget_taxes-2026-12-07",
@@ -41,6 +41,13 @@
           "lean": "Center",
           "title": "Consumers’ Inflation Expectations Dip, New York Fed Survey Finds",
           "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Consumers expect inflation to ease, but another concern is growing",
+          "url": "https://www.foxbusiness.com/economy/consumers-expect-inflation-ease-another-concern-growing"
         },
         {
           "outletId": "breitbart",
@@ -124,31 +131,31 @@
       ]
     },
     {
-      "id": "diesel-2026-12-02",
-      "date": "2026-12-03",
-      "topic": "Diesel prices",
-      "chartId": "chart-diesel",
+      "id": "unemployment-2026-12-04",
+      "date": "2026-12-04",
+      "topic": "Unemployment",
+      "chartId": "chart-un",
       "headlines": [
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Russian diesel tankers blocked from entering New Jersey port",
-          "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/"
+          "outletId": "huffpost",
+          "outlet": "HuffPost",
+          "lean": "Left",
+          "title": "U.S. Loses 6,000 Jobs But Unemployment Falls As Retirements, Immigration Crackdown Reshape Job Market",
+          "url": "https://www.huffpost.com/entry/economy-jobs-report-unexpected_n_6b12c3c5e4b0a71739b04710"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "New Jersey turns away tankers carrying Russian diesel",
-          "url": "https://thehill.com/policy/energy-environment/6257867-nj-turns-away-russian-diesel/"
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "US economy unexpectedly loses 6,000 jobs in November, unemployment at 4%",
+          "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/"
         },
         {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Sherrill calls Trump diesel deal with Putin ‘illegal’ and blocks Russian oil tanker from New Jersey ports",
-          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4822016/sherrill-alerted-port-operators-trump-diesel-deal-illegal-block-russian-oil-tanker-new-jersey/"
+          "outletId": "breitbart",
+          "outlet": "Breitbart",
+          "lean": "Right",
+          "title": "U.S. Economy Lost Jobs In November—But Unemployment Fell",
+          "url": "https://www.breitbart.com/economy/2026/12/04/u-s-economy-lost-jobs-in-november/"
         }
       ]
     }

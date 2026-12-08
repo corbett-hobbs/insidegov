@@ -1,6 +1,35 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-08",
   "stories": [
+    {
+      "id": "trade_deficit-2026-12-08",
+      "date": "2026-12-08",
+      "topic": "Trade deficit",
+      "chartId": "trade-balance",
+      "headlines": [
+        {
+          "outletId": "bea",
+          "outlet": "Bureau of Economic Analysis",
+          "lean": "Data",
+          "title": "U.S. International Trade in Goods and Services, October 2026",
+          "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+        },
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+          "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "US Trade Deficit Widens as Technology Import Surge Continues",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues"
+        }
+      ]
+    },
     {
       "id": "trade_deals-2026-11-30",
       "date": "2026-11-30",
@@ -19,6 +48,35 @@
           "lean": "Center",
           "title": "US issues rare warning over risks of doing business in China",
           "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "tariff.CHN-2026-11-24",
+      "date": "2026-11-25",
+      "topic": "Tariffs involving China",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "huffpost",
+          "outlet": "HuffPost",
+          "lean": "Left",
+          "title": "U.S. Ready To Slap Tariffs On China, EU And Others Over Subsidized Production, Sources Say",
+          "url": "https://www.huffpost.com/entry/trump-tariffs-subsidized-production_n_6b06b4b1e4b01a3571b9445d"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
+          "url": "https://www.wsj.com/logistics-report/china-and-other-countries-face-higher-u-s-tariffs-over-industrial-subsidies-399e2747?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Trump admin to raise tariffs on China, EU, other trading partners",
+          "url": "https://www.foxbusiness.com/fox-news-global-economy/trump-admin-raise-tariffs-china-eu-other-trading-partners"
         }
       ]
     },
@@ -48,56 +106,6 @@
           "lean": "Right",
           "title": "Trump eyes tariff blitz on China, EU, Mexico and Japan",
           "url": "https://nypost.com/2026/11/24/business/trump-eyes-tariff-blitz-on-china-eu-mexico-and-japan/"
-        }
-      ]
-    },
-    {
-      "id": "tariff.CHN-2026-11-24",
-      "date": "2026-11-24",
-      "topic": "Tariffs involving China",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "U.S. Ready To Slap Tariffs On China, EU And Others Over Subsidized Production, Sources Say",
-          "url": "https://www.huffpost.com/entry/trump-tariffs-subsidized-production_n_6b06b4b1e4b01a3571b9445d"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "US Readies Tariff Hike on China, EU Goods as Soon as Tuesday",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-24/us-readies-tariff-hike-on-china-eu-goods-as-soon-as-tuesday"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Trump admin to raise tariffs on China, EU, other trading partners",
-          "url": "https://www.foxbusiness.com/fox-news-global-economy/trump-admin-raise-tariffs-china-eu-other-trading-partners"
-        }
-      ]
-    },
-    {
-      "id": "trade_deals-2026-11-23",
-      "date": "2026-11-23",
-      "topic": "Trade deals and talks",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy",
-          "url": "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Trump admin adds Megaspeed to Commerce Department trade blacklist after Nvidia scandal",
-          "url": "https://www.foxbusiness.com/politics/trump-admin-adds-megaspeed-commerce-department-trade-blacklist-after-nvidia-scandal"
         }
       ]
     }
