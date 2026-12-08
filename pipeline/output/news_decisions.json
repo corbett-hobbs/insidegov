@@ -1,6 +1,29 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "stories": [
+    {
+      "id": "ruling_abortion-privacy-lgbtq-2026-12-07",
+      "date": "2026-12-07",
+      "topic": "Supreme Court rulings on abortion, privacy and LGBTQ rights",
+      "chartId": "how-many-cases-does-the-court-decide",
+      "groupId": "abortion-privacy-lgbtq",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Supreme Court probes parental challenge to state rules for transgender runaways",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-whether-parents-can-challenge-state-rules-transge-rcna610300"
+        },
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Supreme Court hears case on parental rights, transgender minors",
+          "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/"
+        }
+      ]
+    },
     {
       "id": "ruling_crime-policing-2026-12-04",
       "date": "2026-12-04",
@@ -16,18 +39,18 @@
           "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189"
         },
         {
+          "outletId": "npr",
+          "outlet": "NPR",
+          "lean": "Lean Left",
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+        },
+        {
           "outletId": "wsj",
           "outlet": "Wall Street Journal",
           "lean": "Center",
           "title": "Supreme Court Lets Execution of Fort Hood Shooter Proceed",
           "url": "https://www.wsj.com/us-news/law/supreme-court-lets-fort-hood-shooters-execution-proceed-1de4a9a2?mod=rss_usnews"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
-          "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/"
         }
       ]
     },
