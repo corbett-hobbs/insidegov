@@ -1,11 +1,5 @@
 {
   "checks": {
-    "bebd3438031a6767a132": {
-      "at": "2026-12-06T13:14:52.338Z",
-      "keep": [],
-      "reason": "The headlines cover a single local police-reported shooting involving an ICE agent in San Antonio, which is local news rather than a national development, and neither chart measures shootings.",
-      "chart": ""
-    },
     "f20d52c77c56ce95d344": {
       "at": "2026-12-06T21:46:13.175Z",
       "keep": [],
@@ -111,13 +105,63 @@
       "keep": [],
       "reason": "Only two headlines: the WSJ piece describes the Supreme Court taking up a deportation tool with no clear ruling, and the Guardian story is about a French deportation case, which is foreign news with no U.S. policy angle; no single shared development.",
       "chart": ""
+    },
+    "32fed7c5566dea22c931": {
+      "at": "2026-12-08T16:32:23.266Z",
+      "keep": [
+        "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
+        "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
+        "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+        "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
+        "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
+        "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
+        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+        "https://nypost.com/2026/12/08/us-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-government-shuts-down-memo/",
+        "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+        "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down"
+      ],
+      "reason": "Most outlets reported the same development: Trump and the Pentagon threatening to pull troops from Europe and halt Ukraine aid if the government shuts down. No listed chart directly measures this shutdown contingency, so no chart is linked. The Hill and Politico headlines were excluded as analysis or too generic.",
+      "chart": ""
+    },
+    "8b499d6f7c67006cae1f": {
+      "at": "2026-12-08T16:32:23.266Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues",
+        "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html"
+      ],
+      "reason": "Both headlines report the same new official trade figure: the U.S. trade deficit widened in the latest monthly data, which is the chart's central topic.",
+      "chart": ""
+    },
+    "c97fe8704687cdb76aef": {
+      "at": "2026-12-08T16:32:23.266Z",
+      "keep": [],
+      "reason": "Headlines are analysis or commentary about an anticipated Fed rate increase, not a clearly reported current development, so none qualify.",
+      "chart": ""
+    },
+    "4e2d2ce0c54a52b84ce8": {
+      "at": "2026-12-08T16:32:23.266Z",
+      "keep": [],
+      "reason": "Headlines mostly cover the Nvidia/Jensen Huang hearing and Vance's comments on chip export controls, which no outlet frames as one trade deal or talks development, and the Mauritius and China-EU items are not U.S. trade developments; neither pick_chart option measures these stories.",
+      "chart": ""
+    },
+    "c03d52616eb8769f15da": {
+      "at": "2026-12-08T16:32:23.266Z",
+      "keep": [],
+      "reason": "No two headlines report the same U.S. inflation development: the rest are a consumer-dating feature, a local pizza price story, a Bank of Canada story, and a consumer-expectations piece.",
+      "chart": ""
     }
   },
   "dispatched": {
     "encounters-freshness.yml": {
       "release": "https://www.cbp.gov/newsroom/local-media-release/coordinated-border-patrol-response-leads-17-apprehensions-ajo",
       "since": "2026-12-08T04:15:21.017Z",
-      "at": "2026-12-08T04:15:21.017Z",
+      "at": "2026-12-08T16:32:23.266Z",
+      "count": 2
+    },
+    "trade-freshness.yml": {
+      "release": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "since": "2026-12-08T16:32:23.266Z",
+      "at": "2026-12-08T16:32:23.266Z",
       "count": 1
     }
   },
