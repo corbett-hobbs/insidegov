@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-08",
   "stories": [
+    {
+      "id": "removals-2026-12-08",
+      "date": "2026-12-08",
+      "topic": "Deportations",
+      "chartId": "chart-removals",
+      "headlines": [
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Supreme Court to weigh Trump's \"third-country\" deportation policy",
+          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+        },
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "Supreme Court will consider deportations of people to countries other than their own",
+          "url": "https://apnews.com/article/deportations-removal-third-country-trump-immigration-abb44d2b009b2e2d25f22326f5875a53?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ]
+    },
     {
       "id": "enforcement-2026-12-04",
       "date": "2026-12-04",
@@ -47,6 +69,13 @@
           "lean": "Lean Left",
           "title": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
           "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "ICE releases Chinese Princeton graduate student after judge’s order",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4823909/ice-release-chinese-graduate-student-judge-order-princeton/"
         }
       ]
     },
@@ -118,27 +147,6 @@
           "lean": "Lean Right",
           "title": "Judge Christopher Cooper blocks Trump’s second attempt at limiting birthright citizenship",
           "url": "https://www.washingtonexaminer.com/news/justice/4815735/judge-blocks-trump-second-attempt-birthright-citizenship/"
-        }
-      ]
-    },
-    {
-      "id": "immigration_courts-2026-11-25",
-      "date": "2026-11-25",
-      "topic": "Immigration court rulings",
-      "headlines": [
-        {
-          "outletId": "newsweek",
-          "outlet": "Newsweek",
-          "lean": "Center",
-          "title": "Federal Judge Blocks Trump’s Birthright Citizenship Order",
-          "url": "https://www.newsweek.com/federal-judge-blocks-trump-birthright-citizenship-lawsuit-12768697"
-        },
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "Trump's birthright citizenship restrictions struck down again by DC federal judge he called 'hater'",
-          "url": "https://www.foxnews.com/politics/trumps-birthright-citizenship-restrictions-struck-down-dc-federal-judge-called-hater"
         }
       ]
     }
