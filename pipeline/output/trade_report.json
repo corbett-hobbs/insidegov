@@ -3,7 +3,7 @@
     "country.xlsx": {
       "rows": 9217,
       "first_period": "1985-01",
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "note": "output window starts 1991-01"
     },
     "gands.xlsx": {
@@ -13,9 +13,9 @@
       "note": "annual BOP, output window starts 1991"
     },
     "duties (census api)": {
-      "rows": 50525,
+      "rows": 50777,
       "first_period": "2010-01",
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "country_year_rows": 3942
     },
     "duties (usitc dataweb bridge)": {
@@ -37,21 +37,21 @@
     "distinct_country_codes": 241
   },
   "rows": {
-    "trade_national": 999,
+    "trade_national": 1001,
     "trade_by_country": 8544,
-    "duties_national": 405,
+    "duties_national": 406,
     "duties_by_country": 7770
   },
   "coverage": {
     "trade_by_country": {
       "first_year": 1991,
       "last_year": 2026,
-      "last_month": 9
+      "last_month": 10
     },
     "duties_by_country": {
       "first_year": 1993,
       "last_year": 2026,
-      "last_period": "2026-09"
+      "last_period": "2026-10"
     }
   },
   "reconciliation": {
@@ -79,7 +79,7 @@
     "coverage": {
       "first_year": 2010,
       "last_year": 2026,
-      "last_year_months": 9
+      "last_year_months": 10
     },
     "rows": 7904,
     "partners": 236,
@@ -93,7 +93,7 @@
     },
     "heading_coverage_of_goods_value": {
       "median": 0.696,
-      "p10": 0.44
+      "p10": 0.439
     },
     "reconciliation": {
       "tolerances": {
@@ -105,25 +105,25 @@
         "nationalShare": 0.001
       },
       "worst_chapters_vs_goods_file_share_partners_over_100m_usd_millions": {
-        "key": "GRD|2026 exports",
-        "got": 151.457005,
-        "want": 151.7,
-        "gap": 0.2429949999999792,
-        "share": 0.0016018127883980172
+        "key": "KGZ|2026 exports",
+        "got": 155.736961,
+        "want": 155.5,
+        "gap": 0.23696100000000797,
+        "share": 0.00152386495176854
       },
       "worst_chapters_vs_goods_file_abs_usd_millions": {
         "key": "PLW|2026 imports",
-        "got": 0.399903,
+        "got": 0.448986,
         "want": 0.1,
-        "gap": 0.29990300000000003,
-        "share": 2.9990300000000003
+        "gap": 0.348986,
+        "share": 3.48986
       },
       "canada_exports_year_in_progress_usd_millions": {
         "key": "CAN|2026 exports",
-        "got": 264039.032991,
-        "want": 265873.8,
-        "gap": 1834.7670090000029,
-        "share": 0.006900894367929457
+        "got": 294188.674108,
+        "want": 295772.1,
+        "gap": 1583.4258919999702,
+        "share": 0.005353533656487445
       },
       "worst_chapter_duties_vs_duties_file": {
         "key": "ABW|2010 duties",
@@ -159,7 +159,7 @@
     "coverage": {
       "first_year": 2010,
       "last_year": 2026,
-      "last_year_months": 9
+      "last_year_months": 10
     },
     "rows": 7904,
     "partners": 236,
@@ -181,25 +181,25 @@
         "nationalShare": 0.001
       },
       "worst_vs_goods_file_share_partners_over_100m_usd_millions": {
-        "key": "GRD|2026 exports",
-        "got": 151.457005,
-        "want": 151.7,
-        "gap": 0.2429949999999792,
-        "share": 0.0016018127883980172
+        "key": "KGZ|2026 exports",
+        "got": 155.736961,
+        "want": 155.5,
+        "gap": 0.23696100000000797,
+        "share": 0.00152386495176854
       },
       "worst_vs_goods_file_abs_usd_millions": {
         "key": "PLW|2026 imports",
-        "got": 0.399903,
+        "got": 0.448986,
         "want": 0.1,
-        "gap": 0.29990300000000003,
-        "share": 2.9990300000000003
+        "gap": 0.348986,
+        "share": 3.48986
       },
       "canada_exports_year_in_progress_usd_millions": {
         "key": "CAN|2026 exports",
-        "got": 264039.032991,
-        "want": 265873.8,
-        "gap": 1834.7670090000029,
-        "share": 0.006900894367929457
+        "got": 294188.674108,
+        "want": 295772.1,
+        "gap": 1583.4258919999702,
+        "share": 0.005353533656487445
       },
       "worst_duties_vs_duties_file": {
         "key": "ABW|2010 duties",
@@ -270,7 +270,7 @@
     "coverage": {
       "first_year": 2010,
       "last_year": 2026,
-      "last_year_months": 9
+      "last_year_months": 10
     },
     "rows": {
       "exports": 30546,
@@ -507,29 +507,29 @@
   ],
   "file_sizes_bytes": {
     "countries.json": 44087,
-    "trade_national.json": 149172,
-    "duties_national.json": 43821,
-    "trade_by_country/* (total)": 2005949,
+    "trade_national.json": 149474,
+    "duties_national.json": 43929,
+    "trade_by_country/* (total)": 2005962,
     "trade_by_country/* (largest year)": 59052,
-    "duties_by_country/* (total)": 3238750,
+    "duties_by_country/* (total)": 3240325,
     "duties_by_country/* (largest year)": 98838,
-    "trade_products/* (total)": 11998033,
+    "trade_products/* (total)": 12007417,
     "trade_products/* (largest partner)": {
       "file": "trade_products/CHN.json",
-      "bytes": 107467
+      "bytes": 107499
     },
-    "trade_products_national.json": 131091,
+    "trade_products_national.json": 131110,
     "trade_products_headings.json": 139950,
-    "trade_products_partners.json": 588010,
-    "trade_enduse/* (total)": 14468762,
+    "trade_products_partners.json": 588151,
+    "trade_enduse/* (total)": 14482332,
     "trade_enduse/* (largest partner)": {
       "file": "trade_enduse/CAN.json",
-      "bytes": 138790
+      "bytes": 138822
     },
-    "trade_enduse_national.json": 152663,
+    "trade_enduse_national.json": 152685,
     "trade_enduse_labels.json": 33943,
-    "trade_enduse_partners.json": 670227,
-    "trade_product_use/* (total)": 2323659,
+    "trade_enduse_partners.json": 670382,
+    "trade_product_use/* (total)": 2324099,
     "trade_product_use/* (largest year)": 141361
   }
 }
