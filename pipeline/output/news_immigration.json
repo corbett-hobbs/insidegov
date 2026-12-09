@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "stories": [
     {
       "id": "removals-2026-12-08",
@@ -15,11 +15,11 @@
           "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
         },
         {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
+          "outletId": "abcnews",
+          "outlet": "ABC News",
           "lean": "Lean Left",
           "title": "Supreme Court will consider deportations of people to countries other than their own",
-          "url": "https://apnews.com/article/deportations-removal-third-country-trump-immigration-abb44d2b009b2e2d25f22326f5875a53?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "url": "https://abcnews.com/Politics/wireStory/supreme-court-deportations-people-countries-138745668"
         }
       ]
     },
@@ -34,13 +34,6 @@
           "lean": "Left",
           "title": "Chinese Princeton student ordered to be released from ICE detention facility",
           "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release"
-        },
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "Chinese Neuroscience Researcher From Princeton University Released From ICE Detention",
-          "url": "https://www.huffpost.com/entry/chinese-neuroscience-researcher-princeton-university-released-ice_n_6b13126ee4b0a71739b159f6"
         },
         {
           "outletId": "washingtonexaminer",
@@ -69,13 +62,6 @@
           "lean": "Lean Left",
           "title": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
           "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "ICE releases Chinese Princeton graduate student after judge’s order",
-          "url": "https://www.washingtonexaminer.com/policy/immigration/4823909/ice-release-chinese-graduate-student-judge-order-princeton/"
         }
       ]
     },
