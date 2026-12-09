@@ -1,27 +1,5 @@
 {
   "checks": {
-    "f20d52c77c56ce95d344": {
-      "at": "2026-12-06T21:46:13.175Z",
-      "keep": [],
-      "reason": "Headlines 1-2 are local DC news on a tax credit opt-in, headline 3 is about a venture fund, and headlines 4-5 (one HuffPost headline, duplicated) center on war-powers leverage with shutdown only as context; no single shared federal budget development is clearly central, and no listed chart measures a shutdown.",
-      "chart": ""
-    },
-    "20403a88d5b808072349": {
-      "at": "2026-12-06T21:46:13.175Z",
-      "keep": [
-        "https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike",
-        "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence",
-        "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
-      ],
-      "reason": "Three outlets report the same December 6 development: Trump publicly demanding a \"giant\" Fed rate cut, which is central to the federal funds rate chart. Headline 1 covers a different development (a phone call from Warsh), so it is excluded.",
-      "chart": ""
-    },
-    "9ff18be3f19e047dbff6": {
-      "at": "2026-12-06T21:46:13.175Z",
-      "keep": [],
-      "reason": "Headlines concern congressional pressure and a threat over Nvidia chip export controls, which is not a trade deal or talks story, and neither the trade balance nor the tariff chart measures it.",
-      "chart": ""
-    },
     "b4836547603f47f340dd": {
       "at": "2026-12-07T03:18:37.257Z",
       "keep": [
@@ -149,20 +127,75 @@
       "keep": [],
       "reason": "No two headlines report the same U.S. inflation development: the rest are a consumer-dating feature, a local pizza price story, a Bank of Canada story, and a consumer-expectations piece.",
       "chart": ""
+    },
+    "edf0a00f69ecfa50f50f": {
+      "at": "2026-12-09T02:29:23.826Z",
+      "keep": [
+        "https://thehill.com/homenews/senate/6264361-senate-gop-megabill-push/",
+        "https://thehill.com/homenews/senate/6264361-senate-gop-megabill-push/",
+        "https://nypost.com/2026/12/08/us-news/house-floats-stopgap-funding-bill-as-senate-moves-to-pass-larger-measure-to-avert-shutdown/",
+        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
+      ],
+      "reason": "Congress is racing to pass funding legislation to avert a government shutdown, the main development most outlets covered; the HuffPost headline centers on Iran war limits, so it was left out.",
+      "chart": ""
+    },
+    "21ad8ef2a7e1ed841d23": {
+      "at": "2026-12-09T02:29:23.826Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
+        "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+        "https://thehill.com/business/6266282-fed-rate-hike-likely-inflation/",
+        "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
+      ],
+      "reason": "Four outlets report the same development: the Fed is expected to raise interest rates at its Wednesday meeting. Opinion, explainer, and the Trump-criticism angle were left out.",
+      "chart": ""
+    },
+    "942dbe322079ae4c82cf": {
+      "at": "2026-12-09T02:29:23.826Z",
+      "keep": [],
+      "reason": "No single U.S. development is reported by multiple outlets: the Guardian piece is a feature, Bloomberg's Takaichi item is Japan commentary, the China items are foreign news, and the Fox Business and CNBC items cover different stories.",
+      "chart": ""
+    },
+    "47f4bd7a222f373b2e6f": {
+      "at": "2026-12-09T02:29:23.826Z",
+      "keep": [],
+      "reason": "Headlines concern a methamphetamine precursor seizure; \"pipeline\" is used metaphorically, so they do not relate to drilling or pipelines.",
+      "chart": ""
+    },
+    "3ed54329a8f10f1c1439": {
+      "at": "2026-12-09T02:29:23.826Z",
+      "keep": [
+        "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+      ],
+      "reason": "Only one headline clearly covers a current deportation development (Supreme Court to hear Trump's third-country deportation policy); the others are about voting, a Venezuelan TPS ruling, or are vague.",
+      "chart": ""
+    },
+    "db91049f6a290368457c": {
+      "at": "2026-12-09T02:29:23.826Z",
+      "keep": [],
+      "reason": "Headlines cover several chip export-control and Jensen Huang hearing angles (threats, congressional calls, fast-track rules, Korea overcapacity), not one shared development, and neither the trade balance nor tariff chart measures export controls.",
+      "chart": ""
+    },
+    "d75d483367353db74768": {
+      "at": "2026-12-09T02:29:23.826Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments (whisky shipment release versus a diplomat's comment on trade talks), so no single shared development is reported.",
+      "chart": ""
     }
   },
   "dispatched": {
     "encounters-freshness.yml": {
       "release": "https://www.cbp.gov/newsroom/local-media-release/coordinated-border-patrol-response-leads-17-apprehensions-ajo",
       "since": "2026-12-08T04:15:21.017Z",
-      "at": "2026-12-08T16:32:23.266Z",
-      "count": 2
+      "at": "2026-12-09T02:29:23.826Z",
+      "count": 3
     },
     "trade-freshness.yml": {
       "release": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
       "since": "2026-12-08T16:32:23.266Z",
-      "at": "2026-12-08T16:32:23.266Z",
-      "count": 1
+      "at": "2026-12-09T02:29:23.826Z",
+      "count": 2
     }
   },
   "laws": {
@@ -171,7 +204,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     "119-pub-142": {
       "outlets": [
@@ -184,7 +217,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     "119-pub-43": {
       "outlets": [
@@ -200,7 +233,7 @@
         "washingtonexaminer"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     }
   }
 }
