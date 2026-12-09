@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "stories": [
     {
       "id": "trade_deficit-2026-12-08",
@@ -52,6 +52,35 @@
       ]
     },
     {
+      "id": "tariff.all-2026-11-25",
+      "date": "2026-11-25",
+      "topic": "Tariffs",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "huffpost",
+          "outlet": "HuffPost",
+          "lean": "Left",
+          "title": "U.S. Plans To Hike Tariffs, Another Controversial Twist In Trump's Economic Policy",
+          "url": "https://www.huffpost.com/entry/trump-tariffs_n_6b06e042e4b03d2283613751"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Trump administration announces new tariffs on 14 countries, including China and Japan",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4814966/new-trump-administration-tariffs-china-eu/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "US proposes new tariffs on 14 trading partners — including China, Japan, EU and India",
+          "url": "https://nypost.com/2026/11/25/business/us-proposes-new-tariffs-on-14-trading-partners-including-china-japan-eu-and-india/"
+        }
+      ]
+    },
+    {
       "id": "tariff.CHN-2026-11-24",
       "date": "2026-11-25",
       "topic": "Tariffs involving China",
@@ -77,35 +106,6 @@
           "lean": "Lean Right",
           "title": "Trump admin to raise tariffs on China, EU, other trading partners",
           "url": "https://www.foxbusiness.com/fox-news-global-economy/trump-admin-raise-tariffs-china-eu-other-trading-partners"
-        }
-      ]
-    },
-    {
-      "id": "tariff.all-2026-11-24",
-      "date": "2026-11-24",
-      "topic": "Tariffs",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "U.S. Plans To Hike Tariffs, Another Controversial Twist In Trump's Economic Policy",
-          "url": "https://www.huffpost.com/entry/trump-tariffs_n_6b06e042e4b03d2283613751"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "New Trump Tariffs Won’t Top Trade Deal Levels, Will Be Targeted",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-24/new-trump-tariffs-won-t-top-trade-deal-levels-will-be-targeted"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Trump eyes tariff blitz on China, EU, Mexico and Japan",
-          "url": "https://nypost.com/2026/11/24/business/trump-eyes-tariff-blitz-on-china-eu-mexico-and-japan/"
         }
       ]
     }
