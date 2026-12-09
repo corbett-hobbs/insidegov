@@ -1,44 +1,5 @@
 {
   "checks": {
-    "b4836547603f47f340dd": {
-      "at": "2026-12-07T03:18:37.257Z",
-      "keep": [
-        "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence",
-        "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
-      ],
-      "reason": "Headlines 2 and 3 both report Trump's public demand for a 'giant' Fed rate cut; headline 1 covers a different development (a Warsh phone call).",
-      "chart": ""
-    },
-    "dcc84a2ae0fcb1e49cfd": {
-      "at": "2026-12-07T15:01:48.222Z",
-      "keep": [
-        "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence",
-        "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
-      ],
-      "reason": "Two outlets report the same current development: Trump publicly demanding a \"giant\" Fed rate cut; headline 1 (Warsh call) and 4 (Fed-hike preview/analysis) are different developments or analysis.",
-      "chart": ""
-    },
-    "bf115b8195b590ad35dc": {
-      "at": "2026-12-07T15:01:48.222Z",
-      "keep": [],
-      "reason": "Neither headline reports a U.S. inflation development: one is a lifestyle piece on dating costs, and the other is about a European Central Bank official.",
-      "chart": ""
-    },
-    "ec6c8eb4d507d1ada5a5": {
-      "at": "2026-12-07T15:01:48.222Z",
-      "keep": [],
-      "reason": "Only one headline is about a U.S. Venezuela oil development (a White House warning, from a single outlet), and the total-imports chart does not directly measure it; the HuffPost headline is about an unrelated book deal.",
-      "chart": ""
-    },
-    "13a1561cb05cfc208730": {
-      "at": "2026-12-07T15:01:48.222Z",
-      "keep": [
-        "https://thehill.com/regulation/court-battles/6263166-supreme-court-geo-group-minimum-wage-detainees/",
-        "https://thehill.com/regulation/court-battles/6263166-supreme-court-geo-group-minimum-wage-detainees/"
-      ],
-      "reason": "Both The Hill headlines report the Supreme Court declining a detainee wage case against an ICE facility operator, a court action where ICE detention is central; the Texas shooting is a local police incident and the Madigan item is unrelated.",
-      "chart": ""
-    },
     "6b5fd9a33cb6c8348740": {
       "at": "2026-12-08T04:15:21.017Z",
       "keep": [
@@ -182,6 +143,90 @@
       "keep": [],
       "reason": "The two headlines cover different developments (whisky shipment release versus a diplomat's comment on trade talks), so no single shared development is reported.",
       "chart": ""
+    },
+    "aeeb7dfcf17daa993963": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+        "https://www.washingtontimes.com/news/2026/dec/8/house-tees-stopgap-spending-bill-avert-government-shutdown-weekend/",
+        "https://www.washingtontimes.com/news/2026/dec/8/house-tees-stopgap-spending-bill-avert-government-shutdown-weekend/",
+        "https://nypost.com/2026/12/08/us-news/house-floats-stopgap-funding-bill-as-senate-moves-to-pass-larger-measure-to-avert-shutdown/",
+        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+        "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+      ],
+      "reason": "Seven headlines report the same development: House Republicans and Senate moving a stopgap bill to avert a government shutdown. The federal budget is central, and the headlines about the Democratic governor and Trump education tax credit are a state-level dispute, so they are excluded.",
+      "chart": ""
+    },
+    "838fb01ffbf2a89413ac": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [],
+      "reason": "Headlines 1-2 are one Fox News item alleging an agent assaulted a lawyer, not a qualifying government action; headlines 3-4 are one Guardian item about a single released detainee, not a national development. No chart directly measures these stories.",
+      "chart": ""
+    },
+    "66067abfe0b48a7dd029": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
+        "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+        "https://thehill.com/homenews/administration/6267990-donald-trump-emails-federal-reserve-board-of-governors-interest-rates-inflation/",
+        "https://www.washingtonexaminer.com/policy/finance-and-economy/4827730/trump-pushes-federal-reserve-lower-interest-rates/",
+        "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+      ],
+      "reason": "Five outlets report the same concrete event: Trump aide Natalie Harp and Trump emailed Fed governors urging rate cuts before the Fed decision. Pre-decision previews and headlines that only mention the pressure in passing are left out.",
+      "chart": ""
+    },
+    "437e699cf0c8567284ff": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
+        "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations"
+      ],
+      "reason": "NBC News and The Guardian both report the same current Supreme Court hearing on Trump's policy of deporting migrants to third countries; the ICE removals chart measures deportations, the central subject.",
+      "chart": "chart-removals"
+    },
+    "b4d88388f0268b88281d": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+        "https://www.washingtonexaminer.com/news/supreme-court/4827247/trump-third-country-deportations-supreme-court-test/",
+        "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations"
+      ],
+      "reason": "Most outlets reported the Supreme Court hearing on Trump's third-country deportation policy; kept straight news headlines and excluded the explainer, newsletter, live-audio pages, and the unrelated Cuban migrant and children-impact stories.",
+      "chart": ""
+    },
+    "0f4b448856e88d53d20c": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [],
+      "reason": "The meth-chemical story (1-2) is a drug bust with no oil or gas angle, and the New York pipeline permitting story (3-4) is a single outlet's article on a state-level dispute, not a clear national development. None of the pick_chart charts measures pipeline permitting or construction.",
+      "chart": ""
+    },
+    "976edc7cb5c96d306b10": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [],
+      "reason": "No single U.S. inflation development is reported by multiple outlets: the Fed items are a survey and a live blog, and the rest are foreign, opinion, or incidental.",
+      "chart": ""
+    },
+    "e6b090987bc75a412bad": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [],
+      "reason": "No qualifying shared development: headline 1 is an Australian CSIRO explainer/fact-check and headline 2 is a single interview-style piece on grid resilience, not reported by multiple outlets.",
+      "chart": ""
+    },
+    "d906b0739630bd281233": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [],
+      "reason": "Headlines cover different developments (chip export controls, Vance on Congress export controls, EU trade defense powers, EU-China G20 meeting), none reported by most outlets; none is a U.S. trade deal or restriction that the trade balance or tariff chart measures.",
+      "chart": ""
+    },
+    "bbfd1b046c15493047d6": {
+      "at": "2026-12-09T16:23:51.708Z",
+      "keep": [],
+      "reason": "Only one headline (existing home sales, NY Post) concerns mortgage rates, so no second outlet reports the same development; the Stellantis headline is unrelated.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -194,8 +239,8 @@
     "trade-freshness.yml": {
       "release": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
       "since": "2026-12-08T16:32:23.266Z",
-      "at": "2026-12-09T02:29:23.826Z",
-      "count": 2
+      "at": "2026-12-09T16:23:51.708Z",
+      "count": 3
     }
   },
   "laws": {
