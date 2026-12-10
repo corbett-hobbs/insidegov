@@ -1,50 +1,5 @@
 {
   "checks": {
-    "6b5fd9a33cb6c8348740": {
-      "at": "2026-12-08T04:15:21.017Z",
-      "keep": [
-        "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
-        "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
-        "https://www.politico.com/live-updates/2026/12/07/congress/trump-shutdown-democrats-2026-01196326",
-        "https://www.washingtonexaminer.com/news/white-house/4825157/trump-threatens-remove-troops-asia-europe-africa-democrats-force-shutdown/",
-        "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
-        "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
-        "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
-        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-      ],
-      "reason": "All headlines report Trump's threat that a government shutdown would bring troop withdrawals and halt aid, a single current development tied to the budget fight.",
-      "chart": ""
-    },
-    "7e199f4d54519538a95f": {
-      "at": "2026-12-08T04:15:21.017Z",
-      "keep": [],
-      "reason": "Headlines center on the Jensen Huang/Nvidia scandal and congressional hearings; the export-control angle is secondary, no single trade deal, tariff, or trade-balance development is clearly central, and neither pick_chart option measures chip export controls.",
-      "chart": ""
-    },
-    "d0593d2d8708f1b33ae1": {
-      "at": "2026-12-08T04:15:21.017Z",
-      "keep": [
-        "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
-        "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center"
-      ],
-      "reason": "Both Guardian headlines report New York's lawsuit to block ICE from opening an upstate detention center, a government action; the Texas shooting and the agent-audio story are different developments.",
-      "chart": ""
-    },
-    "ddf46b2c0a7db0aecb77": {
-      "at": "2026-12-08T04:15:21.017Z",
-      "keep": [
-        "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds",
-        "https://www.foxbusiness.com/economy/consumers-expect-inflation-ease-another-concern-growing"
-      ],
-      "reason": "Bloomberg and Fox Business both report the same New York Fed consumer inflation expectations survey release, a new official national figure.",
-      "chart": ""
-    },
-    "a7ccc948cdb27eca6a9c": {
-      "at": "2026-12-08T04:15:21.017Z",
-      "keep": [],
-      "reason": "Only two headlines: the WSJ piece describes the Supreme Court taking up a deportation tool with no clear ruling, and the Guardian story is about a French deportation case, which is foreign news with no U.S. policy angle; no single shared development.",
-      "chart": ""
-    },
     "32fed7c5566dea22c931": {
       "at": "2026-12-08T16:32:23.266Z",
       "keep": [
@@ -227,6 +182,121 @@
       "keep": [],
       "reason": "Only one headline (existing home sales, NY Post) concerns mortgage rates, so no second outlet reports the same development; the Stellantis headline is unrelated.",
       "chart": ""
+    },
+    "a72b1b456307dfcbed9c": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+        "https://www.washingtontimes.com/news/2026/dec/9/donald-trumps-third-country-deportations-policy-gets-tough-reception/",
+        "https://www.wsj.com/politics/policy/supreme-court-airs-concerns-about-trumps-most-aggressive-deportations-b269d17a?mod=rss_usnews",
+        "https://nypost.com/2026/12/09/us-news/supreme-court-fractures-over-trumps-third-country-deportation-scheme-for-migrants/",
+        "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html"
+      ],
+      "reason": "Most outlets reported the Supreme Court's oral arguments on Trump's third-country deportation policy; I left out the live-audio item, explainer, roundup, and stories on other developments.",
+      "chart": ""
+    },
+    "460e24a349c1e28366a1": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [
+        "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+        "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+        "https://www.politico.com/live-updates/2026/12/09/congress/house-passes-shutdown-patch-as-senate-negotiations-on-larger-package-flounder-01201983",
+        "https://www.washingtontimes.com/news/2026/dec/9/house-passes-stopgap-spending-bill-avert-government-shutdown-senate/",
+        "https://www.washingtontimes.com/news/2026/dec/9/house-passes-stopgap-spending-bill-avert-government-shutdown-senate/",
+        "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+        "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
+        "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
+        "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+        "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+        "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+      ],
+      "reason": "Most outlets report the House passing a stopgap funding bill to avert a government shutdown; no listed chart measures spending or shutdown funding directly, so chart is none.",
+      "chart": ""
+    },
+    "4cc6dc7555fd48471128": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027",
+        "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+        "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+        "https://nypost.com/2026/12/09/business/fed-hikes-interest-rates-for-second-time-this-year/",
+        "https://thehill.com/business/6265424-fed-hikes-interest-rates/",
+        "https://www.washingtontimes.com/news/2026/dec/9/fed-ignores-trumps-wishes-issues-second-rate-hike-year/",
+        "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-benchmark-rate-25-basis-points-predicts-another-50-in-2027",
+        "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+        "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+        "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+      ],
+      "reason": "Most outlets reported the Fed's December 9 decision to raise the federal funds rate by a quarter point; previews, analysis, Trump-reaction and explainer pieces were excluded.",
+      "chart": ""
+    },
+    "5ff05e3494d950bc119c": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [],
+      "reason": "Both headlines report November home sales data; mortgage rates are at most a passing cause, not the central development, so no headline qualifies for the 30-year mortgage rate chart.",
+      "chart": ""
+    },
+    "a6b82a8c9476680fd125": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [],
+      "reason": "Headlines report AI cyberattacks on state unemployment insurance systems, which is not about the monthly unemployment rate the chart measures; the outages headline does not tie to the same event.",
+      "chart": ""
+    },
+    "3b64e149ec154ad07f92": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.huffpost.com/entry/scotus-weighs-third-country-deportations_n_6b16fa0be4b0e476b233bbe8"
+      ],
+      "reason": "Headlines 1, 2 and 5 all report the same Supreme Court argument on deporting people to third countries; 3 and 4 are a term roundup, so they are left out.",
+      "chart": "chart-removals"
+    },
+    "4fd117ef613c3cd79986": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation",
+        "https://www.bloomberg.com/news/articles/2026-12-10/warsh-shrugs-off-trump-and-delivers-strong-message-on-inflation"
+      ],
+      "reason": "Headlines 6 and 8 both cover Federal Reserve officials signaling further rate hikes to fight inflation; the other items are surveys, previews, analysis, or foreign news.",
+      "chart": ""
+    },
+    "e4cf910dad5381c2152d": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments (Rubio's comments on trade-deal timing and a Patel stock-fund story), so no single development is reported by all of them.",
+      "chart": ""
+    },
+    "f951668d75014e94d451": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [],
+      "reason": "Both headlines center on Vietnam's Trump Tower project, which is foreign or company news rather than a U.S. government action, and the tariff and trade-talk mentions are incidental or reported by only one outlet.",
+      "chart": ""
+    },
+    "09754f7d40bbba4de3f0": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [],
+      "reason": "Headline 2 is a newsletter, and headline 1 is a single foreign-trade item about whisky with no clear U.S. tariff development matching it, so no shared development qualifies.",
+      "chart": ""
+    },
+    "1f72338f075d80a47a48": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [],
+      "reason": "Most headlines cover the House shutdown-avoidance bill, which is not a trade development; the chip export-control story appears in only two outlets and is not measured by either trade chart.",
+      "chart": ""
+    },
+    "66da0675464c80997345": {
+      "at": "2026-12-10T06:46:27.909Z",
+      "keep": [
+        "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections",
+        "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html"
+      ],
+      "reason": "Both headlines report Secretary Rubio's public stance on the U.S. Venezuela oil deals in the same two-day window, though the chart shows total imports, not Venezuela-specific data.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -241,6 +311,12 @@
       "since": "2026-12-08T16:32:23.266Z",
       "at": "2026-12-09T16:23:51.708Z",
       "count": 3
+    },
+    "indicators-freshness.yml": {
+      "release": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation",
+      "since": "2026-12-10T06:46:27.909Z",
+      "at": "2026-12-10T06:46:27.909Z",
+      "count": 1
     }
   },
   "laws": {
@@ -249,7 +325,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-09"
+      "last": "2026-12-10"
     },
     "119-pub-142": {
       "outlets": [
@@ -262,7 +338,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-09"
+      "last": "2026-12-10"
     },
     "119-pub-43": {
       "outlets": [
@@ -278,7 +354,7 @@
         "washingtonexaminer"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-09"
+      "last": "2026-12-10"
     }
   }
 }
