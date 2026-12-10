@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "stories": [
+    {
+      "id": "ruling-2026-12-09",
+      "date": "2026-12-09",
+      "topic": "Supreme Court rulings",
+      "chartId": "how-many-cases-does-the-court-decide",
+      "headlines": [
+        {
+          "outletId": "abcnews",
+          "outlet": "ABC News",
+          "lean": "Lean Left",
+          "title": "Supreme Court revives a video privacy case against Paramount-owned website",
+          "url": "https://abcnews.com/US/wireStory/supreme-court-revives-video-privacy-case-paramount-owned-138800443"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
+          "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/"
+        }
+      ]
+    },
     {
       "id": "ruling_abortion-privacy-lgbtq-2026-12-07",
       "date": "2026-12-07",

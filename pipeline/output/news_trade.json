@@ -2,6 +2,34 @@
   "asOf": "2026-12-09",
   "stories": [
     {
+      "id": "trade_deals-2026-12-08",
+      "date": "2026-12-08",
+      "topic": "Trade deals and talks",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+        },
+        {
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "Defense bills include crackdown on Nvidia, other chip sales to China",
+          "url": "https://www.politico.com/live-updates/2026/12/08/congress/defense-bill-cracks-down-ai-chip-sales-china-01200333"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "New Export Controls Put on Fast Track After Jensen Huang Hearing",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+        }
+      ]
+    },
+    {
       "id": "trade_deficit-2026-12-08",
       "date": "2026-12-08",
       "topic": "Trade deficit",
