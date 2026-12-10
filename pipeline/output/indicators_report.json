@@ -1,8 +1,8 @@
 {
   "display_start": "1991-01-21",
   "counts": {
-    "GASREGW": 1888,
-    "GASDESW": 1707,
+    "GASREGW": 1889,
+    "GASDESW": 1708,
     "MORTGAGE30US": 2906,
     "FF": 3779,
     "WGS10YR": 3388,
@@ -22,8 +22,8 @@
     "USREC": 2064
   },
   "last_observation": {
-    "GASREGW": "2026-11-30",
-    "GASDESW": "2026-11-30",
+    "GASREGW": "2026-12-07",
+    "GASDESW": "2026-12-07",
     "MORTGAGE30US": "2026-12-03",
     "FF": "2026-12-02",
     "WGS10YR": "2026-12-04",
