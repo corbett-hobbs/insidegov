@@ -1,49 +1,5 @@
 {
   "checks": {
-    "32fed7c5566dea22c931": {
-      "at": "2026-12-08T16:32:23.266Z",
-      "keep": [
-        "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
-        "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid",
-        "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
-        "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
-        "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
-        "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
-        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "https://nypost.com/2026/12/08/us-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-government-shuts-down-memo/",
-        "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-        "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down"
-      ],
-      "reason": "Most outlets reported the same development: Trump and the Pentagon threatening to pull troops from Europe and halt Ukraine aid if the government shuts down. No listed chart directly measures this shutdown contingency, so no chart is linked. The Hill and Politico headlines were excluded as analysis or too generic.",
-      "chart": ""
-    },
-    "8b499d6f7c67006cae1f": {
-      "at": "2026-12-08T16:32:23.266Z",
-      "keep": [
-        "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues",
-        "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html"
-      ],
-      "reason": "Both headlines report the same new official trade figure: the U.S. trade deficit widened in the latest monthly data, which is the chart's central topic.",
-      "chart": ""
-    },
-    "c97fe8704687cdb76aef": {
-      "at": "2026-12-08T16:32:23.266Z",
-      "keep": [],
-      "reason": "Headlines are analysis or commentary about an anticipated Fed rate increase, not a clearly reported current development, so none qualify.",
-      "chart": ""
-    },
-    "4e2d2ce0c54a52b84ce8": {
-      "at": "2026-12-08T16:32:23.266Z",
-      "keep": [],
-      "reason": "Headlines mostly cover the Nvidia/Jensen Huang hearing and Vance's comments on chip export controls, which no outlet frames as one trade deal or talks development, and the Mauritius and China-EU items are not U.S. trade developments; neither pick_chart option measures these stories.",
-      "chart": ""
-    },
-    "c03d52616eb8769f15da": {
-      "at": "2026-12-08T16:32:23.266Z",
-      "keep": [],
-      "reason": "No two headlines report the same U.S. inflation development: the rest are a consumer-dating feature, a local pizza price story, a Bank of Canada story, and a consumer-expectations piece.",
-      "chart": ""
-    },
     "edf0a00f69ecfa50f50f": {
       "at": "2026-12-09T02:29:23.826Z",
       "keep": [
@@ -297,6 +253,133 @@
       ],
       "reason": "Both headlines report Secretary Rubio's public stance on the U.S. Venezuela oil deals in the same two-day window, though the chart shows total imports, not Venezuela-specific data.",
       "chart": ""
+    },
+    "085ec0e1b343cef347cf": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-10/us-consumer-prices-fall-0-1-on-cheaper-gas-core-gauge-eases",
+        "https://www.foxbusiness.com/economy/cpi-inflation-november-2026",
+        "https://thehill.com/business/6269913-november-cpi-inflation-data-fed-rate-hike/",
+        "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+        "https://nypost.com/2026/12/10/business/inflation-cools-slightly-in-november-but-remains-stubbornly-high-over-the-year/",
+        "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+        "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+        "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html"
+      ],
+      "reason": "Most outlets reported the November 2026 CPI release on Dec 10 showing inflation easing to 3.7%; previews, live blogs, Fed and market stories, and commentary were excluded.",
+      "chart": ""
+    },
+    "246400bf11309f7a2681": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+      ],
+      "reason": "Only headline 3 reports the new official U.S. CPI release (November annual rate 3.7%); the others are foreign, Fed/ECB outlook, or general market fretting.",
+      "chart": ""
+    },
+    "b2289e9cf472d3e2fcd6": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+        "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+        "https://www.huffpost.com/entry/interest-rate-hike_n_6b19b057e4b0d91340b12926",
+        "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+        "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
+        "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+      ],
+      "reason": "Headlines report the Federal Reserve's December 9 decision to raise the federal funds rate, the single development most outlets covered; previews, reactions, market moves and explainers are excluded.",
+      "chart": ""
+    },
+    "91c06c79bb97563f291b": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+        "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+        "https://www.politico.com/live-updates/2026/12/09/congress/house-passes-shutdown-patch-as-senate-negotiations-on-larger-package-flounder-01201983",
+        "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+        "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+      ],
+      "reason": "Most outlets reported the same development: the House passed a short-term stopgap bill to avert a government shutdown. No chart measures shutdowns or stopgap spending, so no chart link.",
+      "chart": ""
+    },
+    "f189acbf9b976384e398": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.washingtonexaminer.com/news/supreme-court/4827880/listen-live-supreme-court-hear-trump-third-country-deportation/",
+        "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+        "https://www.wsj.com/politics/policy/supreme-court-airs-concerns-about-trumps-most-aggressive-deportations-b269d17a?mod=rss_usnews",
+        "https://www.foxnews.com/politics/alito-warns-deportation-battles-could-go-forever-if-challengers-prevail"
+      ],
+      "reason": "Most outlets reported the Supreme Court oral argument on Trump's third-country deportation policy; the chart measures ICE removal counts, so the story is only loosely related, and no pick_chart list was given.",
+      "chart": ""
+    },
+    "36c37f60bbc656999064": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/",
+        "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/",
+        "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+        "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
+      ],
+      "reason": "Lebanon TPS revocation is the development with the most matching headlines (Washington Examiner and The Guardian); the Venezuela TPS Supreme Court filing is a tie on outlet count, so I kept the larger group. Neither TPS story matches the border encounters or ICE removals charts, so no chart is linked.",
+      "chart": ""
+    },
+    "5d4a591f90d954d6ba71": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/",
+        "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/",
+        "https://thehill.com/homenews/administration/6272853-trump-blames-fed-stock-drop/",
+        "https://thehill.com/homenews/administration/6272853-trump-blames-fed-stock-drop/"
+      ],
+      "reason": "Two outlets (NY Post and The Hill) report the same development: Trump blaming the Fed's rate policy for a stock market slide. The Nasdaq/Cboe tokenization story (5, 6) is a different development covered by only one outlet, so it is excluded.",
+      "chart": ""
+    },
+    "23781d1c6357e6be1175": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [],
+      "reason": "All five headlines cover AI cyberattacks on state unemployment benefit websites, which is not a measure of the unemployment rate the chart shows, so the chart's topic is not central.",
+      "chart": ""
+    },
+    "d0798de59daf2b5a07ab": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.huffpost.com/entry/scotus-weighs-third-country-deportations_n_6b16fa0be4b0e476b233bbe8"
+      ],
+      "reason": "Three outlets (NBC News twice, HuffPost) report the same Supreme Court argument on deporting people to third countries; the Venezuela TPS filing is a tied three-headline story, but deportation policy fits the ICE removals chart more directly.",
+      "chart": "chart-removals"
+    },
+    "1bdab9194671034443b9": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [],
+      "reason": "No single shared development: the Patel stock story is about a personal trade, the India-Canada item is foreign news without a U.S. policy angle, and the Empire item is company earnings.",
+      "chart": ""
+    },
+    "e9615e7755d17086fdb6": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [],
+      "reason": "Headlines cover the shutdown bill, defense bill, and Nvidia's House testimony; none is a trade deal, talks, or tariff development, and the chip export-control mentions are incidental or a hearing rather than a trade action.",
+      "chart": ""
+    },
+    "ecbd50ca6c0a7417723d": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [],
+      "reason": "Only two headlines, on different developments: Rubio defending Trump's Venezuela oil deals (no clear new action or figure) and Venezuela's own 2027 budget (foreign news with no U.S. policy angle), so no single shared story qualifies.",
+      "chart": ""
+    },
+    "5aa2449b205dd14688d7": {
+      "at": "2026-12-10T23:58:29.549Z",
+      "keep": [
+        "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers",
+        "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers"
+      ],
+      "reason": "Both Fox Business headlines report the Trump administration's H-1B visa wage rule overhaul, a national government action; the grocery-company probe is company-specific and was left out.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -313,9 +396,9 @@
       "count": 3
     },
     "indicators-freshness.yml": {
-      "release": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation",
-      "since": "2026-12-10T06:46:27.909Z",
-      "at": "2026-12-10T06:46:27.909Z",
+      "release": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "since": "2026-12-10T23:58:29.549Z",
+      "at": "2026-12-10T23:58:29.549Z",
       "count": 1
     }
   },
@@ -350,6 +433,7 @@
     "119-pub-155": {
       "outlets": [
         "cbsnews",
+        "politico",
         "thehill",
         "washingtonexaminer"
       ],
