@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "stories": [
+    {
+      "id": "venezuela_oil-2026-12-09",
+      "date": "2026-12-09",
+      "topic": "Venezuelan oil",
+      "chartId": "oil",
+      "headlines": [
+        {
+          "outletId": "axios",
+          "outlet": "Axios",
+          "lean": "Lean Left",
+          "title": "Rubio defends Trump's Venezuela oil deals",
+          "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections"
+        },
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+          "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html"
+        }
+      ]
+    },
     {
       "id": "oil_markets-2026-12-03",
       "date": "2026-12-03",

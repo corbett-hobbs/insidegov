@@ -2,24 +2,52 @@
   "asOf": "2026-12-09",
   "stories": [
     {
+      "id": "immigration_courts-2026-12-09",
+      "date": "2026-12-09",
+      "topic": "Immigration court rulings",
+      "headlines": [
+        {
+          "outletId": "motherjones",
+          "outlet": "Mother Jones",
+          "lean": "Left",
+          "title": "Supreme Court Takes Up Third Country Removals",
+          "url": "https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/"
+        },
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
+        }
+      ]
+    },
+    {
       "id": "removals-2026-12-08",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Deportations",
       "chartId": "chart-removals",
       "headlines": [
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
+          "outletId": "nytimes",
+          "outlet": "New York Times",
           "lean": "Lean Left",
-          "title": "Supreme Court to weigh Trump's \"third-country\" deportation policy",
-          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+          "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html"
         },
         {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "Supreme Court will consider deportations of people to countries other than their own",
-          "url": "https://abcnews.com/Politics/wireStory/supreme-court-deportations-people-countries-138745668"
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "Supreme Court Airs Concerns About Trump’s Third-Country Deportations",
+          "url": "https://www.wsj.com/politics/policy/supreme-court-airs-concerns-about-trumps-most-aggressive-deportations-b269d17a?mod=rss_usnews"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "LISTEN LIVE: Supreme Court hears arguments on Trump’s third-country deportations",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4827880/listen-live-supreme-court-hear-trump-third-country-deportation/"
         }
       ]
     },
@@ -105,34 +133,6 @@
           "lean": "Right",
           "title": "ICE agent Gregory Morgan faces 6 years in prison in case that could open ‘floodgates’ for prosecutions, lawyers warn",
           "url": "https://nypost.com/2026/11/29/us-news/ice-agent-gregory-morgan-faces-six-years-in-prison-in-case-that-could-open-floodgates-for-prosecutions-lawyers-warn/"
-        }
-      ]
-    },
-    {
-      "id": "asylum_status-2026-11-25",
-      "date": "2026-11-25",
-      "topic": "Asylum and legal status",
-      "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "Judge Blocks Trump's Second Attempt To Strip Birthright Citizenship",
-          "url": "https://www.huffpost.com/entry/trump-birthright-citizenship_n_6b0740c4e4b01d8bd1db4758"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Second judge invalidates Trump's new attempt to restrict birthright citizenship",
-          "url": "https://thehill.com/regulation/court-battles/6243427-second-judge-blocks-trump-birthright-citizenship/"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Judge Christopher Cooper blocks Trump’s second attempt at limiting birthright citizenship",
-          "url": "https://www.washingtonexaminer.com/news/justice/4815735/judge-blocks-trump-second-attempt-birthright-citizenship/"
         }
       ]
     }
