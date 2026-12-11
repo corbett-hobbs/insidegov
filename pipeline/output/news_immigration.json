@@ -1,10 +1,39 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "stories": [
+    {
+      "id": "asylum_status-2026-12-10",
+      "date": "2026-12-10",
+      "topic": "Asylum and legal status",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "US ends temporary protected status for eligible Lebanese people",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Mullin revokes Lebanon’s Temporary Protected Status allowing nationals to work in US",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/"
+        },
+        {
+          "outletId": "breitbart",
+          "outlet": "Breitbart",
+          "lean": "Right",
+          "title": "Exclusive: DHS Ends Biden's 'Temporary' Amnesty for 11,000 Lebanese Nationals",
+          "url": "https://www.breitbart.com/immigration/2026/12/10/dhs-ends-bidens-temporary-amnesty-11000-lebanese-nationals/"
+        }
+      ]
+    },
     {
       "id": "immigration_courts-2026-12-09",
       "date": "2026-12-09",
       "topic": "Immigration court rulings",
+      "chartId": "chart-removals",
       "headlines": [
         {
           "outletId": "motherjones",
@@ -19,6 +48,13 @@
           "lean": "Lean Left",
           "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
           "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
+        },
+        {
+          "outletId": "npr",
+          "outlet": "NPR",
+          "lean": "Lean Left",
+          "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation"
         }
       ]
     },
@@ -29,11 +65,11 @@
       "chartId": "chart-removals",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
-          "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html"
+          "outletId": "huffpost",
+          "outlet": "HuffPost",
+          "lean": "Left",
+          "title": "Supreme Court Weighs Whether The U.S. Can Deport People To Unfamiliar Countries With Little Warning",
+          "url": "https://www.huffpost.com/entry/scotus-weighs-third-country-deportations_n_6b16fa0be4b0e476b233bbe8"
         },
         {
           "outletId": "wsj",
@@ -112,27 +148,6 @@
           "lean": "Right",
           "title": "Ketanji Brown Jackson shockingly grills pro-immigration plaintiffs in Supreme Court green card case",
           "url": "https://nypost.com/2026/11/30/us-news/ketanji-brown-jackson-grills-pro-immigration-plaintiffs-in-supreme-court-green-card-case/"
-        }
-      ]
-    },
-    {
-      "id": "enforcement-2026-11-28",
-      "date": "2026-11-28",
-      "topic": "Immigration enforcement",
-      "headlines": [
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "ICE agent faces six years in prison in case that could open 'floodgates' for prosecutions, lawyers warn",
-          "url": "https://www.foxnews.com/politics/ice-agent-faces-six-years-prison-case-could-open-floodgates-prosecutions-lawyers-warn"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "ICE agent Gregory Morgan faces 6 years in prison in case that could open ‘floodgates’ for prosecutions, lawyers warn",
-          "url": "https://nypost.com/2026/11/29/us-news/ice-agent-gregory-morgan-faces-six-years-in-prison-in-case-that-could-open-floodgates-for-prosecutions-lawyers-warn/"
         }
       ]
     }

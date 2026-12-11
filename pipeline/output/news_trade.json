@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "stories": [
     {
       "id": "trade_deals-2026-12-08",
@@ -76,64 +76,6 @@
           "lean": "Center",
           "title": "US issues rare warning over risks of doing business in China",
           "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "tariff.all-2026-11-25",
-      "date": "2026-11-25",
-      "topic": "Tariffs",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "U.S. Plans To Hike Tariffs, Another Controversial Twist In Trump's Economic Policy",
-          "url": "https://www.huffpost.com/entry/trump-tariffs_n_6b06e042e4b03d2283613751"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Trump administration announces new tariffs on 14 countries, including China and Japan",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4814966/new-trump-administration-tariffs-china-eu/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "US proposes new tariffs on 14 trading partners — including China, Japan, EU and India",
-          "url": "https://nypost.com/2026/11/25/business/us-proposes-new-tariffs-on-14-trading-partners-including-china-japan-eu-and-india/"
-        }
-      ]
-    },
-    {
-      "id": "tariff.CHN-2026-11-24",
-      "date": "2026-11-25",
-      "topic": "Tariffs involving China",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "U.S. Ready To Slap Tariffs On China, EU And Others Over Subsidized Production, Sources Say",
-          "url": "https://www.huffpost.com/entry/trump-tariffs-subsidized-production_n_6b06b4b1e4b01a3571b9445d"
-        },
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
-          "url": "https://www.wsj.com/logistics-report/china-and-other-countries-face-higher-u-s-tariffs-over-industrial-subsidies-399e2747?mod=pls_whats_news_us_business_f"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Trump admin to raise tariffs on China, EU, other trading partners",
-          "url": "https://www.foxbusiness.com/fox-news-global-economy/trump-admin-raise-tariffs-china-eu-other-trading-partners"
         }
       ]
     }

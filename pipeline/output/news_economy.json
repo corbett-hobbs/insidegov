@@ -1,6 +1,85 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-10",
   "stories": [
+    {
+      "id": "fed_rates-2026-12-10",
+      "date": "2026-12-10",
+      "topic": "Federal Reserve and interest rates",
+      "chartId": "chart-ff",
+      "headlines": [
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Stocks tank after Fed hikes rates again",
+          "url": "https://thehill.com/business/6273145-stocks-nosedive-inflation-ai-debt/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Trump says ‘almost as though’ Federal Reserve wants to see ‘our country do badly’ after interest rate hike",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4830276/trump-says-almost-as-though-federal-reserve-wants-to-see-country-do-badly-after-interest-rate-hike/"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+          "url": "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board"
+        }
+      ]
+    },
+    {
+      "id": "gasoline-2026-12-10",
+      "date": "2026-12-10",
+      "topic": "Gas prices",
+      "chartId": "chart-gas",
+      "headlines": [
+        {
+          "outletId": "axios",
+          "outlet": "Axios",
+          "lean": "Lean Left",
+          "title": "U.S. inflation cools sharply as gasoline prices drop",
+          "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
+        },
+        {
+          "outletId": "npr",
+          "outlet": "NPR",
+          "lean": "Lean Left",
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+        },
+        {
+          "outletId": "pbsnewshour",
+          "outlet": "PBS NewsHour",
+          "lean": "Lean Left",
+          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+          "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
+        }
+      ]
+    },
+    {
+      "id": "markets-2026-12-10",
+      "date": "2026-12-10",
+      "topic": "Stock market",
+      "headlines": [
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump blames Fed’s 'INSANE' rates policy for stock market slide",
+          "url": "https://thehill.com/homenews/administration/6272853-trump-blames-fed-stock-drop/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Trump blames Fed board for painful stock market losses: ‘INSANE!’",
+          "url": "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/"
+        }
+      ]
+    },
     {
       "id": "budget_taxes-2026-12-07",
       "date": "2026-12-07",
@@ -77,85 +156,6 @@
           "lean": "Lean Right",
           "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence'",
           "url": "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence"
-        }
-      ]
-    },
-    {
-      "id": "jobs-2026-12-04",
-      "date": "2026-12-04",
-      "topic": "Jobs report",
-      "chartId": "chart-jobs",
-      "headlines": [
-        {
-          "outletId": "bls",
-          "outlet": "Bureau of Labor Statistics",
-          "lean": "Data",
-          "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
-          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
-        },
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "US economy unexpectedly shed 6,000 jobs in November",
-          "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
-        }
-      ]
-    },
-    {
-      "id": "markets-2026-12-04",
-      "date": "2026-12-04",
-      "topic": "Stock market",
-      "headlines": [
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
-          "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Nasdaq drops 2%, Dow plummets as OpenAI, Nvidia face new struggles",
-          "url": "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/"
-        }
-      ]
-    },
-    {
-      "id": "unemployment-2026-12-04",
-      "date": "2026-12-04",
-      "topic": "Unemployment",
-      "chartId": "chart-un",
-      "headlines": [
-        {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "U.S. Loses 6,000 Jobs But Unemployment Falls As Retirements, Immigration Crackdown Reshape Job Market",
-          "url": "https://www.huffpost.com/entry/economy-jobs-report-unexpected_n_6b12c3c5e4b0a71739b04710"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "US economy unexpectedly loses 6,000 jobs in November, unemployment at 4%",
-          "url": "https://nypost.com/2026/12/04/business/us-economy-lost-6000-jobs-in-november-unemployment-at-4/"
-        },
-        {
-          "outletId": "breitbart",
-          "outlet": "Breitbart",
-          "lean": "Right",
-          "title": "U.S. Economy Lost Jobs In November—But Unemployment Fell",
-          "url": "https://www.breitbart.com/economy/2026/12/04/u-s-economy-lost-jobs-in-november/"
         }
       ]
     }
