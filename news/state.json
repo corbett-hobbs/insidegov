@@ -1,60 +1,5 @@
 {
   "checks": {
-    "edf0a00f69ecfa50f50f": {
-      "at": "2026-12-09T02:29:23.826Z",
-      "keep": [
-        "https://thehill.com/homenews/senate/6264361-senate-gop-megabill-push/",
-        "https://thehill.com/homenews/senate/6264361-senate-gop-megabill-push/",
-        "https://nypost.com/2026/12/08/us-news/house-floats-stopgap-funding-bill-as-senate-moves-to-pass-larger-measure-to-avert-shutdown/",
-        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
-      ],
-      "reason": "Congress is racing to pass funding legislation to avert a government shutdown, the main development most outlets covered; the HuffPost headline centers on Iran war limits, so it was left out.",
-      "chart": ""
-    },
-    "21ad8ef2a7e1ed841d23": {
-      "at": "2026-12-09T02:29:23.826Z",
-      "keep": [
-        "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
-        "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
-        "https://thehill.com/business/6266282-fed-rate-hike-likely-inflation/",
-        "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
-      ],
-      "reason": "Four outlets report the same development: the Fed is expected to raise interest rates at its Wednesday meeting. Opinion, explainer, and the Trump-criticism angle were left out.",
-      "chart": ""
-    },
-    "942dbe322079ae4c82cf": {
-      "at": "2026-12-09T02:29:23.826Z",
-      "keep": [],
-      "reason": "No single U.S. development is reported by multiple outlets: the Guardian piece is a feature, Bloomberg's Takaichi item is Japan commentary, the China items are foreign news, and the Fox Business and CNBC items cover different stories.",
-      "chart": ""
-    },
-    "47f4bd7a222f373b2e6f": {
-      "at": "2026-12-09T02:29:23.826Z",
-      "keep": [],
-      "reason": "Headlines concern a methamphetamine precursor seizure; \"pipeline\" is used metaphorically, so they do not relate to drilling or pipelines.",
-      "chart": ""
-    },
-    "3ed54329a8f10f1c1439": {
-      "at": "2026-12-09T02:29:23.826Z",
-      "keep": [
-        "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
-      ],
-      "reason": "Only one headline clearly covers a current deportation development (Supreme Court to hear Trump's third-country deportation policy); the others are about voting, a Venezuelan TPS ruling, or are vague.",
-      "chart": ""
-    },
-    "db91049f6a290368457c": {
-      "at": "2026-12-09T02:29:23.826Z",
-      "keep": [],
-      "reason": "Headlines cover several chip export-control and Jensen Huang hearing angles (threats, congressional calls, fast-track rules, Korea overcapacity), not one shared development, and neither the trade balance nor tariff chart measures export controls.",
-      "chart": ""
-    },
-    "d75d483367353db74768": {
-      "at": "2026-12-09T02:29:23.826Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments (whisky shipment release versus a diplomat's comment on trade talks), so no single shared development is reported.",
-      "chart": ""
-    },
     "aeeb7dfcf17daa993963": {
       "at": "2026-12-09T16:23:51.708Z",
       "keep": [
@@ -380,15 +325,150 @@
       ],
       "reason": "Both Fox Business headlines report the Trump administration's H-1B visa wage rule overhaul, a national government action; the grocery-company probe is company-specific and was left out.",
       "chart": ""
+    },
+    "14f0e38b0546537e84b4": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/cpi-inflation-november-2026",
+        "https://thehill.com/business/6269913-november-cpi-inflation-data-fed-rate-hike/",
+        "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+        "https://nypost.com/2026/12/10/business/inflation-cools-slightly-in-november-but-remains-stubbornly-high-over-the-year/",
+        "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+        "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+        "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html"
+      ],
+      "reason": "Most outlets reported the same December 10 release of the November CPI report, which showed inflation easing to 3.7% year over year; the Fed, Dow, and commentary headlines are different developments or opinion.",
+      "chart": ""
+    },
+    "053e940fca90c99858d6": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+      ],
+      "reason": "Only CNBC reports the U.S. November consumer price release (new official figure, 3.7% annual rate); the other headlines are foreign inflation news, a market recap, or a Bank of England survey.",
+      "chart": ""
+    },
+    "eb30b62ed779c498dc52": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [
+        "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+        "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+        "https://www.huffpost.com/entry/interest-rate-hike_n_6b19b057e4b0d91340b12926",
+        "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+        "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
+        "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+      ],
+      "reason": "Most outlets reported the Federal Reserve's December 9 vote to raise its key interest rate; I kept headlines whose main subject is that hike and left out previews, Trump-reaction pieces, and stock-market-focused headlines.",
+      "chart": ""
+    },
+    "f9b0e9bceb5eedb8b468": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [],
+      "reason": "Neither headline reports a Federal Reserve action or rate development; one covers private credit refinancing and the other a credit card rate cap proposal.",
+      "chart": ""
+    },
+    "e0360fb3ccf55943c329": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+        "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+        "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+        "https://www.politico.com/live-updates/2026/12/09/congress/house-passes-shutdown-patch-as-senate-negotiations-on-larger-package-flounder-01201983",
+        "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+        "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+        "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+        "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
+        "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
+        "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+      ],
+      "reason": "Most outlets covered the same stopgap funding bill to avert a government shutdown as it moved from House passage to the Senate; the headlines are about shutdown funding, not the deficit or debt charts.",
+      "chart": ""
+    },
+    "e5bd789cbda14c7f49a1": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [
+        "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/",
+        "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/",
+        "https://thehill.com/homenews/administration/6272853-trump-blames-fed-stock-drop/",
+        "https://thehill.com/homenews/administration/6272853-trump-blames-fed-stock-drop/"
+      ],
+      "reason": "Trump publicly blamed the Fed's rate policy for a U.S. stock market slide, reported by NY Post and The Hill; the other headlines cover different stories (tokenized securities, Indian markets, SpaceX-Tesla merger).",
+      "chart": ""
+    },
+    "1bcf6e025100f6731ff2": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [],
+      "reason": "All four headlines cover AI cyberattacks on state unemployment benefit systems, which is not a measure of the monthly unemployment rate the chart shows, so the chart's topic is not central.",
+      "chart": ""
+    },
+    "35c68ea5fc4425a794b1": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments: Rubio defending the oil deals and Democrats questioning KPMG about oil money, so no single development is reported by multiple outlets.",
+      "chart": ""
+    },
+    "175f195d6d6ddb4ad3b8": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+        "https://www.washingtonexaminer.com/news/supreme-court/4827880/listen-live-supreme-court-hear-trump-third-country-deportation/",
+        "https://www.wsj.com/politics/policy/supreme-court-airs-concerns-about-trumps-most-aggressive-deportations-b269d17a?mod=rss_usnews",
+        "https://www.foxnews.com/politics/alito-warns-deportation-battles-could-go-forever-if-challengers-prevail"
+      ],
+      "reason": "Headlines 2, 3, 4 and 6 all report the Supreme Court argument on Trump's third-country deportation policy; 7 is analysis and 1, 5, 8, 9 cover other developments.",
+      "chart": ""
+    },
+    "aac358827a0e7aca497f": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [
+        "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/",
+        "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/",
+        "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+        "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
+      ],
+      "reason": "All four headlines report the same government action: the U.S. revoking/ending Temporary Protected Status for Lebanese nationals.",
+      "chart": ""
+    },
+    "2fb1f95d8caba173c278": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [
+        "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+        "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+        "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+        "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+      ],
+      "reason": "All six headlines report the same oil price drop to the lowest since August on hopes of de-escalation in the US-Iran war, a notable market move with a U.S. policy angle.",
+      "chart": ""
+    },
+    "4fda4d6bd6f4676ee61b": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [],
+      "reason": "No headline reports a shared single tariff development: the Patel stock story, Empire profit outlook, Rand Paul 2028 bid, and global South survey each use tariffs incidentally or are company, political, or survey news.",
+      "chart": ""
+    },
+    "f05942175fb193d69c85": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [],
+      "reason": "No single trade development is reported by several outlets: the Canada-India deal is foreign with no U.S. angle, the Lula talks story is from one outlet, and the chip export-control and Nvidia testimony coverage centers on a hearing and a defense bill, not trade deals or measured trade data.",
+      "chart": ""
+    },
+    "d1f729ca6dcb8f16e878": {
+      "at": "2026-12-11T14:53:00.773Z",
+      "keep": [],
+      "reason": "No single development is clearly shared: the Fox Business H-1B wage story and the BBC construction-jobs story may or may not be the same rule, and the Bloomberg EU visa story has no U.S. angle. Neither chart measures visa policy.",
+      "chart": ""
     }
   },
   "dispatched": {
-    "encounters-freshness.yml": {
-      "release": "https://www.cbp.gov/newsroom/local-media-release/coordinated-border-patrol-response-leads-17-apprehensions-ajo",
-      "since": "2026-12-08T04:15:21.017Z",
-      "at": "2026-12-09T02:29:23.826Z",
-      "count": 3
-    },
     "trade-freshness.yml": {
       "release": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
       "since": "2026-12-08T16:32:23.266Z",
@@ -398,8 +478,8 @@
     "indicators-freshness.yml": {
       "release": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "since": "2026-12-10T23:58:29.549Z",
-      "at": "2026-12-10T23:58:29.549Z",
-      "count": 1
+      "at": "2026-12-11T14:53:00.773Z",
+      "count": 2
     }
   },
   "laws": {
@@ -408,7 +488,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-10"
+      "last": "2026-12-11"
     },
     "119-pub-142": {
       "outlets": [
@@ -438,7 +518,7 @@
         "washingtonexaminer"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-10"
+      "last": "2026-12-11"
     }
   }
 }
