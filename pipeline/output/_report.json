@@ -12,13 +12,13 @@
     },
     {
       "path": "pipeline/raw/congress-legislators/legislators-current.yaml",
-      "bytes": 1081522,
-      "sha256": "e805231b79539bf1a0d2ae2fc0698f41a60165ee28ec1f467ba7730884e5e753"
+      "bytes": 1082453,
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
       "path": "pipeline/raw/congress-legislators/legislators-historical.yaml",
-      "bytes": 8997407,
-      "sha256": "ea7a1e35e7854418033b155420b522d3cefffc9763b67d7044cde45b8e49a355"
+      "bytes": 8998098,
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
       "path": "pipeline/raw/congress-legislators/committees-current.yaml",
@@ -27,16 +27,16 @@
     },
     {
       "path": "pipeline/raw/congress-legislators/committee-membership-current.yaml",
-      "bytes": 294147,
-      "sha256": "713dd1782423f7a892406cceba8821728509e4348676416db2a7ceda865bd08f"
+      "bytes": 293861,
+      "sha256": "b40a529e476547f250234a4f0b35dae3b9bbba6b4bff5589f97924370945a201"
     }
   ],
   "capCongress": 119,
   "report": {
     "legislators": {
-      "total": 12770,
-      "withBirthYear": 12228,
-      "withBirthday": 12228
+      "total": 12771,
+      "withBirthYear": 12229,
+      "withBirthday": 12229
     },
     "crosswalk": {
       "entries": 12632,
@@ -46,10 +46,10 @@
       "voteviewIcpsrsUnresolvable": 3
     },
     "terms": {
-      "total": 51588,
+      "total": 51590,
       "byChamber": {
-        "house": 41550,
-        "senate": 10038
+        "house": 41551,
+        "senate": 10039
       },
       "congressRange": [
         1,
@@ -70,11 +70,11 @@
     },
     "join": {
       "termsWithScore": 50754,
-      "termsMissingScore": 834,
+      "termsMissingScore": 836,
       "termsMissingScoreReasons": {
         "before1901": 439,
-        "neverScoredMember": 188,
-        "briefService": 207
+        "neverScoredMember": 189,
+        "briefService": 208
       },
       "termsMissingScoreSamples": [
         "Wendell Anderson [A000202] C94 senate MN",
@@ -128,13 +128,13 @@
       "senate": 21,
       "joint": 5
     },
-    "membershipRows": 1345,
+    "membershipRows": 1343,
     "duplicateSeats": 0,
     "committeesWithoutRoster": []
   },
   "subcommittees": {
     "total": 181,
-    "membershipRows": 2574,
+    "membershipRows": 2572,
     "duplicateSeats": 0,
     "subcommitteesWithoutRoster": []
   },
