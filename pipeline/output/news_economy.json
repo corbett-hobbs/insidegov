@@ -1,6 +1,34 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "stories": [
+    {
+      "id": "budget_taxes-2026-12-11",
+      "date": "2026-12-11",
+      "topic": "Federal budget and taxes",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "US Senate passes short-term measure to avoid government shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+        },
+        {
+          "outletId": "bbc",
+          "outlet": "BBC News",
+          "lean": "Center",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Senate passes House government funding bill, punting spending fight to March",
+          "url": "https://www.washingtonexaminer.com/news/senate/4831883/senate-government-funding-march-shutdown/"
+        }
+      ]
+    },
     {
       "id": "fed_rates-2026-12-10",
       "date": "2026-12-10",
@@ -81,6 +109,35 @@
       ]
     },
     {
+      "id": "unemployment-2026-12-09",
+      "date": "2026-12-09",
+      "topic": "Unemployment",
+      "chartId": "chart-un",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+          "url": "https://thehill.com/policy/technology/ai-attacks-state-unemployment-systems/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "At least 17 states’ unemployment systems victim of AI attacks as multiple are taken offline",
+          "url": "https://nypost.com/2026/12/09/business/at-least-17-states-unemployment-systems-victim-of-ai-attacks-as-multiple-are-taken-offline/"
+        }
+      ]
+    },
+    {
       "id": "budget_taxes-2026-12-07",
       "date": "2026-12-07",
       "topic": "Federal budget and taxes",
@@ -105,57 +162,6 @@
           "lean": "Right",
           "title": "Trump warns Democrats forcing government shutdown would trigger overseas troop withdrawals, halt foreign aid",
           "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"
-        }
-      ]
-    },
-    {
-      "id": "inflation-2026-12-07",
-      "date": "2026-12-07",
-      "topic": "Inflation",
-      "chartId": "chart-infl",
-      "headlines": [
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "Consumers’ Inflation Expectations Dip, New York Fed Survey Finds",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Consumers expect inflation to ease, but another concern is growing",
-          "url": "https://www.foxbusiness.com/economy/consumers-expect-inflation-ease-another-concern-growing"
-        },
-        {
-          "outletId": "breitbart",
-          "outlet": "Breitbart",
-          "lean": "Right",
-          "title": "Inflation Expectations Fall as Spending Outlook Strengthens",
-          "url": "https://www.breitbart.com/economy/2026/12/07/inflation-expectations-fall-as-spending-outlook-strengthens/"
-        }
-      ]
-    },
-    {
-      "id": "fed_rates-2026-12-06",
-      "date": "2026-12-06",
-      "topic": "Federal Reserve and interest rates",
-      "chartId": "chart-ff",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
-          "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence'",
-          "url": "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence"
         }
       ]
     }
