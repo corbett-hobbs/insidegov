@@ -368,6 +368,81 @@
       "keep": [],
       "reason": "Headlines 1 and 2 are duplicates from one outlet about Trump's comments on a stock slide, not a clear government action, and headline 3 is an analysis piece; no chart directly measures the stock market.",
       "chart": ""
+    },
+    "518dc1fe8556fa2f3ae2": {
+      "at": "2026-12-12T23:58:28.204Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+      ],
+      "reason": "Only the CNBC headline reports the official November CPI release (annual rate 3.7%); the stock selloff, Fed comments, and approval poll are different developments or only mention inflation in passing.",
+      "chart": ""
+    },
+    "266e9be20de7b79dd25c": {
+      "at": "2026-12-12T23:58:28.204Z",
+      "keep": [
+        "https://nypost.com/2026/12/11/us-news/stopgap-spending-bill-passes-senate-test-all-but-avoiding-government-shutdown/",
+        "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
+        "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+        "https://www.huffpost.com/entry/senate-passes-stopgap-bill-keep-government-open-sends-to-trumps-desk-signature_n_6b1ccc44e4b09299d34a4c4c",
+        "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+      ],
+      "reason": "Most outlets reported the Senate passing the stopgap spending bill to avert a government shutdown; the Trump signing and other items are a different step or unrelated, and no chart directly measures this spending bill.",
+      "chart": ""
+    },
+    "db772eb2e9b5b6aad8c9": {
+      "at": "2026-12-12T23:58:28.204Z",
+      "keep": [
+        "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+        "https://www.huffpost.com/entry/senate-passes-stopgap-bill-keep-government-open-sends-to-trumps-desk-signature_n_6b1ccc44e4b09299d34a4c4c",
+        "https://www.bloomberg.com/news/articles/2026-12-12/trump-signs-temporary-spending-bill-to-avert-government-shutdown",
+        "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+        "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/",
+        "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/",
+        "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/",
+        "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/",
+        "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+        "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+      ],
+      "reason": "Most outlets report the same development: Congress passed and Trump signed a short-term funding bill that averted a government shutdown; headline 5 covers a different provision (Copyright Office) and is excluded.",
+      "chart": ""
+    },
+    "715110a8e3529690f67c": {
+      "at": "2026-12-12T23:58:28.204Z",
+      "keep": [],
+      "reason": "No qualifying single-development story: headline 1 is about a credit card rate cap (topic incidental), headline 2 is a live-blog style \"World Economy Latest\" roundup, and headline 3 is a multi-story week-in-review; only one non-roundup Fed hike mention exists.",
+      "chart": ""
+    },
+    "a5fe98db6d2bbb2313bf": {
+      "at": "2026-12-12T23:58:28.204Z",
+      "keep": [],
+      "reason": "All six headlines cover Maryland's state of emergency over cyberattacks on state government systems. That is a state action, not a national development, and the U.S. unemployment rate is at most incidental (only the NYT headline mentions unemployment systems).",
+      "chart": ""
+    },
+    "e586f4229f6328e298c4": {
+      "at": "2026-12-12T23:58:28.204Z",
+      "keep": [],
+      "reason": "No two headlines report the same single U.S. tariff development: the Patel stock story, Empire profit outlook, G20 uncertainty, Vietnam deal and Canada-India deal are all different.",
+      "chart": ""
+    },
+    "0e4384e1deeba739ffa5": {
+      "at": "2026-12-12T23:58:28.204Z",
+      "keep": [],
+      "reason": "Headlines cover the government shutdown bill, AI chip export controls in defense legislation, and a Canada-India trade pact; none is a U.S. trade deal or talk that the trade balance or tariff charts measure, and the Canada-India and Modi stories lack a U.S. policy angle.",
+      "chart": ""
+    },
+    "d156db710ce31040beac": {
+      "at": "2026-12-12T23:58:28.204Z",
+      "keep": [
+        "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/"
+      ],
+      "reason": "Only headline 2 covers a U.S. government announcement of a Vietnam trade deal, which bears on tariffs; headline 1 is about White House press staffing.",
+      "chart": ""
     }
   },
   "dispatched": {
