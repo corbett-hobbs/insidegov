@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-12",
   "stories": [
+    {
+      "id": "tariff.VNM-2026-12-12",
+      "date": "2026-12-12",
+      "topic": "Tariffs involving Vietnam",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam",
+          "url": "https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
+          "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/"
+        }
+      ]
+    },
     {
       "id": "trade_deals-2026-12-08",
       "date": "2026-12-08",

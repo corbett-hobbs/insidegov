@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "stories": [
     {
       "id": "asylum_status-2026-12-10",
@@ -12,6 +12,13 @@
           "lean": "Left",
           "title": "US ends temporary protected status for eligible Lebanese people",
           "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
+        },
+        {
+          "outletId": "pbsnewshour",
+          "outlet": "PBS NewsHour",
+          "lean": "Lean Left",
+          "title": "Trump administration ends Temporary Protected Status for Lebanon",
+          "url": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon"
         },
         {
           "outletId": "washingtonexaminer",

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-12",
   "stories": [
     {
       "id": "ruling-2026-12-09",
@@ -73,36 +73,6 @@
           "lean": "Center",
           "title": "Supreme Court Lets Execution of Fort Hood Shooter Proceed",
           "url": "https://www.wsj.com/us-news/law/supreme-court-lets-fort-hood-shooters-execution-proceed-1de4a9a2?mod=rss_usnews"
-        }
-      ]
-    },
-    {
-      "id": "ruling_speech-religion-guns-2026-11-27",
-      "date": "2026-11-27",
-      "topic": "Supreme Court rulings on speech, religion and guns",
-      "chartId": "how-many-cases-does-the-court-decide",
-      "groupId": "speech-religion-guns",
-      "headlines": [
-        {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-          "url": "https://abcnews.com/US/wireStory/supreme-court-decide-assault-weapons-bans-violate-amendment-138495369"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "Supreme Court Mulls ‘Assault Weapon’ Bans Sought by Shooting Victims",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/supreme-court-mulls-assault-weapon-bans-sought-by-shooting-victims"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Supreme Court to hear arguments on AR-15 bans in huge Second Amendment case",
-          "url": "https://nypost.com/2026/11/27/us-news/supreme-court-to-hear-arguments-on-ar-15-bans-in-huge-second-amendment-case/"
         }
       ]
     }
