@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "stories": [
     {
       "id": "asylum_status-2026-12-10",
@@ -26,6 +26,27 @@
           "lean": "Lean Right",
           "title": "Mullin revokes Lebanon’s Temporary Protected Status allowing nationals to work in US",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/"
+        }
+      ]
+    },
+    {
+      "id": "visas-2026-12-10",
+      "date": "2026-12-10",
+      "topic": "Visas",
+      "headlines": [
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Trump administration overhauls H-1B visa wage rules to protect US workers",
+          "url": "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers"
+        },
+        {
+          "outletId": "breitbart",
+          "outlet": "Breitbart",
+          "lean": "Right",
+          "title": "Labor Secretary Helps Americans by Hiking the Cost to Companies of Hiring H-1B Foreign Workers",
+          "url": "https://www.breitbart.com/immigration/2026/12/12/labor-secretary-helps-americans-increasing-cost-companies-hiring-foreign-h-1b-contract-workers/"
         }
       ]
     },
@@ -119,28 +140,6 @@
           "lean": "Lean Left",
           "title": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
           "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
-        }
-      ]
-    },
-    {
-      "id": "green_cards-2026-11-30",
-      "date": "2026-11-30",
-      "topic": "Green cards",
-      "chartId": "chart-green-cards",
-      "headlines": [
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Supreme Court grapples with whether revoked asylum status derails an immigrant’s ability to get a green card",
-          "url": "https://www.washingtonexaminer.com/news/supreme-court/4817392/supreme-court-grapples-with-whether-revoked-asylum-status-derails-immigrant-ability-to-get-green-card/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Ketanji Brown Jackson shockingly grills pro-immigration plaintiffs in Supreme Court green card case",
-          "url": "https://nypost.com/2026/11/30/us-news/ketanji-brown-jackson-grills-pro-immigration-plaintiffs-in-supreme-court-green-card-case/"
         }
       ]
     }
