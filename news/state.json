@@ -1,106 +1,5 @@
 {
   "checks": {
-    "152e06a4ba4fe7e9b5a3": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [],
-      "reason": "Only CNBC's headline reports the November CPI release; the others cover Goolsbee/Waller remarks, UK and Brazil inflation, or a general stock selloff, so no development is shared by several outlets.",
-      "chart": ""
-    },
-    "83bc28eed7cacb6ef98d": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [
-        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
-        "https://www.washingtonexaminer.com/news/supreme-court/4827880/listen-live-supreme-court-hear-trump-third-country-deportation/"
-      ],
-      "reason": "NBC News and Washington Examiner both report the Supreme Court taking up arguments on Trump's third-country deportation policy; the other deportation headlines cover different developments or are off-topic.",
-      "chart": ""
-    },
-    "21e7d62a7662518fe2d8": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-        "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-        "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
-        "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
-        "https://www.politico.com/live-updates/2026/12/09/congress/house-passes-shutdown-patch-as-senate-negotiations-on-larger-package-flounder-01201983",
-        "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
-        "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-        "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
-        "https://www.bloomberg.com/news/articles/2026-12-11/senate-advances-house-stopgap-bill-as-us-shutdown-odds-dwindle",
-        "https://nypost.com/2026/12/11/us-news/stopgap-spending-bill-passes-senate-test-all-but-avoiding-government-shutdown/",
-        "https://nypost.com/2026/12/11/us-news/stopgap-spending-bill-passes-senate-test-all-but-avoiding-government-shutdown/",
-        "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
-        "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
-        "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
-        "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline",
-        "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
-      ],
-      "reason": "Headlines cover the same stopgap funding bill to avert a government shutdown moving through the House and Senate; excluded the farm bill, Iran war powers, CEO quote, and stock-trading headlines as different developments.",
-      "chart": ""
-    },
-    "d8ff0b5c3e85f0be4be2": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [
-        "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
-        "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
-        "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
-        "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-        "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-        "https://www.washingtonexaminer.com/news/senate/4831883/senate-government-funding-march-shutdown/",
-        "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-        "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-        "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
-        "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
-        "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-        "https://www.huffpost.com/entry/senate-passes-stopgap-bill-keep-government-open-sends-to-trumps-desk-signature_n_6b1ccc44e4b09299d34a4c4c"
-      ],
-      "reason": "Most outlets report the same development: the Senate passing the House stopgap funding bill on Dec 11-12 to avert a government shutdown; no pick_chart entry directly measures this funding bill, so chart is none.",
-      "chart": ""
-    },
-    "09c803454f8f5668d5fb": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [
-        "https://www.politico.com/news/2026/12/09/pipeline-trump-permitting-new-york-01199470",
-        "https://www.politico.com/news/2026/12/09/pipeline-trump-permitting-new-york-01199470",
-        "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-        "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
-      ],
-      "reason": "All four headlines cover the same new federal permitting law and its effect on pipelines; no listed chart measures permitting, so no chart link.",
-      "chart": ""
-    },
-    "9c212e205bf9af4dff40": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [],
-      "reason": "The headlines cover a Maryland state of emergency over cyberattacks, a state government action that does not measure the U.S. unemployment rate; the only unemployment link is one NYT headline's mention of unemployment systems.",
-      "chart": ""
-    },
-    "a67b1638f6c8f1455d0d": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [],
-      "reason": "The most-reported development (six headlines) is Supreme Court review of Trump's U.S. attorney appointments, which is not an immigration ruling; the only immigration story (third-country deportations) has just two matching headlines, so no qualifying cluster exists. Neither pick_chart option measures U.S. attorney appointments, so no chart is linked.",
-      "chart": ""
-    },
-    "cd33cafbde02329c5253": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [],
-      "reason": "No single shared development: the Patel headline mentions the tariff pause only incidentally, the Empire item is company earnings news, and the Rand Paul item is about a 2028 campaign with tariffs as a passing mention.",
-      "chart": ""
-    },
-    "262216f04ac6631a6106": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [],
-      "reason": "No qualifying development: the Lula and Modi stories are foreign leaders' plans or speculation with at most a passing U.S. angle, and the chip export-control and shutdown headlines cover different developments not centered on trade deals.",
-      "chart": ""
-    },
-    "406872490800b710c1bb": {
-      "at": "2026-12-12T07:37:00.042Z",
-      "keep": [],
-      "reason": "Headlines 1 and 2 are duplicates from one outlet about Trump's comments on a stock slide, not a clear government action, and headline 3 is an analysis piece; no chart directly measures the stock market.",
-      "chart": ""
-    },
     "518dc1fe8556fa2f3ae2": {
       "at": "2026-12-12T23:58:28.204Z",
       "keep": [
@@ -250,6 +149,75 @@
         "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/"
       ],
       "reason": "Bloomberg and The Hill both report the same development: US and India nearing a trade agreement, with tariffs central; Fox's G-20 guest-list story treats trade only incidentally.",
+      "chart": ""
+    },
+    "b5f3a259cdb1c57a6cac": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "https://www.huffpost.com/entry/senate-passes-stopgap-bill-keep-government-open-sends-to-trumps-desk-signature_n_6b1ccc44e4b09299d34a4c4c",
+        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+      ],
+      "reason": "Most outlets reported the same development: Congress passed and Trump signed a funding bill averting a government shutdown; the Copyright Office, Iran veto, and analysis pieces are different or excluded.",
+      "chart": ""
+    },
+    "0b174d8b6a8bb4de301a": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments (a DHS self-deportation payment increase and a local Vermont deportation case), so no single development is shared by multiple outlets.",
+      "chart": ""
+    },
+    "98ad75adfe3b8257266d": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [
+        "https://thehill.com/homenews/administration/6279212-vietnam-tariffs-us-industrial-goods-trump/",
+        "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods"
+      ],
+      "reason": "Headlines 2 and 3 both report the US-Vietnam trade deal in which Vietnam cuts tariffs on American goods; headline 1 covers Vietnam's lobbying before any deal and is excluded.",
+      "chart": ""
+    },
+    "cabe8506835acc1b9972": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [],
+      "reason": "No single development is reported by multiple outlets: the export-control, India deal, and Carney items are different stories, and each pair is one outlet repeating its own headline.",
+      "chart": ""
+    },
+    "11c2f2becf09f59bf855": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [],
+      "reason": "U.S. headlines (5, 6) cover a Fed official's remarks on rate hikes, where inflation is background rather than the central development; the rest are foreign news or a poll.",
+      "chart": ""
+    },
+    "149e4994ced7b179e912": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [
+        "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit",
+        "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit"
+      ],
+      "reason": "Both headlines report the same current government-related development: eight states suing the Trump administration over the cancelled offshore wind lease deal. The WSJ mini-reactor piece is a company feature, not a government development.",
+      "chart": ""
+    },
+    "74b170221ba686a14d70": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments: Oracle company earnings and a Texas data center, and a CNBC piece on Texas grid demand projections, which is state-level and not a shared national government action or official figure.",
+      "chart": ""
+    },
+    "03bd409c966df9ec0892": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [],
+      "reason": "Headline 1 is a Canada-India tariff deal with no U.S. policy angle, and headline 2 is a company lawsuit; they are different developments and only one outlet each, so nothing qualifies.",
+      "chart": ""
+    },
+    "18c716813aa8bb7d57a7": {
+      "at": "2026-12-14T22:18:35.213Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+        "https://www.bloomberg.com/news/articles/2026-12-14/trump-tells-g20-leaders-he-ll-sign-trade-agreement-with-india",
+        "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/"
+      ],
+      "reason": "Three outlets report the same development: Trump announcing a U.S.-India trade deal that he will sign or that is very close. Headline 1 is an officials' assessment, and headline 3 is a roundup, so both are left out.",
       "chart": ""
     }
   },
