@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "stories": [
     {
       "id": "budget_taxes-2026-12-11",
@@ -48,6 +48,13 @@
           "lean": "Center",
           "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
           "url": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
+          "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power"
         }
       ]
     },
