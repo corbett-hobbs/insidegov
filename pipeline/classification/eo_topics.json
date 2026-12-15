@@ -1547,5 +1547,7 @@
 {"eo_number":14436,"topic":"foreign_policy","topic_method":"model","needs_review":false},
 {"eo_number":14437,"topic":"health_education","topic_method":"model","needs_review":false},
 {"eo_number":14438,"topic":"economy_labor","topic_method":"model","needs_review":false},
-{"eo_number":14439,"topic":"government_operations","topic_method":"model","needs_review":true}
+{"eo_number":14439,"topic":"government_operations","topic_method":"model","needs_review":true},
+{"eo_number":14440,"topic":"civil_rights_civic","topic_method":"model","needs_review":true},
+{"eo_number":14441,"topic":"government_operations","topic_method":"model","needs_review":false}
 ]
