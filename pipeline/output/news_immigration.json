@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-15",
   "stories": [
+    {
+      "id": "enforcement-2026-12-14",
+      "date": "2026-12-14",
+      "topic": "Immigration enforcement",
+      "headlines": [
+        {
+          "outletId": "abcnews",
+          "outlet": "ABC News",
+          "lean": "Lean Left",
+          "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
+          "url": "https://abcnews.com/Politics/wireStory/judge-orders-trump-administration-remove-immigration-enforcement-rules-138918762"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Judge rules Trump can't put immigration conditions on counterterrorism, emergency preparedness funds",
+          "url": "https://thehill.com/policy/energy-environment/6280296-trump-immigration-fema-grants/"
+        }
+      ]
+    },
     {
       "id": "asylum_status-2026-12-10",
       "date": "2026-12-10",
@@ -119,27 +140,6 @@
           "lean": "Lean Right",
           "title": "ICE releases Chinese Princeton graduate student after judge’s order",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4823909/ice-release-chinese-graduate-student-judge-order-princeton/"
-        }
-      ]
-    },
-    {
-      "id": "asylum_status-2026-12-03",
-      "date": "2026-12-03",
-      "topic": "Asylum and legal status",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Judge orders ICE to release Princeton Ph.D. student with pending asylum claim",
-          "url": "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749"
-        },
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
-          "url": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html"
         }
       ]
     }

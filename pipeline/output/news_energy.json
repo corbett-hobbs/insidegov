@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-15",
   "stories": [
+    {
+      "id": "drilling-2026-12-11",
+      "date": "2026-12-11",
+      "topic": "Drilling and pipelines",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
+          "url": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits"
+        },
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+          "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
+        }
+      ]
+    },
     {
       "id": "oil_markets-2026-12-11",
       "date": "2026-12-11",
@@ -12,6 +33,13 @@
           "lean": "Left",
           "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
           "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+        },
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
         },
         {
           "outletId": "bbc",
