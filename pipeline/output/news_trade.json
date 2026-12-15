@@ -1,6 +1,35 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-15",
   "stories": [
+    {
+      "id": "tariff.all-2026-12-14",
+      "date": "2026-12-14",
+      "topic": "Tariffs",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+        },
+        {
+          "outletId": "bbc",
+          "outlet": "BBC News",
+          "lean": "Center",
+          "title": "US signs trade deals with Vietnam and India at G20",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Trump delivers trade pacts with India, Vietnam on first day of G20 summit",
+          "url": "https://www.washingtontimes.com/news/2026/dec/14/trump-delivers-trade-pacts-india-vietnam-first-day-g20-summit/"
+        }
+      ]
+    },
     {
       "id": "tariff.IND-2026-12-13",
       "date": "2026-12-13",
@@ -45,28 +74,6 @@
       ]
     },
     {
-      "id": "tariff.VNM-2026-12-12",
-      "date": "2026-12-12",
-      "topic": "Tariffs involving Vietnam",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam",
-          "url": "https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
-          "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/"
-        }
-      ]
-    },
-    {
       "id": "trade_deals-2026-12-08",
       "date": "2026-12-08",
       "topic": "Trade deals and talks",
@@ -75,15 +82,8 @@
           "outletId": "cnbc",
           "outlet": "CNBC",
           "lean": "Lean Left",
-          "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
-        },
-        {
-          "outletId": "politico",
-          "outlet": "Politico",
-          "lean": "Lean Left",
-          "title": "Defense bills include crackdown on Nvidia, other chip sales to China",
-          "url": "https://www.politico.com/live-updates/2026/12/08/congress/defense-bill-cracks-down-ai-chip-sales-china-01200333"
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
         },
         {
           "outletId": "bloomberg",
@@ -91,6 +91,13 @@
           "lean": "Center",
           "title": "New Export Controls Put on Fast Track After Jensen Huang Hearing",
           "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Huang to discuss Nvidia’s new export controls with House intelligence committee",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4830325/huang-nvidia-export-controls-house-intelligence-committee/"
         }
       ]
     },

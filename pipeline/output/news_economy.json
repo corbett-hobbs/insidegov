@@ -1,17 +1,46 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-15",
   "stories": [
+    {
+      "id": "fed_rates-2026-12-14",
+      "date": "2026-12-14",
+      "topic": "Federal Reserve and interest rates",
+      "chartId": "chart-ff",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+          "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "White House says there is no active criminal investigation of the Fed's Lisa Cook on day of hearing",
+          "url": "https://thehill.com/homenews/administration/lisa-cook-federal-reserve-white-house-hearing/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Kevin Hassett reveals there is no DOJ criminal investigation into Lisa Cook",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4833155/kevin-hassett-no-criminal-investigation-lisa-cook/"
+        }
+      ]
+    },
     {
       "id": "budget_taxes-2026-12-11",
       "date": "2026-12-11",
       "topic": "Federal budget and taxes",
       "headlines": [
         {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "US Senate passes short-term measure to avoid government shutdown",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
         },
         {
           "outletId": "bbc",
@@ -21,11 +50,11 @@
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Senate passes stopgap spending bill to avert government shutdown",
-          "url": "https://nypost.com/2026/12/11/us-news/stopgap-spending-bill-passes-senate-test-all-but-avoiding-government-shutdown/"
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Trump signs funding bill preventing government shutdown",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/"
         }
       ]
     },
@@ -134,34 +163,6 @@
           "lean": "Right",
           "title": "At least 17 states’ unemployment systems victim of AI attacks as multiple are taken offline",
           "url": "https://nypost.com/2026/12/09/business/at-least-17-states-unemployment-systems-victim-of-ai-attacks-as-multiple-are-taken-offline/"
-        }
-      ]
-    },
-    {
-      "id": "budget_taxes-2026-12-07",
-      "date": "2026-12-07",
-      "topic": "Federal budget and taxes",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding"
-        },
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
-          "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
-        },
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "Trump warns Democrats forcing government shutdown would trigger overseas troop withdrawals, halt foreign aid",
-          "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"
         }
       ]
     }
