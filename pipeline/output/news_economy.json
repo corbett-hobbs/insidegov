@@ -2,6 +2,63 @@
   "asOf": "2026-12-16",
   "stories": [
     {
+      "id": "gasoline-2026-12-16",
+      "date": "2026-12-16",
+      "topic": "Gas prices",
+      "chartId": "chart-gas",
+      "headlines": [
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
+          "url": "https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "abcnews",
+          "outlet": "ABC News",
+          "lean": "Lean Left",
+          "title": "Retail sales flatten in November from October as shoppers spent less on gas",
+          "url": "https://abcnews.com/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "U.S. Retail Sales Gains Masked by Cheaper Gas in November",
+          "url": "https://www.wsj.com/business/retail/u-s-retail-sales-remained-stable-in-november-51bd0ac8?mod=pls_whats_news_us_business_f"
+        }
+      ]
+    },
+    {
+      "id": "budget_taxes-2026-12-15",
+      "date": "2026-12-15",
+      "topic": "Federal budget and taxes",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
+          "url": "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Shapiro opts in to Trump education tax credit despite Democratic skepticism",
+          "url": "https://www.washingtonexaminer.com/policy/education/4835135/josh-shapiro-trump-education-tax-credit/"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Pennsylvania Gov. Shapiro opts into Trump school choice tax credit, bucking fellow Democrats",
+          "url": "https://www.washingtontimes.com/news/2026/dec/15/pennsylvania-gov-shapiro-opts-trump-school-choice-tax-credit-bucking/"
+        }
+      ]
+    },
+    {
       "id": "inflation-2026-12-15",
       "date": "2026-12-15",
       "topic": "Inflation",
@@ -15,18 +72,46 @@
           "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
         },
         {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "US Core Producer Prices Rise on Lingering Energy Shock, AI Boom",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace"
-        },
-        {
           "outletId": "washingtontimes",
           "outlet": "Washington Times",
           "lean": "Lean Right",
           "title": "Wholesale prices ease in November, though core inflation pressures remain",
           "url": "https://www.washingtontimes.com/news/2026/dec/15/wholesale-prices-ease-november-though-core-inflation-pressures-remain/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Wholesale inflation dips in November — but price pressures are broadening",
+          "url": "https://nypost.com/2026/12/15/business/wholesale-inflation-dips-in-november-but-price-pressures-are-broadening/"
+        }
+      ]
+    },
+    {
+      "id": "markets-2026-12-15",
+      "date": "2026-12-15",
+      "topic": "Stock market",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+          "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Dow drop wipes out gains for year",
+          "url": "https://thehill.com/business/6284289-dow-falls-below-start-year/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
+          "url": "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/"
         }
       ]
     },
@@ -44,18 +129,18 @@
           "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
         },
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Trump-created panel says no active criminal probe of Lisa Cook",
-          "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/"
-        },
-        {
           "outletId": "axios",
           "outlet": "Axios",
           "lean": "Lean Left",
           "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
           "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
+        },
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+          "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
         }
       ]
     },
@@ -65,11 +150,11 @@
       "topic": "Federal budget and taxes",
       "headlines": [
         {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "US Senate passes short-term measure to avoid government shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
         },
         {
           "outletId": "bbc",
@@ -79,90 +164,11 @@
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Trump signs funding bill preventing government shutdown",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/"
-        }
-      ]
-    },
-    {
-      "id": "fed_rates-2026-12-10",
-      "date": "2026-12-10",
-      "topic": "Federal Reserve and interest rates",
-      "chartId": "chart-ff",
-      "headlines": [
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Stocks tank after Fed hikes rates again",
-          "url": "https://thehill.com/business/6273145-stocks-nosedive-inflation-ai-debt/"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
-          "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power"
-        }
-      ]
-    },
-    {
-      "id": "gasoline-2026-12-10",
-      "date": "2026-12-10",
-      "topic": "Gas prices",
-      "chartId": "chart-gas",
-      "headlines": [
-        {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "U.S. inflation cools sharply as gasoline prices drop",
-          "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
-        },
-        {
-          "outletId": "npr",
-          "outlet": "NPR",
-          "lean": "Lean Left",
-          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
-        },
-        {
-          "outletId": "pbsnewshour",
-          "outlet": "PBS NewsHour",
-          "lean": "Lean Left",
-          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
-          "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
-        }
-      ]
-    },
-    {
-      "id": "markets-2026-12-10",
-      "date": "2026-12-10",
-      "topic": "Stock market",
-      "headlines": [
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Trump blames Fed’s 'INSANE' rates policy for stock market slide",
-          "url": "https://thehill.com/homenews/administration/6272853-trump-blames-fed-stock-drop/"
-        },
-        {
           "outletId": "nypost",
           "outlet": "New York Post",
           "lean": "Right",
-          "title": "Trump blames Fed board for painful stock market losses: ‘INSANE!’",
-          "url": "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/"
+          "title": "Senate passes stopgap spending bill to avert government shutdown",
+          "url": "https://nypost.com/2026/12/11/us-news/stopgap-spending-bill-passes-senate-test-all-but-avoiding-government-shutdown/"
         }
       ]
     }

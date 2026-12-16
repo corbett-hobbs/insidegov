@@ -31,31 +31,31 @@
       ]
     },
     {
-      "id": "tariff.VNM-2026-12-14",
+      "id": "tariff.IND-2026-12-14",
       "date": "2026-12-14",
-      "topic": "Tariffs involving Vietnam",
+      "topic": "Tariffs involving India",
       "chartId": "tariffs",
       "headlines": [
         {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
+          "outletId": "cnbc",
+          "outlet": "CNBC",
           "lean": "Lean Left",
-          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
-          "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+          "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
         },
         {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
-          "title": "Vietnam dropping tariffs on US industrial goods",
-          "url": "https://thehill.com/homenews/administration/6279212-vietnam-tariffs-us-industrial-goods-trump/"
+          "title": "US and India announce trade deal at G20",
+          "url": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/"
         },
         {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
           "lean": "Lean Right",
-          "title": "U.S., Vietnam sign trade deal that includes Boeing planes, end to nearly all tariffs on U.S. goods",
-          "url": "https://www.washingtontimes.com/news/2026/dec/14/us-vietnam-sign-trade-deal-includes-boeing-planes-end-nearly-tariffs/"
+          "title": "Trump to sign trade deal with India following months of tense negotiations",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/"
         }
       ]
     },
