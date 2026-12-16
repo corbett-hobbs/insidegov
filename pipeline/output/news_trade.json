@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "stories": [
     {
       "id": "tariff.all-2026-12-14",
@@ -31,24 +31,31 @@
       ]
     },
     {
-      "id": "tariff.IND-2026-12-13",
-      "date": "2026-12-13",
-      "topic": "Tariffs involving India",
+      "id": "tariff.VNM-2026-12-14",
+      "date": "2026-12-14",
+      "topic": "Tariffs involving Vietnam",
       "chartId": "tariffs",
       "headlines": [
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
         {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
-          "title": "Senior US officials believe there is 'good chance' of trade deal with India",
-          "url": "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/"
+          "title": "Vietnam dropping tariffs on US industrial goods",
+          "url": "https://thehill.com/homenews/administration/6279212-vietnam-tariffs-us-industrial-goods-trump/"
         },
         {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20"
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "U.S., Vietnam sign trade deal that includes Boeing planes, end to nearly all tariffs on U.S. goods",
+          "url": "https://www.washingtontimes.com/news/2026/dec/14/us-vietnam-sign-trade-deal-includes-boeing-planes-end-nearly-tariffs/"
         }
       ]
     },

@@ -1,6 +1,35 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "stories": [
+    {
+      "id": "inflation-2026-12-15",
+      "date": "2026-12-15",
+      "topic": "Inflation",
+      "chartId": "chart-infl",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "US Core Producer Prices Rise on Lingering Energy Shock, AI Boom",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Wholesale prices ease in November, though core inflation pressures remain",
+          "url": "https://www.washingtontimes.com/news/2026/dec/15/wholesale-prices-ease-november-though-core-inflation-pressures-remain/"
+        }
+      ]
+    },
     {
       "id": "fed_rates-2026-12-14",
       "date": "2026-12-14",
@@ -15,18 +44,18 @@
           "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "White House says there is no active criminal investigation of the Fed's Lisa Cook on day of hearing",
-          "url": "https://thehill.com/homenews/administration/lisa-cook-federal-reserve-white-house-hearing/"
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Trump-created panel says no active criminal probe of Lisa Cook",
+          "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/"
         },
         {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Kevin Hassett reveals there is no DOJ criminal investigation into Lisa Cook",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4833155/kevin-hassett-no-criminal-investigation-lisa-cook/"
+          "outletId": "axios",
+          "outlet": "Axios",
+          "lean": "Lean Left",
+          "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
+          "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
         }
       ]
     },
@@ -134,35 +163,6 @@
           "lean": "Right",
           "title": "Trump blames Fed board for painful stock market losses: ‘INSANE!’",
           "url": "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/"
-        }
-      ]
-    },
-    {
-      "id": "unemployment-2026-12-09",
-      "date": "2026-12-09",
-      "topic": "Unemployment",
-      "chartId": "chart-un",
-      "headlines": [
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-          "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-          "url": "https://thehill.com/policy/technology/ai-attacks-state-unemployment-systems/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "At least 17 states’ unemployment systems victim of AI attacks as multiple are taken offline",
-          "url": "https://nypost.com/2026/12/09/business/at-least-17-states-unemployment-systems-victim-of-ai-attacks-as-multiple-are-taken-offline/"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "stories": [
     {
       "id": "drilling-2026-12-11",
@@ -115,16 +115,16 @@
       ]
     },
     {
-      "id": "power_sources-2026-12-01",
-      "date": "2026-12-01",
+      "id": "power_sources-2026-12-02",
+      "date": "2026-12-02",
       "topic": "Nuclear, coal and renewables",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
+          "outletId": "cnbc",
+          "outlet": "CNBC",
           "lean": "Lean Left",
-          "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
-          "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html"
+          "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+          "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html"
         },
         {
           "outletId": "politico",
