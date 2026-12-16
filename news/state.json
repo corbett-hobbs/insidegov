@@ -237,6 +237,75 @@
       ],
       "reason": "CNBC and BBC both cover the Vietnam trade deal at the G20 (expected signing, then signed), but the other headlines cover India talks, a Trump Tower approval, or other news, so the match is weak.",
       "chart": ""
+    },
+    "63bb80a082838742b039": {
+      "at": "2026-12-16T18:51:16.955Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+      ],
+      "reason": "CNBC headlines cover the same federal funding bill passing the Senate and being signed to avert a shutdown; no chart directly measures this legislation, so no chart link.",
+      "chart": ""
+    },
+    "4143cb85d11f6944fbf1": {
+      "at": "2026-12-16T18:51:16.955Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
+      ],
+      "reason": "Both CNBC items are the same headline reporting Trump's announcement that the India-U.S. trade deal is \"very close\"; the other stories are single-outlet items, opinion-like, or about other countries' trade moves.",
+      "chart": ""
+    },
+    "6362e3420d0eb41f127e": {
+      "at": "2026-12-16T18:51:16.955Z",
+      "keep": [],
+      "reason": "No headline reports a U.S. consumer price index development; the inflation items are about India, the UK, a CFO survey, polls, and a spending debate.",
+      "chart": ""
+    },
+    "8a4273ac31baa482e02a": {
+      "at": "2026-12-16T18:51:16.955Z",
+      "keep": [
+        "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation",
+        "https://www.huffpost.com/entry/immigration-officer-charged-in-shooting-death-alex-pretti_n_6b2197a3e4b06df78a828a5d",
+        "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+        "https://www.washingtonexaminer.com/news/justice/4835162/border-patrol-agent-jesus-ochoa-charged-murder-minnesota-alex-pretti-minneapolis-ice/",
+        "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+        "https://www.wsj.com/us-news/minnesota-charges-federal-agent-with-murder-in-alex-pretti-shooting-42f2af87?mod=rss_usnews",
+        "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+        "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
+      ],
+      "reason": "Single development: Minnesota prosecutors charged a federal Border Patrol agent with murder in the Alex Pretti shooting; neither the border encounters nor the ICE removals chart measures this, so no chart link.",
+      "chart": ""
+    },
+    "186aee0db55a70d7876b": {
+      "at": "2026-12-16T18:51:16.955Z",
+      "keep": [
+        "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/",
+        "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/"
+      ],
+      "reason": "Both New York Post headlines (same title) report the Dow turning negative for 2026 amid AI worries, a notable U.S. market move; the Trump-Fed remark is a comment rather than an action, so it is left out.",
+      "chart": ""
+    },
+    "06c928f7d748507b06de": {
+      "at": "2026-12-16T18:51:16.955Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+        "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+        "https://thehill.com/business/6284289-dow-falls-below-start-year/",
+        "https://thehill.com/business/6284289-dow-falls-below-start-year/"
+      ],
+      "reason": "CNBC and The Hill both report the same market move: the Dow and Nasdaq slid enough to erase their 2026 gains. The Newsweek pieces are about political blame and fact-checking, so they are left out.",
+      "chart": ""
+    },
+    "07b5df12e12a66700d84": {
+      "at": "2026-12-16T18:51:16.955Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+        "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "reason": "CNBC and BBC both report the same U.S.-India $500bn trade deal, a central tariff-related development; Bloomberg covers a different EU-India agreement and is excluded.",
+      "chart": ""
     }
   },
   "dispatched": {
