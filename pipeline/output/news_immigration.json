@@ -1,10 +1,31 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "stories": [
     {
       "id": "enforcement-2026-12-14",
       "date": "2026-12-14",
       "topic": "Immigration enforcement",
+      "headlines": [
+        {
+          "outletId": "abcnews",
+          "outlet": "ABC News",
+          "lean": "Lean Left",
+          "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
+          "url": "https://abcnews.com/Politics/wireStory/judge-orders-trump-administration-remove-immigration-enforcement-rules-138918762"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Judge rules Trump can't put immigration conditions on counterterrorism, emergency preparedness funds",
+          "url": "https://thehill.com/policy/energy-environment/6280296-trump-immigration-fema-grants/"
+        }
+      ]
+    },
+    {
+      "id": "immigration_courts-2026-12-14",
+      "date": "2026-12-14",
+      "topic": "Immigration court rulings",
       "headlines": [
         {
           "outletId": "abcnews",
@@ -100,46 +121,25 @@
       "chartId": "chart-removals",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
           "lean": "Lean Left",
-          "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
-          "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html"
+          "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
         },
         {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "Supreme Court Airs Concerns About Trump’s Third-Country Deportations",
-          "url": "https://www.wsj.com/politics/policy/supreme-court-airs-concerns-about-trumps-most-aggressive-deportations-b269d17a?mod=rss_usnews"
-        },
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "Supreme Court appears divided over deportations of noncitizens to third countries",
-          "url": "https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries"
-        }
-      ]
-    },
-    {
-      "id": "enforcement-2026-12-04",
-      "date": "2026-12-04",
-      "topic": "Immigration enforcement",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Chinese Princeton student ordered to be released from ICE detention facility",
-          "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release"
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Supreme Court grapples with Trump's third-country deportation policy",
+          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
         },
         {
           "outletId": "washingtonexaminer",
           "outlet": "Washington Examiner",
           "lean": "Lean Right",
-          "title": "ICE releases Chinese Princeton graduate student after judge’s order",
-          "url": "https://www.washingtonexaminer.com/policy/immigration/4823909/ice-release-chinese-graduate-student-judge-order-princeton/"
+          "title": "LISTEN LIVE: Supreme Court hears arguments on Trump’s third-country deportations",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4827880/listen-live-supreme-court-hear-trump-third-country-deportation/"
         }
       ]
     }

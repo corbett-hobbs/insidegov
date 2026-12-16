@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-16",
   "stories": [
+    {
+      "id": "ruling-2026-12-15",
+      "date": "2026-12-15",
+      "topic": "Supreme Court rulings",
+      "chartId": "how-many-cases-does-the-court-decide",
+      "headlines": [
+        {
+          "outletId": "npr",
+          "outlet": "NPR",
+          "lean": "Lean Left",
+          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "Supreme Court Rules Against Teen Who Doesn’t Want to Compete Against Trans Athletes",
+          "url": "https://www.wsj.com/us-news/law/supreme-court-rules-against-teen-who-doesnt-want-to-compete-against-trans-athletes-1daae9b6?mod=rss_usnews"
+        }
+      ]
+    },
     {
       "id": "ruling-2026-12-09",
       "date": "2026-12-09",
