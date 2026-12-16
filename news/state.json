@@ -1,39 +1,5 @@
 {
   "checks": {
-    "9a660876ff1590b47f7d": {
-      "at": "2026-12-14T04:58:05.760Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-      ],
-      "reason": "Only headline 1 reports a clear current official figure, the November CPI release with a 3.7% annual rate; the others are market reaction, polls, or Fed commentary.",
-      "chart": ""
-    },
-    "5d1e833cd02c81ab56b2": {
-      "at": "2026-12-14T04:58:05.760Z",
-      "keep": [
-        "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says",
-        "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says",
-        "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/",
-        "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/"
-      ],
-      "reason": "Bloomberg and The Hill both report U.S. Trade Representative Greer's statement that the U.S. won't back down to Chinese retaliation threats over chip export controls.",
-      "chart": ""
-    },
-    "369a6a5d634c06f21a85": {
-      "at": "2026-12-14T04:58:05.760Z",
-      "keep": [],
-      "reason": "No qualifying development: the Indian market story is foreign news, the hedge fund piece is analysis, and the Trump remark is a single outlet's commentary on the Fed, not a policy action. No listed chart directly measures a stock market move.",
-      "chart": ""
-    },
-    "af07c54cde53bc794954": {
-      "at": "2026-12-14T04:58:05.760Z",
-      "keep": [
-        "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20",
-        "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/"
-      ],
-      "reason": "Bloomberg and The Hill both report the same development: US and India nearing a trade agreement, with tariffs central; Fox's G-20 guest-list story treats trade only incidentally.",
-      "chart": ""
-    },
     "b5f3a259cdb1c57a6cac": {
       "at": "2026-12-14T22:18:35.213Z",
       "keep": [
@@ -163,16 +129,131 @@
       ],
       "reason": "Headlines 1 and 2 both report the same current development, that a U.S.-India trade deal is nearing completion; headline 3 describes a deal as already announced, and headline 4 is a roundup.",
       "chart": ""
+    },
+    "6143360f216e344b76ab": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.huffpost.com/entry/trump-xi-g20_n_6b210fa0e4b0a3b641e99a2b",
+        "https://www.huffpost.com/entry/trump-xi-g20_n_6b210fa0e4b0a3b641e99a2b",
+        "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties",
+        "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties",
+        "https://www.bloomberg.com/news/articles/2026-12-16/trump-xi-meet-for-private-dinner-as-leaders-wrap-up-g20-summit"
+      ],
+      "reason": "Most outlets (HuffPost, Fox News, Bloomberg) report the same current development: Trump and Xi meeting at the G20/Miami summit as the U.S.-China trade truce nears expiry.",
+      "chart": ""
+    },
+    "6d6872ad445abffe2c06": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+      ],
+      "reason": "Headlines 1-3 all cover the same federal funding bill passing Congress and being signed to avert a government shutdown; no pick_chart item directly measures appropriations or spending, so chart is none.",
+      "chart": ""
+    },
+    "e7c4a2a8d67ed43b9ce4": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770",
+        "https://www.washingtonexaminer.com/policy/education/4835135/josh-shapiro-trump-education-tax-credit/",
+        "https://nypost.com/2026/12/16/us-news/josh-shapiro-opts-pennsylvania-into-trump-education-tax-credit-program/",
+        "https://nypost.com/2026/12/16/us-news/josh-shapiro-opts-pennsylvania-into-trump-education-tax-credit-program/"
+      ],
+      "reason": "All four national outlets report Gov. Shapiro opting Pennsylvania into the federal Trump-backed education tax credit program, a single current government action tied to federal tax policy.",
+      "chart": ""
+    },
+    "42c6e5ffaf03178e2807": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
+        "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      ],
+      "reason": "Bloomberg and CNBC both report NY Fed President Williams saying more rate hikes are needed to curb inflation, a current U.S. monetary-policy statement central to the inflation topic.",
+      "chart": ""
+    },
+    "c13bf3964c362cf56c93": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+        "https://thehill.com/business/6282868-federal-reserve-john-williams-rate-hikes/"
+      ],
+      "reason": "Both headlines report the same current development: New York Fed President Williams publicly signaling more rate hikes, which is central to the federal funds rate chart.",
+      "chart": ""
+    },
+    "b794ef8f82dab969a3a7": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [],
+      "reason": "Both headlines concern Japan's trade data, which is foreign news with no U.S. angle, so no qualifying U.S. development.",
+      "chart": ""
+    },
+    "ad7f0396f3356a35dabb": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation",
+        "https://www.huffpost.com/entry/immigration-officer-charged-in-shooting-death-alex-pretti_n_6b2197a3e4b06df78a828a5d",
+        "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+        "https://www.washingtonexaminer.com/news/justice/4835162/border-patrol-agent-jesus-ochoa-charged-murder-minnesota-alex-pretti-minneapolis-ice/",
+        "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+        "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+        "https://www.wsj.com/us-news/minnesota-charges-federal-agent-with-murder-in-alex-pretti-shooting-42f2af87?mod=rss_usnews",
+        "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+        "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
+      ],
+      "reason": "Nine outlets report the same development: Minnesota prosecutors charged a federal immigration agent with murder in the Alex Pretti shooting. Neither chart (border encounters or ICE removals) measures charges or shootings, so no chart is linked.",
+      "chart": ""
+    },
+    "c4fc76f882c65c52b63e": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/",
+        "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/"
+      ],
+      "reason": "Only the New York Post headline about the Dow turning negative for 2026 is a notable U.S. market move; the other items are a Trump remark, a prediction-market outlook, and duplicates, and none is covered by multiple outlets.",
+      "chart": ""
+    },
+    "88400bebf97da7f33a7b": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+        "https://www.bloomberg.com/news/articles/2026-12-15/trump-s-trade-truce-with-india-brings-relief-but-new-doubts"
+      ],
+      "reason": "Headlines 1 and 4 both report the same U.S.-India trade deal and tariff truce; headlines 2 and 3 concern U.S.-China and G20 matters, not India.",
+      "chart": ""
+    },
+    "0d1d43544370887c7c4c": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html"
+      ],
+      "reason": "CNBC reports a national gas price decline to its lowest since March, a notable market move the weekly national average chart directly measures; the California headline is a state-level story and a different development.",
+      "chart": ""
+    },
+    "6659b4efea7c391e8f6b": {
+      "at": "2026-12-16T07:58:21.167Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+        "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "reason": "CNBC and BBC both cover the Vietnam trade deal at the G20 (expected signing, then signed), but the other headlines cover India talks, a Trump Tower approval, or other news, so the match is weak.",
+      "chart": ""
     }
   },
-  "dispatched": {},
+  "dispatched": {
+    "indicators-freshness.yml": {
+      "release": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
+      "since": "2026-12-16T07:58:21.167Z",
+      "at": "2026-12-16T07:58:21.167Z",
+      "count": 1
+    }
+  },
   "laws": {
     "119-pub-133": {
       "outlets": [
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-15"
+      "last": "2026-12-16"
     },
     "119-pub-142": {
       "outlets": [
@@ -185,7 +266,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-10"
+      "last": "2026-12-16"
     },
     "119-pub-43": {
       "outlets": [
@@ -203,7 +284,7 @@
         "washingtonexaminer"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-15"
+      "last": "2026-12-16"
     },
     "119-pub-159": {
       "outlets": [
@@ -213,7 +294,7 @@
         "wsj"
       ],
       "first": "2026-12-15",
-      "last": "2026-12-15"
+      "last": "2026-12-16"
     }
   }
 }
