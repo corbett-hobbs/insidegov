@@ -325,6 +325,39 @@
       ],
       "reason": "Only headline 1 reports the US-India trade deal as news; headline 2 is an explainer, and headline 3 covers a different development (India-EU deal).",
       "chart": ""
+    },
+    "bc2a747d7f9b3abba2e8": {
+      "at": "2026-12-17T14:13:49.601Z",
+      "keep": [],
+      "reason": "Headlines cover different developments (self-deportation payments, a Sudan TPS termination, a Senate Democrats immigration-court report/call), and only two loosely overlap on immigration courts, which is not central to ICE removal counts.",
+      "chart": ""
+    },
+    "c0fafb19683da2d263da": {
+      "at": "2026-12-17T14:13:49.601Z",
+      "keep": [],
+      "reason": "No headline reports a U.S. development; they cover India, UK, Switzerland, and a private CFO survey.",
+      "chart": ""
+    },
+    "04aab705a178b07d260f": {
+      "at": "2026-12-17T14:13:49.601Z",
+      "keep": [],
+      "reason": "No qualifying shared U.S. development: the only U.S. headline is a single New York Fed official's forecast, and the rest concern UK and European central banks with no U.S. policy angle.",
+      "chart": ""
+    },
+    "86ca81b88457016c42b6": {
+      "at": "2026-12-17T14:13:49.601Z",
+      "keep": [],
+      "reason": "The headlines cover unrelated stories (a San Francisco shooting, a military base case, a Lyft assault case, local shooting cases, a guilty plea, and a Georgia detainer), with no single development reported by several outlets; duplicates are the same outlet's repeated headline.",
+      "chart": ""
+    },
+    "d3c6e46c53f7da170be4": {
+      "at": "2026-12-17T14:13:49.601Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+        "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "reason": "CNBC and BBC both report the same U.S.-India $500bn trade deal, which concerns the tariff terms the chart measures; the India-EU deal and the Modi export-analysis piece are different developments or commentary.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -367,6 +400,7 @@
       "outlets": [
         "axios",
         "cbsnews",
+        "foxnews",
         "nytimes",
         "politico",
         "thehill",
@@ -379,6 +413,7 @@
       "outlets": [
         "axios",
         "cbsnews",
+        "cnbc",
         "foxnews",
         "thehill",
         "wsj"
