@@ -2,6 +2,27 @@
   "asOf": "2026-12-16",
   "stories": [
     {
+      "id": "asylum_status-2026-12-16",
+      "date": "2026-12-16",
+      "topic": "Asylum and legal status",
+      "headlines": [
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "DHS ends Sudan’s TPS designation after 29 years despite civil war",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4836601/dhs-sudan-tps-designation-civil-war/"
+        },
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "DHS to end temporary protected status for Sudan after 29 years",
+          "url": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years"
+        }
+      ]
+    },
+    {
       "id": "enforcement-2026-12-14",
       "date": "2026-12-14",
       "topic": "Immigration enforcement",
@@ -111,35 +132,6 @@
           "lean": "Lean Left",
           "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
           "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
-        }
-      ]
-    },
-    {
-      "id": "removals-2026-12-08",
-      "date": "2026-12-09",
-      "topic": "Deportations",
-      "chartId": "chart-removals",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
-        },
-        {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Supreme Court grapples with Trump's third-country deportation policy",
-          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "LISTEN LIVE: Supreme Court hears arguments on Trump’s third-country deportations",
-          "url": "https://www.washingtonexaminer.com/news/supreme-court/4827880/listen-live-supreme-court-hear-trump-third-country-deportation/"
         }
       ]
     }
