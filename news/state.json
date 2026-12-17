@@ -1,66 +1,5 @@
 {
   "checks": {
-    "644583b3fb0feee4ece0": {
-      "at": "2026-12-15T16:41:14.171Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-        "https://www.huffpost.com/entry/senate-passes-stopgap-bill-keep-government-open-sends-to-trumps-desk-signature_n_6b1ccc44e4b09299d34a4c4c",
-        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
-      ],
-      "reason": "Most outlets reported the same development: Congress passed a stopgap funding bill and Trump signed it, averting a government shutdown. Headlines 3 and 11/12 are explainer or analysis pieces, and the defense-bill veto headlines cover a different development.",
-      "chart": ""
-    },
-    "addb59bb80ef77457987": {
-      "at": "2026-12-15T16:41:14.171Z",
-      "keep": [],
-      "reason": "No single development is reported by multiple outlets: each trade story appears from only one outlet (Greer/China export controls, India deal, Carney G20, Warren request), and the Trump-Xi truce mention is incidental in the Fox headline. No story is directly measured by either chart, so no chart is linked.",
-      "chart": ""
-    },
-    "657e547a1f88ebb578c8": {
-      "at": "2026-12-15T16:41:14.171Z",
-      "keep": [],
-      "reason": "No headlines report the same U.S. consumer price development; the U.S. items are a producer price report (a different measure), a poll, and non-U.S. inflation news.",
-      "chart": ""
-    },
-    "5a4b642655c528356d2d": {
-      "at": "2026-12-15T16:41:14.171Z",
-      "keep": [
-        "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
-      ],
-      "reason": "BBC and NYT both report that the U.S. signed or announced trade deals with Vietnam and India, a tariff-related development; other headlines are G20 coverage, speculation, or a separate Walmart refund lawsuit.",
-      "chart": ""
-    },
-    "ff36a52a3a8b9db5185e": {
-      "at": "2026-12-15T16:41:14.171Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments: Vietnam's leader courting Trump to avert tariffs, and Vietnam cutting its own tariffs on US industrial goods. No single development is reported by both.",
-      "chart": ""
-    },
-    "413f69ba04d0b2d1c73e": {
-      "at": "2026-12-15T16:41:14.171Z",
-      "keep": [],
-      "reason": "Headlines are a Trump remark (one outlet, duplicated) and a CNBC Santoli market commentary column on different points; no shared government action or market development, and no pick_chart item directly measures the stock market.",
-      "chart": ""
-    },
-    "71547dedfae34eabf2ca": {
-      "at": "2026-12-15T16:41:14.171Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
-      ],
-      "reason": "The November producer price release is the development, but only headline 2 makes the 10-year Treasury yield central; headlines 1 and 3 are about producer prices with yields not part of the story.",
-      "chart": ""
-    },
-    "240508507e2b7afad9b9": {
-      "at": "2026-12-15T16:41:14.171Z",
-      "keep": [
-        "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
-        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
-      ],
-      "reason": "Headlines 1 and 2 both report the same current development, that a U.S.-India trade deal is nearing completion; headline 3 describes a deal as already announced, and headline 4 is a roundup.",
-      "chart": ""
-    },
     "6143360f216e344b76ab": {
       "at": "2026-12-16T07:58:21.167Z",
       "keep": [
@@ -358,6 +297,30 @@
       ],
       "reason": "CNBC and BBC both report the same U.S.-India $500bn trade deal, which concerns the tariff terms the chart measures; the India-EU deal and the Modi export-analysis piece are different developments or commentary.",
       "chart": ""
+    },
+    "f782bc30aa9d56fbadb0": {
+      "at": "2026-12-17T19:40:23.767Z",
+      "keep": [],
+      "reason": "The headlines cover foreign central bank actions (ECB, BoE) with no U.S. policy angle, plus commentary and a Fed official's warning, with no single shared U.S. development.",
+      "chart": ""
+    },
+    "c0691f580bf23ede7bc7": {
+      "at": "2026-12-17T19:40:23.767Z",
+      "keep": [],
+      "reason": "Only one headline concerns the Fed (a New York Fed president's forecast, not a decision); the rest cover UK, ECB, Danish, and Mexican central banks, so no shared U.S. development qualifies.",
+      "chart": ""
+    },
+    "18eba80e923c0787295d": {
+      "at": "2026-12-17T19:40:23.767Z",
+      "keep": [],
+      "reason": "No qualifying national development: the DHS detainer request is a local Georgia case covered by one outlet only, the shootings and ICE-shielding pieces are roundup or analysis, and the Chinese-national case is off-topic.",
+      "chart": ""
+    },
+    "b7fb12a0c16f841ab922": {
+      "at": "2026-12-17T19:40:23.767Z",
+      "keep": [],
+      "reason": "Headlines cover oil price moves tied to Gulf/Iran tanker threats, which are not clearly the same single development across outlets, and no pick_chart item measures oil prices or tanker attacks, so no chart link.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -387,7 +350,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-16"
+      "last": "2026-12-17"
     },
     "119-pub-43": {
       "outlets": [
@@ -401,6 +364,7 @@
         "axios",
         "cbsnews",
         "foxnews",
+        "guardian",
         "nytimes",
         "politico",
         "thehill",
