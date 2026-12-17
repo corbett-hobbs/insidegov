@@ -287,6 +287,44 @@
       ],
       "reason": "All four headlines report the same DHS action ending temporary protected status for Sudan, a government action of national significance.",
       "chart": ""
+    },
+    "e8a84a18ec12febf5353": {
+      "at": "2026-12-17T07:05:23.179Z",
+      "keep": [],
+      "reason": "No development is reported by more than one headline: the self-deportation payment increase and the Sudan TPS termination each appear in only one outlet, and the other two headlines are off-topic.",
+      "chart": ""
+    },
+    "465364d7a92fe705dfd5": {
+      "at": "2026-12-17T07:05:23.179Z",
+      "keep": [],
+      "reason": "Each U.S.-related development appears from only one outlet (CNBC India deal, HuffPost G20 truce, Politico chip export controls), with duplicate entries from the same outlet; the India-EU and Canada-Mexico-Brazil items are foreign and not a single shared U.S. development, so no story qualifies.",
+      "chart": ""
+    },
+    "fd34e356468c693e3ea5": {
+      "at": "2026-12-17T07:05:23.179Z",
+      "keep": [],
+      "reason": "No single U.S. inflation development is reported across outlets: the headlines are foreign inflation news, CNBC polls, a WSJ CFO survey, and a Fox spending story, none of which is a new U.S. government figure, ruling, or announcement.",
+      "chart": ""
+    },
+    "7d56e499118338a3a722": {
+      "at": "2026-12-17T07:05:23.179Z",
+      "keep": [],
+      "reason": "Only one headline covers a U.S. Fed development (a New York Fed president's forecast, which is not a formal action); the CNBC and BBC headlines concern other central banks, so no shared U.S. development is reported by multiple outlets.",
+      "chart": ""
+    },
+    "2701f7c761f80d8adc47": {
+      "at": "2026-12-17T07:05:23.179Z",
+      "keep": [],
+      "reason": "No single national development is reported by most outlets; the headlines are local cases, a roundup, and an analysis piece, and none is about border encounters or ICE removals data.",
+      "chart": ""
+    },
+    "1a7c565f9559e0bffb30": {
+      "at": "2026-12-17T07:05:23.179Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
+      ],
+      "reason": "Only headline 1 reports the US-India trade deal as news; headline 2 is an explainer, and headline 3 covers a different development (India-EU deal).",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -329,6 +367,7 @@
       "outlets": [
         "axios",
         "cbsnews",
+        "nytimes",
         "politico",
         "thehill",
         "washingtonexaminer"
