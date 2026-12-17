@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "stories": [
     {
       "id": "drilling-2026-12-11",
@@ -33,13 +33,6 @@
           "lean": "Left",
           "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
           "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
-        },
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
         },
         {
           "outletId": "bbc",
@@ -90,55 +83,6 @@
           "lean": "Right",
           "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
           "url": "https://www.breitbart.com/economy/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages/"
-        }
-      ]
-    },
-    {
-      "id": "drilling-2026-12-02",
-      "date": "2026-12-02",
-      "topic": "Drilling and pipelines",
-      "headlines": [
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act",
-          "url": "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "EPA restricts state authority to block energy projects like pipelines",
-          "url": "https://thehill.com/policy/energy-environment/6255352-epa-limits-state-pipeline-authority/"
-        }
-      ]
-    },
-    {
-      "id": "power_sources-2026-12-02",
-      "date": "2026-12-02",
-      "topic": "Nuclear, coal and renewables",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-          "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html"
-        },
-        {
-          "outletId": "politico",
-          "outlet": "Politico",
-          "lean": "Lean Left",
-          "title": "Permitting reform is headed to Trump. The fight’s just begun.",
-          "url": "https://www.politico.com/news/2026/12/02/democrats-permitting-reform-baaja-passage-01187939"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "White House celebrates passage of permitting reform bill ahead of Trump’s signing",
-          "url": "https://www.washingtonexaminer.com/policy/energy/4819918/white-house-permitting-reform-bill-power-lines-truly-historic-says-doug-burgum/"
         }
       ]
     }
