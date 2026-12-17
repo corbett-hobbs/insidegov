@@ -1,74 +1,5 @@
 {
   "checks": {
-    "b5f3a259cdb1c57a6cac": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-        "https://www.huffpost.com/entry/senate-passes-stopgap-bill-keep-government-open-sends-to-trumps-desk-signature_n_6b1ccc44e4b09299d34a4c4c",
-        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
-      ],
-      "reason": "Most outlets reported the same development: Congress passed and Trump signed a funding bill averting a government shutdown; the Copyright Office, Iran veto, and analysis pieces are different or excluded.",
-      "chart": ""
-    },
-    "0b174d8b6a8bb4de301a": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments (a DHS self-deportation payment increase and a local Vermont deportation case), so no single development is shared by multiple outlets.",
-      "chart": ""
-    },
-    "98ad75adfe3b8257266d": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [
-        "https://thehill.com/homenews/administration/6279212-vietnam-tariffs-us-industrial-goods-trump/",
-        "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods"
-      ],
-      "reason": "Headlines 2 and 3 both report the US-Vietnam trade deal in which Vietnam cuts tariffs on American goods; headline 1 covers Vietnam's lobbying before any deal and is excluded.",
-      "chart": ""
-    },
-    "cabe8506835acc1b9972": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [],
-      "reason": "No single development is reported by multiple outlets: the export-control, India deal, and Carney items are different stories, and each pair is one outlet repeating its own headline.",
-      "chart": ""
-    },
-    "11c2f2becf09f59bf855": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [],
-      "reason": "U.S. headlines (5, 6) cover a Fed official's remarks on rate hikes, where inflation is background rather than the central development; the rest are foreign news or a poll.",
-      "chart": ""
-    },
-    "149e4994ced7b179e912": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [
-        "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit",
-        "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit"
-      ],
-      "reason": "Both headlines report the same current government-related development: eight states suing the Trump administration over the cancelled offshore wind lease deal. The WSJ mini-reactor piece is a company feature, not a government development.",
-      "chart": ""
-    },
-    "74b170221ba686a14d70": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments: Oracle company earnings and a Texas data center, and a CNBC piece on Texas grid demand projections, which is state-level and not a shared national government action or official figure.",
-      "chart": ""
-    },
-    "03bd409c966df9ec0892": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [],
-      "reason": "Headline 1 is a Canada-India tariff deal with no U.S. policy angle, and headline 2 is a company lawsuit; they are different developments and only one outlet each, so nothing qualifies.",
-      "chart": ""
-    },
-    "18c716813aa8bb7d57a7": {
-      "at": "2026-12-14T22:18:35.213Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-        "https://www.bloomberg.com/news/articles/2026-12-14/trump-tells-g20-leaders-he-ll-sign-trade-agreement-with-india",
-        "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/"
-      ],
-      "reason": "Three outlets report the same development: Trump announcing a U.S.-India trade deal that he will sign or that is very close. Headline 1 is an officials' assessment, and headline 3 is a roundup, so both are left out.",
-      "chart": ""
-    },
     "644583b3fb0feee4ece0": {
       "at": "2026-12-15T16:41:14.171Z",
       "keep": [
@@ -306,6 +237,56 @@
       ],
       "reason": "CNBC and BBC both report the same U.S.-India $500bn trade deal, a central tariff-related development; Bloomberg covers a different EU-India agreement and is excluded.",
       "chart": ""
+    },
+    "3e11d8906b7517ccbccd": {
+      "at": "2026-12-17T00:52:24.336Z",
+      "keep": [],
+      "reason": "The two headlines cover different developments (increased self-deportation payments versus ending TPS for Sudanese nationals), so no single shared story qualifies.",
+      "chart": ""
+    },
+    "c309378f626e6539d2ca": {
+      "at": "2026-12-17T00:52:24.336Z",
+      "keep": [
+        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
+      ],
+      "reason": "Only CNBC reports the India-U.S. trade deal, which Trump calls \"very close\"; no other outlet covers the same development, so it is kept as a single-outlet match.",
+      "chart": ""
+    },
+    "16eb5c74088a0be762a3": {
+      "at": "2026-12-17T00:52:24.336Z",
+      "keep": [],
+      "reason": "No headline reports a single U.S. development about the CPI chart's data: the U.S. items are CNBC poll stories, a WSJ CFO survey, and a Fox spending piece, and the rest are foreign or opinion-type.",
+      "chart": ""
+    },
+    "c7d3b59e6cb4b1dcceca": {
+      "at": "2026-12-17T00:52:24.336Z",
+      "keep": [],
+      "reason": "No single U.S. Fed development is reported by multiple headlines: the Chile item is foreign, the European item is about other banks, the NY Fed forecast is a single official's remark, and the BBC headline is ambiguous about which central bank it covers.",
+      "chart": ""
+    },
+    "5f5866297364c58d9194": {
+      "at": "2026-12-17T00:52:24.336Z",
+      "keep": [
+        "https://www.huffpost.com/entry/immigration-officer-charged-in-shooting-death-alex-pretti_n_6b2197a3e4b06df78a828a5d",
+        "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+        "https://www.washingtonexaminer.com/news/justice/4835162/border-patrol-agent-jesus-ochoa-charged-murder-minnesota-alex-pretti-minneapolis-ice/",
+        "https://www.wsj.com/us-news/minnesota-charges-federal-agent-with-murder-in-alex-pretti-shooting-42f2af87?mod=rss_usnews",
+        "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html"
+      ],
+      "reason": "Most outlets reported the same development: Minnesota prosecutors charging a federal immigration agent with murder in the Alex Pretti shooting. Explainers, analysis, and the shot-count and video stories are left out.",
+      "chart": ""
+    },
+    "5505cb6d0524be5c8eee": {
+      "at": "2026-12-17T00:52:24.336Z",
+      "keep": [
+        "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
+        "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
+        "https://www.washingtonexaminer.com/policy/immigration/4836601/dhs-sudan-tps-designation-civil-war/",
+        "https://www.washingtonexaminer.com/policy/immigration/4836601/dhs-sudan-tps-designation-civil-war/"
+      ],
+      "reason": "All four headlines report the same DHS action ending temporary protected status for Sudan, a government action of national significance.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -322,7 +303,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-16"
+      "last": "2026-12-17"
     },
     "119-pub-142": {
       "outlets": [
@@ -353,17 +334,18 @@
         "washingtonexaminer"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-16"
+      "last": "2026-12-17"
     },
     "119-pub-159": {
       "outlets": [
         "axios",
         "cbsnews",
+        "foxnews",
         "thehill",
         "wsj"
       ],
       "first": "2026-12-15",
-      "last": "2026-12-16"
+      "last": "2026-12-17"
     }
   }
 }
