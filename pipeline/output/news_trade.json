@@ -1,6 +1,34 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "stories": [
+    {
+      "id": "trade_deals-2026-12-17",
+      "date": "2026-12-17",
+      "topic": "Trade deals and talks",
+      "headlines": [
+        {
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "Lutnick to senators: Commerce ‘augmented and enhanced’ chip export controls",
+          "url": "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
+          "url": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Lutnick tells Congress that Commerce Department ‘enhanced’ chip export controls",
+          "url": "https://www.washingtonexaminer.com/news/senate/4837532/lutnick-congress-enhanced-chip-export-controls/"
+        }
+      ]
+    },
     {
       "id": "tariff.all-2026-12-14",
       "date": "2026-12-14",
@@ -77,34 +105,6 @@
           "lean": "Center",
           "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
           "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says"
-        }
-      ]
-    },
-    {
-      "id": "trade_deals-2026-12-08",
-      "date": "2026-12-08",
-      "topic": "Trade deals and talks",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "New Export Controls Put on Fast Track After Jensen Huang Hearing",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Huang to discuss Nvidia’s new export controls with House intelligence committee",
-          "url": "https://www.washingtonexaminer.com/policy/technology/4830325/huang-nvidia-export-controls-house-intelligence-committee/"
         }
       ]
     },
