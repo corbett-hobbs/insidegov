@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "stories": [
     {
       "id": "asylum_status-2026-12-16",
@@ -19,6 +19,28 @@
           "lean": "Right",
           "title": "DHS to end temporary protected status for Sudan after 29 years",
           "url": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years"
+        }
+      ]
+    },
+    {
+      "id": "removals-2026-12-16",
+      "date": "2026-12-16",
+      "topic": "Deportations",
+      "chartId": "chart-removals",
+      "headlines": [
+        {
+          "outletId": "huffpost",
+          "outlet": "HuffPost",
+          "lean": "Left",
+          "title": "Trump Administration Is Ending Temporary Deportation Protections For Sudanese Nationals",
+          "url": "https://www.huffpost.com/entry/sudan-tps_n_6b230b08e4b0405441010c7b"
+        },
+        {
+          "outletId": "pbsnewshour",
+          "outlet": "PBS NewsHour",
+          "lean": "Lean Left",
+          "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals"
         }
       ]
     },
@@ -110,28 +132,6 @@
           "lean": "Right",
           "title": "Labor Secretary Helps Americans by Hiking the Cost to Companies of Hiring H-1B Foreign Workers",
           "url": "https://www.breitbart.com/immigration/2026/12/12/labor-secretary-helps-americans-increasing-cost-companies-hiring-foreign-h-1b-contract-workers/"
-        }
-      ]
-    },
-    {
-      "id": "immigration_courts-2026-12-09",
-      "date": "2026-12-09",
-      "topic": "Immigration court rulings",
-      "chartId": "chart-removals",
-      "headlines": [
-        {
-          "outletId": "motherjones",
-          "outlet": "Mother Jones",
-          "lean": "Left",
-          "title": "Supreme Court Takes Up Third Country Removals",
-          "url": "https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/"
-        },
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
         }
       ]
     }
