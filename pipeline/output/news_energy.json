@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "stories": [
     {
       "id": "drilling-2026-12-11",
@@ -62,27 +62,6 @@
           "lean": "Lean Left",
           "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
           "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html"
-        }
-      ]
-    },
-    {
-      "id": "oil_markets-2026-12-03",
-      "date": "2026-12-03",
-      "topic": "Oil markets",
-      "headlines": [
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8?mod=pls_whats_news_us_business_f"
-        },
-        {
-          "outletId": "breitbart",
-          "outlet": "Breitbart",
-          "lean": "Right",
-          "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
-          "url": "https://www.breitbart.com/economy/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages/"
         }
       ]
     }
