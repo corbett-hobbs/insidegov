@@ -1,74 +1,5 @@
 {
   "checks": {
-    "63bb80a082838742b039": {
-      "at": "2026-12-16T18:51:16.955Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-        "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
-      ],
-      "reason": "CNBC headlines cover the same federal funding bill passing the Senate and being signed to avert a shutdown; no chart directly measures this legislation, so no chart link.",
-      "chart": ""
-    },
-    "4143cb85d11f6944fbf1": {
-      "at": "2026-12-16T18:51:16.955Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
-      ],
-      "reason": "Both CNBC items are the same headline reporting Trump's announcement that the India-U.S. trade deal is \"very close\"; the other stories are single-outlet items, opinion-like, or about other countries' trade moves.",
-      "chart": ""
-    },
-    "6362e3420d0eb41f127e": {
-      "at": "2026-12-16T18:51:16.955Z",
-      "keep": [],
-      "reason": "No headline reports a U.S. consumer price index development; the inflation items are about India, the UK, a CFO survey, polls, and a spending debate.",
-      "chart": ""
-    },
-    "8a4273ac31baa482e02a": {
-      "at": "2026-12-16T18:51:16.955Z",
-      "keep": [
-        "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation",
-        "https://www.huffpost.com/entry/immigration-officer-charged-in-shooting-death-alex-pretti_n_6b2197a3e4b06df78a828a5d",
-        "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
-        "https://www.washingtonexaminer.com/news/justice/4835162/border-patrol-agent-jesus-ochoa-charged-murder-minnesota-alex-pretti-minneapolis-ice/",
-        "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-        "https://www.wsj.com/us-news/minnesota-charges-federal-agent-with-murder-in-alex-pretti-shooting-42f2af87?mod=rss_usnews",
-        "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-        "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
-      ],
-      "reason": "Single development: Minnesota prosecutors charged a federal Border Patrol agent with murder in the Alex Pretti shooting; neither the border encounters nor the ICE removals chart measures this, so no chart link.",
-      "chart": ""
-    },
-    "186aee0db55a70d7876b": {
-      "at": "2026-12-16T18:51:16.955Z",
-      "keep": [
-        "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/",
-        "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/"
-      ],
-      "reason": "Both New York Post headlines (same title) report the Dow turning negative for 2026 amid AI worries, a notable U.S. market move; the Trump-Fed remark is a comment rather than an action, so it is left out.",
-      "chart": ""
-    },
-    "06c928f7d748507b06de": {
-      "at": "2026-12-16T18:51:16.955Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-        "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-        "https://thehill.com/business/6284289-dow-falls-below-start-year/",
-        "https://thehill.com/business/6284289-dow-falls-below-start-year/"
-      ],
-      "reason": "CNBC and The Hill both report the same market move: the Dow and Nasdaq slid enough to erase their 2026 gains. The Newsweek pieces are about political blame and fact-checking, so they are left out.",
-      "chart": ""
-    },
-    "07b5df12e12a66700d84": {
-      "at": "2026-12-16T18:51:16.955Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-        "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
-      ],
-      "reason": "CNBC and BBC both report the same U.S.-India $500bn trade deal, a central tariff-related development; Bloomberg covers a different EU-India agreement and is excluded.",
-      "chart": ""
-    },
     "3e11d8906b7517ccbccd": {
       "at": "2026-12-17T00:52:24.336Z",
       "keep": [],
@@ -323,6 +254,74 @@
       "at": "2026-12-18T17:38:59.756Z",
       "keep": [],
       "reason": "All headlines cover a New York City Council bill on Amazon package delivery, which is local news and does not involve the jobs report or nonfarm payroll data.",
+      "chart": ""
+    },
+    "a700ae25b0bfc75031d9": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [],
+      "reason": "The three headlines cover different developments (military attorneys' deportation orders, a whistleblower claim about a DHS contractor's cash payments, and a UN warning about an Equatorial Guinea deportee), so no single development is shared by multiple outlets.",
+      "chart": ""
+    },
+    "dda9e9d5f778a1f1a1bc": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [],
+      "reason": "No headline reports a single current U.S. Federal Reserve development; the rate stories cover the ECB, BOE, BOJ, and Colombia, and the Fed dot-plot item is a single-outlet explainer on communications.",
+      "chart": ""
+    },
+    "8154691291d9f9f3dd24": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [],
+      "reason": "Headlines 1 and 2 are investigative pieces about polluters going unpunished, not diesel prices. Headline 3 is the only one on the dyed-diesel tax exemption, reported by a single outlet, and its link to the retail price chart is too indirect to keep.",
+      "chart": ""
+    },
+    "087cbdd38d5a4bd08444": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [
+        "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/",
+        "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
+        "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump"
+      ],
+      "reason": "All three report the same court ruling that blocked the Trump administration's plan to house migrants at Guantánamo; headlines 2 and 3 are identical duplicates.",
+      "chart": ""
+    },
+    "4d1484e364326b53a048": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-18/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels",
+        "https://www.bloomberg.com/news/articles/2026-12-18/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels"
+      ],
+      "reason": "Both Bloomberg headlines report a new U.S. sanctions action with solar panels central; only one outlet covered it, and the wind pledge and coal photo essay are not the same development.",
+      "chart": ""
+    },
+    "cfe87b772b76512d03a0": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"
+      ],
+      "reason": "A federal judge ruled that holding ICE detainees at Guantanamo is illegal, a national court ruling; the other headlines are local arrests, protests, or a Texas report on a different development.",
+      "chart": ""
+    },
+    "7568dd0d2602fd001fe4": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [],
+      "reason": "Headlines cover two different state governors' separate opt-in and opt-out decisions on a federal education tax credit, which is state-level news rather than one national development, and no listed chart directly measures it.",
+      "chart": ""
+    },
+    "8bf17605a4048c21a3a8": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [],
+      "reason": "All headlines cover a New York City Council bill on Amazon delivery, which is local news and does not center on the BLS jobs report or payroll employment data.",
+      "chart": ""
+    },
+    "230fe27eb41fbbb580b4": {
+      "at": "2026-12-18T21:51:22.001Z",
+      "keep": [
+        "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/",
+        "https://www.washingtonexaminer.com/policy/energy-and-environment/4839590/epa-finalizes-rollback-biden-truck-emissions-rules/",
+        "https://www.washingtonexaminer.com/policy/energy-and-environment/4839590/epa-finalizes-rollback-biden-truck-emissions-rules/"
+      ],
+      "reason": "All three headlines report the same federal action: the Trump EPA finalizing a rollback of Biden-era truck pollution rules.",
       "chart": ""
     }
   },
