@@ -360,6 +360,24 @@
       "keep": [],
       "reason": "Each headline pair covers a different single-outlet story (WSJ feature on ICE accountability, a local Georgia detainer dispute, a Newsweek bill story, a local LA arrest, and a crime story), so no development was reported by multiple outlets.",
       "chart": ""
+    },
+    "3006e9fa163c795742b9": {
+      "at": "2026-12-18T05:02:59.196Z",
+      "keep": [],
+      "reason": "No single U.S. development centered on CPI inflation; the headlines are about foreign central banks (ECB, BoE, BOJ), commentary, or unrelated U.S. home sales.",
+      "chart": ""
+    },
+    "2f65675cb345f8180006": {
+      "at": "2026-12-18T05:02:59.196Z",
+      "keep": [],
+      "reason": "No single national development is reported by multiple outlets: the WSJ piece is a feature, the Fox items are a local Georgia detainer dispute and a crime story, and the Guardian item is a single-outlet report on one Louisiana facility; none matches a chart's data.",
+      "chart": ""
+    },
+    "73c0be35d58f422a0ae6": {
+      "at": "2026-12-18T05:02:59.196Z",
+      "keep": [],
+      "reason": "All headlines concern the NYC Council Amazon delivery bill, which is not a jobs-report development and does not centrally involve nonfarm payroll data; job losses appear only in passing.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -376,7 +394,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-17"
+      "last": "2026-12-18"
     },
     "119-pub-142": {
       "outlets": [
@@ -389,7 +407,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-17"
+      "last": "2026-12-18"
     },
     "119-pub-43": {
       "outlets": [
@@ -410,7 +428,7 @@
         "washingtonexaminer"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-17"
+      "last": "2026-12-18"
     },
     "119-pub-159": {
       "outlets": [
@@ -421,10 +439,11 @@
         "nypost",
         "politico",
         "thehill",
+        "washingtonexaminer",
         "wsj"
       ],
       "first": "2026-12-15",
-      "last": "2026-12-17"
+      "last": "2026-12-18"
     }
   }
 }
