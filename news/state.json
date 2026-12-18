@@ -288,6 +288,42 @@
       "keep": [],
       "reason": "All headlines cover New York City's Amazon delivery regulation bill, which is not about U.S. nonfarm payroll employment; job losses are only mentioned in passing.",
       "chart": ""
+    },
+    "3ecf4c1031e04650e37b": {
+      "at": "2026-12-18T17:38:59.756Z",
+      "keep": [],
+      "reason": "No qualifying development: the Nvidia export-control story is a congressional demand about a different topic, and the Canadian town flag-ban reversal is local news; neither is about trade balance or tariffs.",
+      "chart": ""
+    },
+    "74414ac97ac812d7c550": {
+      "at": "2026-12-18T17:38:59.756Z",
+      "keep": [],
+      "reason": "Two headlines cover different developments (military attorneys ordering deportations vs. whistleblower claims about cash self-deportation stipends), and each is reported by only one outlet, so no single shared story qualifies.",
+      "chart": ""
+    },
+    "b54e4d2526646e53a368": {
+      "at": "2026-12-18T17:38:59.756Z",
+      "keep": [],
+      "reason": "No shared U.S. CPI development: headlines cover foreign central banks, a company pricing survey, a Fed official's remark, and a sentiment survey, with no single common news event.",
+      "chart": ""
+    },
+    "3c4c34ab95a1d04b8be5": {
+      "at": "2026-12-18T17:38:59.756Z",
+      "keep": [],
+      "reason": "Headlines cover foreign central banks (ECB, BoE, BOJ) and UK mortgage explainers; the only U.S. item is a Fed dot-plot explainer, not a single current development.",
+      "chart": ""
+    },
+    "b2b9646136f13d793397": {
+      "at": "2026-12-18T17:38:59.756Z",
+      "keep": [],
+      "reason": "No single national development is reported by all headlines: the WSJ piece is an investigative feature, the others cover individual arrests, a local detainer dispute, or one facility's watchdog finding.",
+      "chart": ""
+    },
+    "915c0f7a1bbb09fcb7d2": {
+      "at": "2026-12-18T17:38:59.756Z",
+      "keep": [],
+      "reason": "All headlines cover a New York City Council bill on Amazon package delivery, which is local news and does not involve the jobs report or nonfarm payroll data.",
+      "chart": ""
     }
   },
   "dispatched": {},
@@ -328,7 +364,8 @@
         "nytimes",
         "politico",
         "thehill",
-        "washingtonexaminer"
+        "washingtonexaminer",
+        "wsj"
       ],
       "first": "2026-12-08",
       "last": "2026-12-18"
@@ -339,6 +376,7 @@
         "cbsnews",
         "cnbc",
         "foxnews",
+        "newsweek",
         "nypost",
         "politico",
         "thehill",
