@@ -1,38 +1,5 @@
 {
   "checks": {
-    "bc2a747d7f9b3abba2e8": {
-      "at": "2026-12-17T14:13:49.601Z",
-      "keep": [],
-      "reason": "Headlines cover different developments (self-deportation payments, a Sudan TPS termination, a Senate Democrats immigration-court report/call), and only two loosely overlap on immigration courts, which is not central to ICE removal counts.",
-      "chart": ""
-    },
-    "c0fafb19683da2d263da": {
-      "at": "2026-12-17T14:13:49.601Z",
-      "keep": [],
-      "reason": "No headline reports a U.S. development; they cover India, UK, Switzerland, and a private CFO survey.",
-      "chart": ""
-    },
-    "04aab705a178b07d260f": {
-      "at": "2026-12-17T14:13:49.601Z",
-      "keep": [],
-      "reason": "No qualifying shared U.S. development: the only U.S. headline is a single New York Fed official's forecast, and the rest concern UK and European central banks with no U.S. policy angle.",
-      "chart": ""
-    },
-    "86ca81b88457016c42b6": {
-      "at": "2026-12-17T14:13:49.601Z",
-      "keep": [],
-      "reason": "The headlines cover unrelated stories (a San Francisco shooting, a military base case, a Lyft assault case, local shooting cases, a guilty plea, and a Georgia detainer), with no single development reported by several outlets; duplicates are the same outlet's repeated headline.",
-      "chart": ""
-    },
-    "d3c6e46c53f7da170be4": {
-      "at": "2026-12-17T14:13:49.601Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-        "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
-      ],
-      "reason": "CNBC and BBC both report the same U.S.-India $500bn trade deal, which concerns the tariff terms the chart measures; the India-EU deal and the Modi export-analysis piece are different developments or commentary.",
-      "chart": ""
-    },
     "f782bc30aa9d56fbadb0": {
       "at": "2026-12-17T19:40:23.767Z",
       "keep": [],
@@ -389,14 +356,71 @@
       ],
       "reason": "Bloomberg and The Guardian both report Trump's threat to pull South Korea troops unless the trade deficit is reduced, tying the deficit directly to the story; the NY Post headline omits the trade link, so it is left out.",
       "chart": ""
+    },
+    "585cb80743c32de497ad": {
+      "at": "2026-12-19T18:15:46.270Z",
+      "keep": [
+        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
+        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+        "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+        "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+      ],
+      "reason": "Four outlets report the same government announcement: Secretary Rubio said Somali refugees without permanent residence can be deported.",
+      "chart": ""
+    },
+    "24beb000b569ac61fa61": {
+      "at": "2026-12-19T18:15:46.270Z",
+      "keep": [
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
+      ],
+      "reason": "Three outlets (CBS News and Washington Examiner) report the same court ruling that holding ICE detainees at Guantanamo is illegal; this is the development most outlets covered.",
+      "chart": ""
+    },
+    "a2720139e3a9b68f017a": {
+      "at": "2026-12-19T18:15:46.270Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+        "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+      ],
+      "reason": "Headlines 3 and 4 both report Trump tying a threat to withdraw South Korea troops to the trade deficit, which is central to the chart's topic; headlines 1 and 2 focus on the Kim meeting and troops, with the trade deficit incidental.",
+      "chart": ""
+    },
+    "bc75f69f3e8617897def": {
+      "at": "2026-12-19T18:15:46.270Z",
+      "keep": [],
+      "reason": "The only tariff-specific development is the Bloomberg refund ruling, reported by just one outlet; the grants rulings (4, 6, 7) are off-topic, and the rest are opinion, a to-do list, or deal optimism.",
+      "chart": ""
+    },
+    "00dee3d9cdf50bd1e17d": {
+      "at": "2026-12-19T18:15:46.270Z",
+      "keep": [
+        "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/",
+        "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/"
+      ],
+      "reason": "Pentagon (DOD) action pausing and freezing U.S. wind projects is a concrete government action, but only one outlet (The Hill) covered it, and no chart measures wind project policy.",
+      "chart": ""
+    },
+    "2e506b475062c2bd2afb": {
+      "at": "2026-12-19T18:15:46.270Z",
+      "keep": [
+        "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462",
+        "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462",
+        "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
+        "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+        "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+      ],
+      "reason": "Most outlets covered Commerce Secretary Lutnick's Senate hearing on chip export controls amid the Nvidia scandal; this is a trade-restriction story, but neither chart (trade balance or tariffs) directly measures it, so no chart is linked.",
+      "chart": ""
     }
   },
   "dispatched": {
     "trade-freshness.yml": {
       "release": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
       "since": "2026-12-19T07:44:42.271Z",
-      "at": "2026-12-19T14:00:44.990Z",
-      "count": 2
+      "at": "2026-12-19T18:15:46.270Z",
+      "count": 3
     }
   },
   "laws": {
