@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "stories": [
     {
       "id": "enforcement-2026-12-18",
@@ -27,6 +27,13 @@
       "date": "2026-12-16",
       "topic": "Asylum and legal status",
       "headlines": [
+        {
+          "outletId": "pbsnewshour",
+          "outlet": "PBS NewsHour",
+          "lean": "Lean Left",
+          "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals"
+        },
         {
           "outletId": "washingtonexaminer",
           "outlet": "Washington Examiner",
