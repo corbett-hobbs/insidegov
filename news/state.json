@@ -1,55 +1,5 @@
 {
   "checks": {
-    "3e11d8906b7517ccbccd": {
-      "at": "2026-12-17T00:52:24.336Z",
-      "keep": [],
-      "reason": "The two headlines cover different developments (increased self-deportation payments versus ending TPS for Sudanese nationals), so no single shared story qualifies.",
-      "chart": ""
-    },
-    "c309378f626e6539d2ca": {
-      "at": "2026-12-17T00:52:24.336Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
-      ],
-      "reason": "Only CNBC reports the India-U.S. trade deal, which Trump calls \"very close\"; no other outlet covers the same development, so it is kept as a single-outlet match.",
-      "chart": ""
-    },
-    "16eb5c74088a0be762a3": {
-      "at": "2026-12-17T00:52:24.336Z",
-      "keep": [],
-      "reason": "No headline reports a single U.S. development about the CPI chart's data: the U.S. items are CNBC poll stories, a WSJ CFO survey, and a Fox spending piece, and the rest are foreign or opinion-type.",
-      "chart": ""
-    },
-    "c7d3b59e6cb4b1dcceca": {
-      "at": "2026-12-17T00:52:24.336Z",
-      "keep": [],
-      "reason": "No single U.S. Fed development is reported by multiple headlines: the Chile item is foreign, the European item is about other banks, the NY Fed forecast is a single official's remark, and the BBC headline is ambiguous about which central bank it covers.",
-      "chart": ""
-    },
-    "5f5866297364c58d9194": {
-      "at": "2026-12-17T00:52:24.336Z",
-      "keep": [
-        "https://www.huffpost.com/entry/immigration-officer-charged-in-shooting-death-alex-pretti_n_6b2197a3e4b06df78a828a5d",
-        "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
-        "https://www.washingtonexaminer.com/news/justice/4835162/border-patrol-agent-jesus-ochoa-charged-murder-minnesota-alex-pretti-minneapolis-ice/",
-        "https://www.wsj.com/us-news/minnesota-charges-federal-agent-with-murder-in-alex-pretti-shooting-42f2af87?mod=rss_usnews",
-        "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html"
-      ],
-      "reason": "Most outlets reported the same development: Minnesota prosecutors charging a federal immigration agent with murder in the Alex Pretti shooting. Explainers, analysis, and the shot-count and video stories are left out.",
-      "chart": ""
-    },
-    "5505cb6d0524be5c8eee": {
-      "at": "2026-12-17T00:52:24.336Z",
-      "keep": [
-        "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
-        "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
-        "https://www.washingtonexaminer.com/policy/immigration/4836601/dhs-sudan-tps-designation-civil-war/",
-        "https://www.washingtonexaminer.com/policy/immigration/4836601/dhs-sudan-tps-designation-civil-war/"
-      ],
-      "reason": "All four headlines report the same DHS action ending temporary protected status for Sudan, a government action of national significance.",
-      "chart": ""
-    },
     "e8a84a18ec12febf5353": {
       "at": "2026-12-17T07:05:23.179Z",
       "keep": [],
@@ -323,6 +273,51 @@
       ],
       "reason": "All three headlines report the same federal action: the Trump EPA finalizing a rollback of Biden-era truck pollution rules.",
       "chart": ""
+    },
+    "1ca9ff799a0c7c5c5e56": {
+      "at": "2026-12-19T01:10:49.933Z",
+      "keep": [],
+      "reason": "The four headlines cover four different developments, and none is reported by more than one outlet, so no single shared story qualifies.",
+      "chart": ""
+    },
+    "b437cb86fb5249b8a84e": {
+      "at": "2026-12-19T01:10:49.933Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us"
+      ],
+      "reason": "Only the Bloomberg headline reports a concrete court ruling (judge ordering tariff refunds); the other two are a statement of optimism and a to-do list, not a development.",
+      "chart": ""
+    },
+    "555eac9cb4800d3eb2b7": {
+      "at": "2026-12-19T01:10:49.933Z",
+      "keep": [],
+      "reason": "Headlines center on Trump's threat to pull troops from South Korea and a Kim Jong Un meeting; the trade deficit is incidental in two and only one outlet ties the threat to it, so no shared development fits the chart.",
+      "chart": ""
+    },
+    "4bfb0f8568c0b46289db": {
+      "at": "2026-12-19T01:10:49.933Z",
+      "keep": [
+        "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/",
+        "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/"
+      ],
+      "reason": "Only the DOD wind-project freeze/walk-back story is a single current U.S. government action on wind power, and the two matching headlines are from the same outlet; the coal photo essay, Epstein veto, DC lawsuit, and senator pledge do not qualify.",
+      "chart": ""
+    },
+    "d5175127ea23d5641862": {
+      "at": "2026-12-19T01:10:49.933Z",
+      "keep": [
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
+      ],
+      "reason": "Three headlines (CBS twice, Washington Examiner) report the same court ruling that holding ICE detainees at Guantanamo is illegal; the story is about detention, not border encounters or removals, so no chart fits.",
+      "chart": ""
+    },
+    "2864da01a23b89bf1bda": {
+      "at": "2026-12-19T01:10:49.933Z",
+      "keep": [],
+      "reason": "The headlines cover a New York City Council bill regulating Amazon deliveries, which is local news and does not concern the national jobs report or nonfarm payroll data.",
+      "chart": ""
     }
   },
   "dispatched": {},
@@ -332,7 +327,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-18"
+      "last": "2026-12-19"
     },
     "119-pub-142": {
       "outlets": [
@@ -345,7 +340,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-18"
+      "last": "2026-12-19"
     },
     "119-pub-43": {
       "outlets": [
@@ -367,7 +362,7 @@
         "wsj"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-18"
+      "last": "2026-12-19"
     },
     "119-pub-159": {
       "outlets": [
@@ -383,7 +378,7 @@
         "wsj"
       ],
       "first": "2026-12-15",
-      "last": "2026-12-18"
+      "last": "2026-12-19"
     }
   }
 }
