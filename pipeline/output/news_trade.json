@@ -2,6 +2,28 @@
   "asOf": "2026-12-18",
   "stories": [
     {
+      "id": "trade_deficit-2026-12-18",
+      "date": "2026-12-18",
+      "topic": "Trade deficit",
+      "chartId": "trade-balance",
+      "headlines": [
+        {
+          "outletId": "pbsnewshour",
+          "outlet": "PBS NewsHour",
+          "lean": "Lean Left",
+          "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit"
+        }
+      ]
+    },
+    {
       "id": "trade_deals-2026-12-17",
       "date": "2026-12-17",
       "topic": "Trade deals and talks",
@@ -18,14 +40,14 @@
           "outlet": "Wall Street Journal",
           "lean": "Center",
           "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
-          "url": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=rss_usnews"
+          "url": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f"
         },
         {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony",
-          "url": "https://nypost.com/2026/12/17/us-news/howard-lutnick-scott-bessent-wrong-to-blame-me-for-chinas-ai-chip-smuggling/"
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Lutnick tells Congress that Commerce Department ‘enhanced’ chip export controls",
+          "url": "https://www.washingtonexaminer.com/news/senate/4837532/lutnick-congress-enhanced-chip-export-controls/"
         }
       ]
     },

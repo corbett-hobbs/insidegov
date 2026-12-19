@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "stories": [
+    {
+      "id": "enforcement-2026-12-18",
+      "date": "2026-12-18",
+      "topic": "Immigration enforcement",
+      "headlines": [
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Judge rules holding ICE detainees at Guantanamo is illegal",
+          "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Judge blocks Trump administration from holding illegal immigrants at Guantanamo Bay",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
+        }
+      ]
+    },
     {
       "id": "asylum_status-2026-12-16",
       "date": "2026-12-16",
@@ -111,27 +132,6 @@
           "lean": "Lean Right",
           "title": "Mullin revokes Lebanon’s Temporary Protected Status allowing nationals to work in US",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/"
-        }
-      ]
-    },
-    {
-      "id": "visas-2026-12-10",
-      "date": "2026-12-10",
-      "topic": "Visas",
-      "headlines": [
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Trump administration overhauls H-1B visa wage rules to protect US workers",
-          "url": "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers"
-        },
-        {
-          "outletId": "breitbart",
-          "outlet": "Breitbart",
-          "lean": "Right",
-          "title": "Labor Secretary Helps Americans by Hiking the Cost to Companies of Hiring H-1B Foreign Workers",
-          "url": "https://www.breitbart.com/immigration/2026/12/12/labor-secretary-helps-americans-increasing-cost-companies-hiring-foreign-h-1b-contract-workers/"
         }
       ]
     }
