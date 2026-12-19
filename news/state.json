@@ -1,43 +1,5 @@
 {
   "checks": {
-    "e8a84a18ec12febf5353": {
-      "at": "2026-12-17T07:05:23.179Z",
-      "keep": [],
-      "reason": "No development is reported by more than one headline: the self-deportation payment increase and the Sudan TPS termination each appear in only one outlet, and the other two headlines are off-topic.",
-      "chart": ""
-    },
-    "465364d7a92fe705dfd5": {
-      "at": "2026-12-17T07:05:23.179Z",
-      "keep": [],
-      "reason": "Each U.S.-related development appears from only one outlet (CNBC India deal, HuffPost G20 truce, Politico chip export controls), with duplicate entries from the same outlet; the India-EU and Canada-Mexico-Brazil items are foreign and not a single shared U.S. development, so no story qualifies.",
-      "chart": ""
-    },
-    "fd34e356468c693e3ea5": {
-      "at": "2026-12-17T07:05:23.179Z",
-      "keep": [],
-      "reason": "No single U.S. inflation development is reported across outlets: the headlines are foreign inflation news, CNBC polls, a WSJ CFO survey, and a Fox spending story, none of which is a new U.S. government figure, ruling, or announcement.",
-      "chart": ""
-    },
-    "7d56e499118338a3a722": {
-      "at": "2026-12-17T07:05:23.179Z",
-      "keep": [],
-      "reason": "Only one headline covers a U.S. Fed development (a New York Fed president's forecast, which is not a formal action); the CNBC and BBC headlines concern other central banks, so no shared U.S. development is reported by multiple outlets.",
-      "chart": ""
-    },
-    "2701f7c761f80d8adc47": {
-      "at": "2026-12-17T07:05:23.179Z",
-      "keep": [],
-      "reason": "No single national development is reported by most outlets; the headlines are local cases, a roundup, and an analysis piece, and none is about border encounters or ICE removals data.",
-      "chart": ""
-    },
-    "1a7c565f9559e0bffb30": {
-      "at": "2026-12-17T07:05:23.179Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
-      ],
-      "reason": "Only headline 1 reports the US-India trade deal as news; headline 2 is an explainer, and headline 3 covers a different development (India-EU deal).",
-      "chart": ""
-    },
     "bc2a747d7f9b3abba2e8": {
       "at": "2026-12-17T14:13:49.601Z",
       "keep": [],
@@ -318,9 +280,71 @@
       "keep": [],
       "reason": "The headlines cover a New York City Council bill regulating Amazon deliveries, which is local news and does not concern the national jobs report or nonfarm payroll data.",
       "chart": ""
+    },
+    "83171d4653d95cea0394": {
+      "at": "2026-12-19T07:44:42.271Z",
+      "keep": [
+        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
+        "https://nypost.com/2026/12/18/us-news/rubio-moves-to-deport-thousands-of-somali-refugees-who-entered-us-legally-over-terrorism-welfare-fraud-concerns/",
+        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+      ],
+      "reason": "Three outlets (HuffPost, New York Post, CBS News) report the same development: Secretary Rubio saying Somali refugees without permanent residence can be deported. The other headlines cover different stories.",
+      "chart": ""
+    },
+    "95a8fc3ee15cd53c3800": {
+      "at": "2026-12-19T07:44:42.271Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+        "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+      ],
+      "reason": "Trump's threat to pull troops from South Korea is the shared development; only Bloomberg and The Guardian make the trade deficit central, while the other headlines mention it only in passing or focus on the Kim meeting.",
+      "chart": ""
+    },
+    "bc58bbc172c75aeea2ae": {
+      "at": "2026-12-19T07:44:42.271Z",
+      "keep": [
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
+      ],
+      "reason": "Two outlets (CBS News and Washington Examiner) report the same court ruling that holding ICE detainees at Guantanamo is illegal; the most-reported development here.",
+      "chart": ""
+    },
+    "24a469d80e6ec1ff7a0f": {
+      "at": "2026-12-19T07:44:42.271Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us"
+      ],
+      "reason": "Only the Bloomberg headline covers the tariff topic directly: a federal judge ordered tariff refunds in a class action. The other tariff mentions are a trade-deal optimism remark and a multi-issue to-do list, and the two grants headlines concern a different development.",
+      "chart": ""
+    },
+    "6108b082233ffbb7ce52": {
+      "at": "2026-12-19T07:44:42.271Z",
+      "keep": [
+        "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/",
+        "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/"
+      ],
+      "reason": "The Hill's two identical headlines report one development: the Defense Department walking back and freezing wind projects. Only one outlet covers it, and no listed chart measures wind permitting policy.",
+      "chart": ""
+    },
+    "cd222025c66530463066": {
+      "at": "2026-12-19T07:44:42.271Z",
+      "keep": [
+        "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774",
+        "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+      ],
+      "reason": "Both Politico headlines (duplicates) report the House scheduling votes on chip export controls; the NYT piece is about past enforcement stalls, a different angle, so it is excluded.",
+      "chart": ""
     }
   },
-  "dispatched": {},
+  "dispatched": {
+    "trade-freshness.yml": {
+      "release": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+      "since": "2026-12-19T07:44:42.271Z",
+      "at": "2026-12-19T07:44:42.271Z",
+      "count": 1
+    }
+  },
   "laws": {
     "119-pub-133": {
       "outlets": [
