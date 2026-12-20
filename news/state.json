@@ -409,6 +409,52 @@
       ],
       "reason": "Three outlets (CBS News, Washington Examiner) report the same court ruling that holding ICE detainees at Guantanamo Bay is illegal; the most-reported development in this set.",
       "chart": ""
+    },
+    "526a3f3cfae11c5d8ee4": {
+      "at": "2026-12-20T17:11:23.836Z",
+      "keep": [
+        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
+        "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+        "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+        "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
+        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+      ],
+      "reason": "Five headlines report the same development: Secretary Rubio's directive that Somali refugees without permanent residence can be deported. Headline 1 covers military attorneys in immigration courts, and 6 and 7 are reaction or follow-up pieces, so they are left out.",
+      "chart": ""
+    },
+    "45b557a9a87c233c8068": {
+      "at": "2026-12-20T17:11:23.836Z",
+      "keep": [
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
+      ],
+      "reason": "CBS News and Washington Examiner both report the same court ruling that holding ICE detainees at Guantanamo is illegal; the other headlines cover different developments or are commentary.",
+      "chart": ""
+    },
+    "9ab79ba91bc30466f6fd": {
+      "at": "2026-12-20T17:11:23.836Z",
+      "keep": [],
+      "reason": "No two or more headlines report the same U.S. inflation development: the WSJ piece is analysis, the CNBC story is about Japan, The Hill covers consumer sentiment, and the Bloomberg item is a Fed preview.",
+      "chart": ""
+    },
+    "b6144599c6b4b44f6d94": {
+      "at": "2026-12-20T17:11:23.836Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+        "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+        "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+        "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+        "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
+      ],
+      "reason": "All five report the Senate passing AI chip export controls targeting China, a current U.S. trade-restriction action; headlines 1 and 2 cover other bills, and neither pick_chart option (trade balance, tariffs) directly measures export controls.",
+      "chart": ""
+    },
+    "cc0971672e3b4390eef5": {
+      "at": "2026-12-20T17:11:23.836Z",
+      "keep": [],
+      "reason": "No single U.S. development is reported by multiple outlets: the wind-project items are one outlet (The Hill) repeating the same headlines, and the other items are foreign, local, opinion-style, or off-topic.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -451,12 +497,14 @@
       "outlets": [
         "axios",
         "cbsnews",
+        "foxbusiness",
         "foxnews",
         "guardian",
         "nytimes",
         "politico",
         "thehill",
         "washingtonexaminer",
+        "washingtontimes",
         "wsj"
       ],
       "first": "2026-12-08",
@@ -473,9 +521,17 @@
         "politico",
         "thehill",
         "washingtonexaminer",
+        "washingtontimes",
         "wsj"
       ],
       "first": "2026-12-15",
+      "last": "2026-12-20"
+    },
+    "119-pub-112": {
+      "outlets": [
+        "washingtontimes"
+      ],
+      "first": "2026-12-20",
       "last": "2026-12-20"
     }
   }
