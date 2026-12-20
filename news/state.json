@@ -1,23 +1,5 @@
 {
   "checks": {
-    "3006e9fa163c795742b9": {
-      "at": "2026-12-18T05:02:59.196Z",
-      "keep": [],
-      "reason": "No single U.S. development centered on CPI inflation; the headlines are about foreign central banks (ECB, BoE, BOJ), commentary, or unrelated U.S. home sales.",
-      "chart": ""
-    },
-    "2f65675cb345f8180006": {
-      "at": "2026-12-18T05:02:59.196Z",
-      "keep": [],
-      "reason": "No single national development is reported by multiple outlets: the WSJ piece is a feature, the Fox items are a local Georgia detainer dispute and a crime story, and the Guardian item is a single-outlet report on one Louisiana facility; none matches a chart's data.",
-      "chart": ""
-    },
-    "73c0be35d58f422a0ae6": {
-      "at": "2026-12-18T05:02:59.196Z",
-      "keep": [],
-      "reason": "All headlines concern the NYC Council Amazon delivery bill, which is not a jobs-report development and does not centrally involve nonfarm payroll data; job losses appear only in passing.",
-      "chart": ""
-    },
     "434a793590c42f6f9cb4": {
       "at": "2026-12-18T11:09:20.913Z",
       "keep": [],
@@ -422,6 +404,28 @@
         "https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary/"
       ],
       "reason": "Most outlets covered Commerce Secretary Lutnick's Senate testimony on chip export controls and the Nvidia chip scandal; the other headlines cover separate actions (blacklist additions, House votes) or are opinion-free but off-topic.",
+      "chart": ""
+    },
+    "641c5faaf22f54d0e2e6": {
+      "at": "2026-12-20T06:05:17.975Z",
+      "keep": [
+        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
+        "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+        "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+        "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/"
+      ],
+      "reason": "Five outlets report the same development: Secretary Rubio's directive that Somali refugees without permanent residence can be deported, a deportation policy central to the removals chart.",
+      "chart": ""
+    },
+    "b6c1522e3938fffcc463": {
+      "at": "2026-12-20T06:05:17.975Z",
+      "keep": [
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
+      ],
+      "reason": "Three outlets (CBS News, Washington Examiner) report the same court ruling that holding ICE detainees at Guantanamo Bay is illegal; the most-reported development in this set.",
       "chart": ""
     }
   },
