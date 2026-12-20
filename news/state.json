@@ -1,44 +1,5 @@
 {
   "checks": {
-    "b5b7b765456ccfe91bb4": {
-      "at": "2026-12-17T23:31:57.431Z",
-      "keep": [],
-      "reason": "Two different developments: Bloomberg reports a weekly jobless-claims drop, while CNBC reports cyberattack-caused payment delays with an explainer angle, so no single development is shared by all headlines.",
-      "chart": ""
-    },
-    "9d729cbfb846ac724b39": {
-      "at": "2026-12-17T23:31:57.431Z",
-      "keep": [],
-      "reason": "Headlines 1-2 cover a Pennsylvania governor's state-level opt-in to a federal tax credit, not a national development; headlines 3-4 are an explainer on a pending military spending bill, which is excluded.",
-      "chart": ""
-    },
-    "8a58a6432f731f42fa73": {
-      "at": "2026-12-17T23:31:57.431Z",
-      "keep": [],
-      "reason": "No qualifying shared U.S. development: the coal items are a UK photo essay, the Epstein headline is unrelated, and the wind item is a single outlet's duplicate about a senator's pledge, not a government action.",
-      "chart": ""
-    },
-    "982b8f3034caf583f32f": {
-      "at": "2026-12-17T23:31:57.431Z",
-      "keep": [
-        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-        "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
-      ],
-      "reason": "Trump's public statement that the U.S.-India trade deal is 'very close' is a government announcement on U.S. trade talks; the duplicate headlines are from one outlet, and no other U.S. development is covered by more outlets.",
-      "chart": ""
-    },
-    "706e20c874c0f3a6beb3": {
-      "at": "2026-12-17T23:31:57.431Z",
-      "keep": [],
-      "reason": "Headlines cover the NYC Amazon delivery bill, a local policy; the jobs report and nonfarm payroll data are not central to it.",
-      "chart": ""
-    },
-    "6e005fb73eae556036db": {
-      "at": "2026-12-17T23:31:57.431Z",
-      "keep": [],
-      "reason": "Each headline pair covers a different single-outlet story (WSJ feature on ICE accountability, a local Georgia detainer dispute, a Newsweek bill story, a local LA arrest, and a crime story), so no development was reported by multiple outlets.",
-      "chart": ""
-    },
     "3006e9fa163c795742b9": {
       "at": "2026-12-18T05:02:59.196Z",
       "keep": [],
@@ -422,6 +383,46 @@
       "keep": [],
       "reason": "No single development is reported by multiple outlets: the Washington Examiner headline is speculative optimism about future deals, the NYT headline is a multi-topic to-do list, and the Fox News deal headline stands alone.",
       "chart": ""
+    },
+    "a304ad1282833ad464a5": {
+      "at": "2026-12-20T00:46:15.217Z",
+      "keep": [
+        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
+        "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+        "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/"
+      ],
+      "reason": "Four outlets report Secretary Rubio's announcement that Somali refugees without permanent residence can be deported; the other headlines cover different developments or are foreign or follow-on news.",
+      "chart": ""
+    },
+    "a19cdc3b18cd70ea4daa": {
+      "at": "2026-12-20T00:46:15.217Z",
+      "keep": [
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
+      ],
+      "reason": "Three outlets (CBS News, Washington Examiner) report the same court ruling that holding ICE detainees at Guantanamo is illegal, the most-reported development in this set.",
+      "chart": ""
+    },
+    "a79258dde1398df0c213": {
+      "at": "2026-12-20T00:46:15.217Z",
+      "keep": [],
+      "reason": "The three headlines do not share one development: two center on Trump threatening to pull troops and meeting Kim Jong Un, and only the Guardian ties it to a trade deficit, which is a bilateral South Korea demand rather than the monthly U.S. goods trade deficit the chart measures.",
+      "chart": ""
+    },
+    "308f7e2ed56be2abbed5": {
+      "at": "2026-12-20T00:46:15.217Z",
+      "keep": [
+        "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462",
+        "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462",
+        "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
+        "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+        "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+        "https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary/"
+      ],
+      "reason": "Most outlets covered Commerce Secretary Lutnick's Senate testimony on chip export controls and the Nvidia chip scandal; the other headlines cover separate actions (blacklist additions, House votes) or are opinion-free but off-topic.",
+      "chart": ""
     }
   },
   "dispatched": {
@@ -438,7 +439,7 @@
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-19"
+      "last": "2026-12-20"
     },
     "119-pub-142": {
       "outlets": [
@@ -451,7 +452,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-19"
+      "last": "2026-12-20"
     },
     "119-pub-43": {
       "outlets": [
@@ -473,7 +474,7 @@
         "wsj"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-19"
+      "last": "2026-12-20"
     },
     "119-pub-159": {
       "outlets": [
@@ -489,7 +490,7 @@
         "wsj"
       ],
       "first": "2026-12-15",
-      "last": "2026-12-19"
+      "last": "2026-12-20"
     }
   }
 }
