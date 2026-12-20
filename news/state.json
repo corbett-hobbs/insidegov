@@ -1,41 +1,5 @@
 {
   "checks": {
-    "3ecf4c1031e04650e37b": {
-      "at": "2026-12-18T17:38:59.756Z",
-      "keep": [],
-      "reason": "No qualifying development: the Nvidia export-control story is a congressional demand about a different topic, and the Canadian town flag-ban reversal is local news; neither is about trade balance or tariffs.",
-      "chart": ""
-    },
-    "74414ac97ac812d7c550": {
-      "at": "2026-12-18T17:38:59.756Z",
-      "keep": [],
-      "reason": "Two headlines cover different developments (military attorneys ordering deportations vs. whistleblower claims about cash self-deportation stipends), and each is reported by only one outlet, so no single shared story qualifies.",
-      "chart": ""
-    },
-    "b54e4d2526646e53a368": {
-      "at": "2026-12-18T17:38:59.756Z",
-      "keep": [],
-      "reason": "No shared U.S. CPI development: headlines cover foreign central banks, a company pricing survey, a Fed official's remark, and a sentiment survey, with no single common news event.",
-      "chart": ""
-    },
-    "3c4c34ab95a1d04b8be5": {
-      "at": "2026-12-18T17:38:59.756Z",
-      "keep": [],
-      "reason": "Headlines cover foreign central banks (ECB, BoE, BOJ) and UK mortgage explainers; the only U.S. item is a Fed dot-plot explainer, not a single current development.",
-      "chart": ""
-    },
-    "b2b9646136f13d793397": {
-      "at": "2026-12-18T17:38:59.756Z",
-      "keep": [],
-      "reason": "No single national development is reported by all headlines: the WSJ piece is an investigative feature, the others cover individual arrests, a local detainer dispute, or one facility's watchdog finding.",
-      "chart": ""
-    },
-    "915c0f7a1bbb09fcb7d2": {
-      "at": "2026-12-18T17:38:59.756Z",
-      "keep": [],
-      "reason": "All headlines cover a New York City Council bill on Amazon package delivery, which is local news and does not involve the jobs report or nonfarm payroll data.",
-      "chart": ""
-    },
     "a700ae25b0bfc75031d9": {
       "at": "2026-12-18T21:51:22.001Z",
       "keep": [],
@@ -454,6 +418,43 @@
       "at": "2026-12-20T17:11:23.836Z",
       "keep": [],
       "reason": "No single U.S. development is reported by multiple outlets: the wind-project items are one outlet (The Hill) repeating the same headlines, and the other items are foreign, local, opinion-style, or off-topic.",
+      "chart": ""
+    },
+    "f77d184bed68c46cae72": {
+      "at": "2026-12-20T21:27:37.794Z",
+      "keep": [
+        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
+        "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+        "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+        "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
+        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+      ],
+      "reason": "Five outlets report the same development: Secretary Rubio's announcement that Somali refugees without permanent residence can be deported, which is central to the deportations chart's topic.",
+      "chart": ""
+    },
+    "2ad04517e18ef7239d2b": {
+      "at": "2026-12-20T21:27:37.794Z",
+      "keep": [
+        "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+        "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
+      ],
+      "reason": "Both CBS headlines report the same national development: ICE preparing nationwide arrests of Somali refugees after a Rubio directive. The other items are a Texas-only report, a states population analysis, and a Homan remark, so they are left out. Neither pick_chart option directly measures arrests, so no chart is linked.",
+      "chart": ""
+    },
+    "43e8999a90ee8fe1a5eb": {
+      "at": "2026-12-20T21:27:37.794Z",
+      "keep": [
+        "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+        "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+        "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+        "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+        "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+        "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+        "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+        "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+      ],
+      "reason": "Most outlets report the Senate passing AI chip export controls aimed at China, a trade restriction; the Kennedy quote headlines are left out as unclear, and neither pick_chart measures export controls.",
       "chart": ""
     }
   },
