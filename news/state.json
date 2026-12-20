@@ -1,23 +1,5 @@
 {
   "checks": {
-    "434a793590c42f6f9cb4": {
-      "at": "2026-12-18T11:09:20.913Z",
-      "keep": [],
-      "reason": "No headline reports a U.S. inflation development. They cover foreign central banks (Japan, UK, ECB, Germany, Russia), a WSJ analysis piece, and a Goolsbee warning that is commentary rather than a new official U.S. figure or action.",
-      "chart": ""
-    },
-    "2699132cb214a1b0af7e": {
-      "at": "2026-12-18T11:09:20.913Z",
-      "keep": [],
-      "reason": "No qualifying shared U.S. development: headline 1 is a single outlet's report of a New York Fed president's forecast, and the rest cover UK, eurozone, or Japan central banks.",
-      "chart": ""
-    },
-    "17eb4f89c193374a2808": {
-      "at": "2026-12-18T11:09:20.913Z",
-      "keep": [],
-      "reason": "All headlines cover New York City's Amazon delivery regulation bill, which is not about U.S. nonfarm payroll employment; job losses are only mentioned in passing.",
-      "chart": ""
-    },
     "3ecf4c1031e04650e37b": {
       "at": "2026-12-18T17:38:59.756Z",
       "keep": [],
