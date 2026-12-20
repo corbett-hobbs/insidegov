@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "stories": [
     {
       "id": "trade_deficit-2026-12-18",
@@ -36,11 +36,11 @@
           "url": "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462"
         },
         {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
-          "url": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f"
+          "title": "Lutnick faces Senate grilling over US chip exports",
+          "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/"
         },
         {
           "outletId": "washingtonexaminer",
