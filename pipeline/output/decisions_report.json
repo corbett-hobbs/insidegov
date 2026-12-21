@@ -356,13 +356,13 @@
   },
   "case_articles": {
     "cases": 8251,
-    "linked": 3448,
+    "linked": 3457,
     "by_via": {
-      "us_cite": 2979,
+      "us_cite": 2988,
       "docket": 267,
       "name_year": 203
     },
-    "no_article": 4782,
+    "no_article": 4773,
     "unlisted": 20,
     "conflicts": [
       {
@@ -1392,16 +1392,16 @@
     ]
   },
   "case_summaries": {
-    "fetched": "2026-12-15",
-    "linked_cases": 3448,
-    "cases_with_summary": 3354,
-    "articles": 3370,
-    "with_lead": 3369,
-    "summarized": 3282,
-    "claude": 1228,
+    "fetched": "2026-12-21",
+    "linked_cases": 3457,
+    "cases_with_summary": 3363,
+    "articles": 3379,
+    "with_lead": 3378,
+    "summarized": 3291,
+    "claude": 1230,
     "from_sentence": {
-      "1": 1702,
-      "2": 271,
+      "1": 1707,
+      "2": 273,
       "3": 81
     },
     "without": 94
@@ -1421,7 +1421,7 @@
     "precedent_altered": 191,
     "declared_unconstitutional": 647,
     "codebook_fetched": "2026-10-17",
-    "wikipedia_leads": 3435
+    "wikipedia_leads": 3444
   },
   "justice_votes": {
     "justices": 40,
