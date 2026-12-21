@@ -1,6 +1,63 @@
 {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "stories": [
+    {
+      "id": "tariff.all-2026-12-18",
+      "date": "2026-12-18",
+      "topic": "Tariffs",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Judge orders Trump administration to reinstate grants in blue state",
+          "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Trump optimistic he’ll get trade deals with Canada and China before January deadlines",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4840191/trump-optimistic-trade-deals-canada-china-january-deadlines/"
+        }
+      ]
+    },
+    {
+      "id": "trade_deals-2026-12-17",
+      "date": "2026-12-18",
+      "topic": "Trade deals and talks",
+      "headlines": [
+        {
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "House sets Monday votes on chip export controls amid Nvidia scandal",
+          "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Senate makes last-ditch effort to pass chip bills",
+          "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Senate passes export-control legislation as scandal engulfs Nvidia over CEO, Chinese access",
+          "url": "https://nypost.com/2026/12/20/business/senate-passes-export-control-legislation-as-scandal-engulfs-nvidia-over-ceo-chinese-access/"
+        }
+      ]
+    },
     {
       "id": "trade_deficit-2026-12-18",
       "date": "2026-12-18",
@@ -20,34 +77,6 @@
           "lean": "Center",
           "title": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
           "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit"
-        }
-      ]
-    },
-    {
-      "id": "trade_deals-2026-12-17",
-      "date": "2026-12-17",
-      "topic": "Trade deals and talks",
-      "headlines": [
-        {
-          "outletId": "politico",
-          "outlet": "Politico",
-          "lean": "Lean Left",
-          "title": "Lutnick to senators: Commerce ‘augmented and enhanced’ chip export controls",
-          "url": "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Lutnick faces Senate grilling over US chip exports",
-          "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Lutnick tells Congress that Commerce Department ‘enhanced’ chip export controls",
-          "url": "https://www.washingtonexaminer.com/news/senate/4837532/lutnick-congress-enhanced-chip-export-controls/"
         }
       ]
     },
@@ -75,37 +104,8 @@
           "outletId": "washingtontimes",
           "outlet": "Washington Times",
           "lean": "Lean Right",
-          "title": "Trump delivers trade pacts with India, Vietnam on first day of G20 summit",
-          "url": "https://www.washingtontimes.com/news/2026/dec/14/trump-delivers-trade-pacts-india-vietnam-first-day-g20-summit/"
-        }
-      ]
-    },
-    {
-      "id": "tariff.IND-2026-12-14",
-      "date": "2026-12-14",
-      "topic": "Tariffs involving India",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-          "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "US and India announce trade deal at G20",
-          "url": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Trump to sign trade deal with India following months of tense negotiations",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4833877/trump-trade-deal-india-g20/"
+          "title": "At the G20: Xi criticizes trade 'protectionism' moments after Trump promotes tariff plan",
+          "url": "https://www.washingtontimes.com/news/2026/dec/14/g20-xi-criticizes-trade-protectionism-moments-trump-promotes-tariff/"
         }
       ]
     },

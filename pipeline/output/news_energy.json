@@ -1,6 +1,49 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "stories": [
+    {
+      "id": "drilling-2026-12-20",
+      "date": "2026-12-20",
+      "topic": "Drilling and pipelines",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
+          "url": "https://thehill.com/policy/energy-environment/6295107-colorado-water-pipeline-arkansas-valley-conduit-act-boebert-trump/"
+        }
+      ]
+    },
+    {
+      "id": "venezuela_oil-2026-12-19",
+      "date": "2026-12-19",
+      "topic": "Venezuelan oil",
+      "chartId": "oil",
+      "headlines": [
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China",
+          "url": "https://www.wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Venezuelan oil tankers bound for China divert to Southeast Asia",
+          "url": "https://www.washingtonexaminer.com/news/world/4840631/venezuela-oil-tanker-bound-china-divert-southeast-asia/"
+        }
+      ]
+    },
     {
       "id": "emissions_rules-2026-12-18",
       "date": "2026-12-18",
@@ -19,6 +62,27 @@
           "lean": "Lean Right",
           "title": "Trump EPA finalizes rollback of Biden truck emissions rules, claiming $18 billion in savings",
           "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4839590/epa-finalizes-rollback-biden-truck-emissions-rules/"
+        }
+      ]
+    },
+    {
+      "id": "power_sources-2026-12-17",
+      "date": "2026-12-17",
+      "topic": "Nuclear, coal and renewables",
+      "headlines": [
+        {
+          "outletId": "abcnews",
+          "outlet": "ABC News",
+          "lean": "Lean Left",
+          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+          "url": "https://abcnews.com/US/wireStory/senate-confirms-100-trump-nominees-republican-majoritys-final-139069975"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Key Senate Republican pledges to hold Trump administration to promises on wind projects",
+          "url": "https://thehill.com/policy/energy-environment/6289424-baaja-capito-permitting-reform-wind-energy/"
         }
       ]
     },
@@ -56,40 +120,11 @@
           "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
         },
         {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
-        },
-        {
           "outletId": "bbc",
           "outlet": "BBC News",
           "lean": "Center",
           "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
           "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "venezuela_oil-2026-12-09",
-      "date": "2026-12-09",
-      "topic": "Venezuelan oil",
-      "chartId": "oil",
-      "headlines": [
-        {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "Rubio defends Trump's Venezuela oil deals",
-          "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections"
-        },
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-          "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html"
         }
       ]
     }
