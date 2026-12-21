@@ -1,6 +1,72 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-21",
   "stories": [
+    {
+      "id": "treasury_yields-2026-12-21",
+      "date": "2026-12-21",
+      "topic": "Treasury yields",
+      "chartId": "chart-ten",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Bond yields rise to start Christmas week",
+          "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data/"
+        }
+      ]
+    },
+    {
+      "id": "gdp-2026-12-20",
+      "date": "2026-12-20",
+      "topic": "Economic growth",
+      "chartId": "chart-gdp",
+      "headlines": [
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-banks-offer-higher-rates-than-boe-for-first-time-since-2020"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Combined income of US workers falls below 50% of GDP for first time since Great Depression",
+          "url": "https://nypost.com/2026/12/20/us-news/combined-income-of-us-workers-falls-below-50-of-gdp-for-first-time-since-great-depression/"
+        }
+      ]
+    },
+    {
+      "id": "jobs-2026-12-17",
+      "date": "2026-12-17",
+      "topic": "Jobs report",
+      "chartId": "chart-jobs",
+      "headlines": [
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
+          "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_usnews"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "NYC Council passes delivery bill targeting Amazon despite warnings of extra fees, job losses",
+          "url": "https://www.foxbusiness.com/politics/nyc-council-passes-delivery-bill-targeting-amazon-warnings-extra-fees-job-losses"
+        }
+      ]
+    },
     {
       "id": "gasoline-2026-12-16",
       "date": "2026-12-16",
@@ -84,91 +150,6 @@
           "lean": "Right",
           "title": "Wholesale inflation dips in November — but price pressures are broadening",
           "url": "https://nypost.com/2026/12/15/business/wholesale-inflation-dips-in-november-but-price-pressures-are-broadening/"
-        }
-      ]
-    },
-    {
-      "id": "markets-2026-12-15",
-      "date": "2026-12-15",
-      "topic": "Stock market",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-          "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Dow drop wipes out gains for year",
-          "url": "https://thehill.com/business/6284289-dow-falls-below-start-year/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
-          "url": "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/"
-        }
-      ]
-    },
-    {
-      "id": "fed_rates-2026-12-14",
-      "date": "2026-12-14",
-      "topic": "Federal Reserve and interest rates",
-      "chartId": "chart-ff",
-      "headlines": [
-        {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-          "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
-        },
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-          "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
-        },
-        {
-          "outletId": "npr",
-          "outlet": "NPR",
-          "lean": "Lean Left",
-          "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
-        }
-      ]
-    },
-    {
-      "id": "budget_taxes-2026-12-11",
-      "date": "2026-12-11",
-      "topic": "Federal budget and taxes",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "US Senate passes short-term measure to avoid government shutdown",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
-        },
-        {
-          "outletId": "bbc",
-          "outlet": "BBC News",
-          "lean": "Center",
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Senate passes stopgap spending bill to avert government shutdown",
-          "url": "https://nypost.com/2026/12/11/us-news/stopgap-spending-bill-passes-senate-test-all-but-avoiding-government-shutdown/"
         }
       ]
     }

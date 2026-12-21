@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-21",
   "stories": [
+    {
+      "id": "green_cards-2026-12-21",
+      "date": "2026-12-21",
+      "topic": "Green cards",
+      "chartId": "chart-green-cards",
+      "headlines": [
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+          "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "ICE planning arrests of Somalis refugees who failed to obtain green cards: Report",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4841405/ice-deport-uscis-somalis-rubio-green-card-immigration-illegal-immigrants/"
+        }
+      ]
+    },
     {
       "id": "enforcement-2026-12-18",
       "date": "2026-12-18",
@@ -78,18 +100,25 @@
       "topic": "Immigration enforcement",
       "headlines": [
         {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
+          "outletId": "nytimes",
+          "outlet": "New York Times",
           "lean": "Lean Left",
-          "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
-          "url": "https://abcnews.com/Politics/wireStory/judge-orders-trump-administration-remove-immigration-enforcement-rules-138918762"
+          "title": "Minneapolis Prosecutor Has Pushed for Answers in Immigration Crackdown Cases",
+          "url": "https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
+          "outletId": "newsweek",
+          "outlet": "Newsweek",
           "lean": "Center",
-          "title": "Judge rules Trump can't put immigration conditions on counterterrorism, emergency preparedness funds",
-          "url": "https://thehill.com/policy/energy-environment/6280296-trump-immigration-fema-grants/"
+          "title": "2028 Olympics Face Strike Threat Amid Immigration Enforcement Fears",
+          "url": "https://www.newsweek.com/2028-olympics-face-strike-threat-after-ioc-refuses-to-meet-with-workers-12829393"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
+          "url": "https://www.washingtontimes.com/news/2026/dec/14/judge-orders-trump-administration-remove-immigration-enforcement/"
         }
       ]
     },
@@ -111,34 +140,6 @@
           "lean": "Center",
           "title": "Judge rules Trump can't put immigration conditions on counterterrorism, emergency preparedness funds",
           "url": "https://thehill.com/policy/energy-environment/6280296-trump-immigration-fema-grants/"
-        }
-      ]
-    },
-    {
-      "id": "asylum_status-2026-12-10",
-      "date": "2026-12-10",
-      "topic": "Asylum and legal status",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "US ends temporary protected status for eligible Lebanese people",
-          "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
-        },
-        {
-          "outletId": "pbsnewshour",
-          "outlet": "PBS NewsHour",
-          "lean": "Lean Left",
-          "title": "Trump administration ends Temporary Protected Status for Lebanon",
-          "url": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Mullin revokes Lebanon’s Temporary Protected Status allowing nationals to work in US",
-          "url": "https://www.washingtonexaminer.com/policy/immigration/4829974/mullin-revokes-lebanese-nationals-temporary-protected-status-country-no-longer-meets-law-requirements/"
         }
       ]
     }

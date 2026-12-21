@@ -1,32 +1,115 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "stories": [
     {
-      "id": "new_laws-2026-12-16",
-      "date": "2026-12-16",
-      "topic": "Bills signed into law",
+      "id": "law.119-pub-155-2026-12-16",
+      "date": "2026-12-17",
+      "topic": "Bipartisan American Affordability and Jobs Act",
       "chartId": "how-many-laws-does-congress-pass",
+      "groupId": "energy-environment",
       "headlines": [
         {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Trump vetoes bill requiring release of more Epstein files minutes before it was due to become law",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "Lutnick to senators: Commerce ‘augmented and enhanced’ chip export controls",
+          "url": "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462"
         },
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Congress sends bill boosting national parks funding to Trump's desk",
+          "url": "https://thehill.com/policy/energy-environment/6289241-america-the-beautiful-nps-fws-national-parks-funding/"
         },
         {
           "outletId": "washingtonexaminer",
           "outlet": "Washington Examiner",
           "lean": "Lean Right",
-          "title": "Trump vetoes Epstein bill, setting up dramatic congressional override",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4837341/trump-veto-epstein-bill-congressional-override/"
+          "title": "Lutnick tells Congress that Commerce Department ‘enhanced’ chip export controls",
+          "url": "https://www.washingtonexaminer.com/news/senate/4837532/lutnick-congress-enhanced-chip-export-controls/"
+        }
+      ]
+    },
+    {
+      "id": "law.119-pub-159-2026-12-17",
+      "date": "2026-12-17",
+      "topic": "Financial Exploitation Prevention Act",
+      "chartId": "how-many-laws-does-congress-pass",
+      "groupId": "economy-taxes-trade",
+      "headlines": [
+        {
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "Ethics Committee refers Ogles to DOJ in campaign finance probe",
+          "url": "https://www.politico.com/live-updates/2026/12/17/congress/house-ethics-andy-ogles-campaign-finance-01218835"
+        },
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+          "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Office of Congressional Conduct finds no issues with Ilhan Omar’s financial disclosures",
+          "url": "https://www.washingtonexaminer.com/policy/finance/4838777/office-congressional-conduct-no-issues-ilhan-omar-financial-disclosure-forms/"
+        }
+      ]
+    },
+    {
+      "id": "new_laws-2026-12-16",
+      "date": "2026-12-17",
+      "topic": "Bills signed into law",
+      "chartId": "how-many-laws-does-congress-pass",
+      "headlines": [
+        {
+          "outletId": "axios",
+          "outlet": "Axios",
+          "lean": "Lean Left",
+          "title": "Trump vetoes bill calling for release of more Epstein files",
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+        },
+        {
+          "outletId": "bbc",
+          "outlet": "BBC News",
+          "lean": "Center",
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Trump vetoes new Epstein files bill minutes before it was set to become law",
+          "url": "https://nypost.com/2026/12/17/us-news/trump-vetoes-new-epstein-files-bill-minutes-before-it-was-set-to-become-law/"
+        }
+      ]
+    },
+    {
+      "id": "law.119-pub-155-2026-12-10",
+      "date": "2026-12-10",
+      "topic": "Bipartisan American Affordability and Jobs Act",
+      "chartId": "how-many-laws-does-congress-pass",
+      "groupId": "energy-environment",
+      "headlines": [
+        {
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "House tees up final farm bill passage in bipartisan vote",
+          "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-farm-bill-vote-01204705"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Democrats salvage bipartisan farm bill after hard-liners derail Mike Johnson’s plans",
+          "url": "https://www.washingtonexaminer.com/news/4830137/democratic-leadership-salvages-bipartisan-farm-bill/"
         }
       ]
     }
