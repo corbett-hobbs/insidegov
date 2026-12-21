@@ -115,18 +115,25 @@
       "topic": "Trade deals and talks",
       "headlines": [
         {
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "Warren requests export control info ahead of Lutnick hearing",
+          "url": "https://www.politico.com/live-updates/2026/12/14/congress/warren-requests-export-control-info-ahead-of-lutnick-hearing-01209851"
+        },
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+          "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+        },
+        {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
           "title": "Greer waves off concern about China retaliation with export controls",
           "url": "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says"
         }
       ]
     },
