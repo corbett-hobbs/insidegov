@@ -1,10 +1,10 @@
 {
-  "laws": 12662,
+  "laws": 12664,
   "congresses": "93-119",
   "partial_congresses": [
     119
   ],
-  "data_through": "2026-12-10",
+  "data_through": "2026-12-17",
   "sources": [
     {
       "source": "congress-gov",
@@ -378,13 +378,13 @@
     {
       "congress": 119,
       "source": "govinfo-billstatus",
-      "laws": 162,
-      "highest_number": 162,
+      "laws": 164,
+      "highest_number": 164,
       "list_rows": null,
       "list_rows_beyond_laws": null,
       "independent_count": null,
       "pending_without_signing_date": [],
-      "fetched": "2026-12-15",
+      "fetched": "2026-12-21",
       "source_corrections": [
         "119-pub-120: Bill Status also lists it on HR 766, which has no signing action; kept S 766"
       ],
@@ -418,7 +418,7 @@
       "Public Lands and Natural Resources": 1355,
       "Commemorations": 1146,
       "Armed Forces and National Security": 907,
-      "Economics and Public Finance": 679,
+      "Economics and Public Finance": 680,
       "Health": 584,
       "International Affairs": 493,
       "Transportation and Public Works": 482,
@@ -432,7 +432,7 @@
       "Water Resources Development": 220,
       "Environmental Protection": 215,
       "Science, Technology, Communications": 214,
-      "Law": 201,
+      "Law": 202,
       "Foreign Trade and International Finance": 198,
       "Congress": 180,
       "Arts, Culture, Religion": 176,
@@ -1045,18 +1045,19 @@
         "check_minor": 3
       },
       "2020s": {
-        "laws": 798,
-        "chamber_votes": 1596,
-        "roll": 425,
-        "tally_from_text": 425,
+        "laws": 800,
+        "chamber_votes": 1599,
+        "roll": 426,
+        "tally_from_text": 426,
         "check_exact": 421,
         "join_clerk": 423,
-        "consent": 624,
+        "consent": 625,
         "voice": 510,
-        "unstated": 37,
+        "unstated": 38,
         "check_minor": 2,
         "nonroll_with_a_voteview_vote_on_the_bill_that_day": 1,
-        "check_unchecked": 2
+        "check_unchecked": 3,
+        "laws_with_a_chamber_not_found": 1
       }
     },
     "band_counts_by_decade": {
@@ -1096,10 +1097,10 @@
         388
       ],
       "2020s": [
-        462,
+        463,
         52,
         20,
-        49,
+        50,
         215
       ]
     },
@@ -1287,10 +1288,10 @@
         62
       ],
       "119": [
-        95,
+        96,
         30,
         6,
-        6,
+        7,
         25
       ]
     },
@@ -1418,8 +1419,8 @@
         "fill": "67%"
       },
       "2020s": {
-        "laws": 798,
-        "with_sentence": 739,
+        "laws": 800,
+        "with_sentence": 741,
         "too-long": 59,
         "fill": "93%"
       }
@@ -1497,7 +1498,7 @@
       "117": 13,
       "118": 8
     },
-    "laws_not_yet_assessed": 162
+    "laws_not_yet_assessed": 164
   },
   "veto_overrides": [
     "93-pub-148 1973-11-07",
@@ -1532,7 +1533,8 @@
     "110-pub-246 2008-06-18",
     "110-pub-275 2008-07-15",
     "114-pub-222 2016-09-28",
-    "116-pub-283 2021-01-01"
+    "116-pub-283 2021-01-01",
+    "119-pub-164 2026-12-17"
   ],
   "sponsors": {
     "without_sponsor": [
@@ -1553,13 +1555,13 @@
       "111-pub-139"
     ],
     "not_in_legislators": [],
-    "resolved": 12647
+    "resolved": 12649
   },
   "cosponsors": {
-    "laws_with_cosponsors": 9445
+    "laws_with_cosponsors": 9446
   },
   "committees": {
-    "laws_with_a_committee": 12193,
+    "laws_with_a_committee": 12195,
     "distinct_ids": 386,
     "ids_with_a_page": 156,
     "share_of_committee_links_with_a_page_by_decade": {
@@ -1568,7 +1570,7 @@
       "1990s": "92% of 3815",
       "2000s": "100% of 3760",
       "2010s": "100% of 2983",
-      "2020s": "100% of 1216"
+      "2020s": "100% of 1239"
     },
     "ids_with_more_than_one_name": [
       "HSED: Education and Workforce Committee / Education and the Workforce Committee",

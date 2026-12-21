@@ -20,6 +20,6 @@
 {"b":"hr","n":"3001","t":"To advance commonsense priorities.","i":"2025-04-24","s":2,"a":2,"r":"2025-04-24","x":20},
 {"b":"hr","n":"2624","t":"HUMBLE Act","i":"2025-04-03","s":1,"c":[1,0,0],"a":0,"r":"2025-04-03","x":4},
 {"b":"hr","n":"1834","t":"To advance policy priorities that will break the gridlock.","i":"2025-03-04","s":0,"a":0,"r":"2025-03-04","x":20,"g":["2026-01-08",null],"o":1,"z":["2026-01-08","Motion to reconsider laid on the table Agreed to without objection."]},
-{"b":"hr","n":"185","t":"Epstein Files Transparency Act II","i":"2025-01-03","s":0,"a":1,"r":"2025-01-03","x":20,"g":["2026-12-01","2026-12-02"],"z":["2026-12-02","Passed/agreed to in Senate"]}
+{"b":"hr","n":"185","t":"Epstein Files Transparency Act II","i":"2025-01-03","s":0,"a":1,"r":"2025-01-03","x":20,"g":[null,"2026-12-02"],"l":"119-164","w":"2026-12-17","v":1,"z":["2026-12-17","Became Public Law No: 119-164."]}
 ]
 }
