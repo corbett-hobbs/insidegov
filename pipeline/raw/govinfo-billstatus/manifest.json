@@ -312,29 +312,29 @@
     {
       "congress": 119,
       "type": "hjres",
-      "bytes": 707430,
-      "last_modified": "Sat, 12 Dec 2026 20:22:07 GMT",
+      "bytes": 711692,
+      "last_modified": "Mon, 21 Dec 2026 08:40:00 GMT",
       "public_law_bills": 19
     },
     {
       "congress": 119,
       "type": "hr",
-      "bytes": 34499566,
-      "last_modified": "Sat, 12 Dec 2026 20:24:18 GMT",
-      "public_law_bills": 91
+      "bytes": 35021349,
+      "last_modified": "Mon, 21 Dec 2026 08:49:15 GMT",
+      "public_law_bills": 93
     },
     {
       "congress": 119,
       "type": "s",
-      "bytes": 14184758,
-      "last_modified": "Sat, 12 Dec 2026 20:24:25 GMT",
+      "bytes": 14500945,
+      "last_modified": "Mon, 21 Dec 2026 08:55:27 GMT",
       "public_law_bills": 47
     },
     {
       "congress": 119,
       "type": "sjres",
-      "bytes": 545826,
-      "last_modified": "Sat, 12 Dec 2026 12:25:44 GMT",
+      "bytes": 548181,
+      "last_modified": "Sun, 20 Dec 2026 14:51:24 GMT",
       "public_law_bills": 6
     }
   ]
