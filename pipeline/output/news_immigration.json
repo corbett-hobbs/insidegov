@@ -79,18 +79,25 @@
       "chartId": "chart-removals",
       "headlines": [
         {
-          "outletId": "huffpost",
-          "outlet": "HuffPost",
+          "outletId": "guardian",
+          "outlet": "The Guardian",
           "lean": "Left",
-          "title": "Trump Administration Is Ending Temporary Deportation Protections For Sudanese Nationals",
-          "url": "https://www.huffpost.com/entry/sudan-tps_n_6b230b08e4b0405441010c7b"
+          "title": "US immigration courts are ‘deportation machine’, Senate Democrats say in report",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul"
         },
         {
-          "outletId": "pbsnewshour",
-          "outlet": "PBS NewsHour",
+          "outletId": "apnews",
+          "outlet": "Associated Press",
           "lean": "Lean Left",
-          "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
-          "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals"
+          "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+          "url": "https://apnews.com/article/sudan-tps-temporary-status-immigration-trump-37826a39d888e54774360cdfb94176d3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Military attorneys detailed to immigration courts have ordered 10,000 deportations",
+          "url": "https://www.washingtonexaminer.com/news/justice/4837808/military-judges-jag-attorneys-immigration-courts/"
         }
       ]
     },
