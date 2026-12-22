@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stories": [
+    {
+      "id": "power_sources-2026-12-21",
+      "date": "2026-12-21",
+      "topic": "Nuclear, coal and renewables",
+      "headlines": [
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC",
+          "url": "https://thehill.com/policy/energy-environment/6295849-trump-burgum-interior-park-service-fish-and-wildlife-osmre/"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "India Deadly Coal Mine Blast Spurs Nationwide Safety Review",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-deadly-coal-mine-blast-spurs-nationwide-safety-review"
+        }
+      ]
+    },
     {
       "id": "drilling-2026-12-20",
       "date": "2026-12-20",
@@ -104,27 +125,6 @@
           "lean": "Lean Left",
           "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
           "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
-        }
-      ]
-    },
-    {
-      "id": "oil_markets-2026-12-11",
-      "date": "2026-12-11",
-      "topic": "Oil markets",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-          "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
-        },
-        {
-          "outletId": "bbc",
-          "outlet": "BBC News",
-          "lean": "Center",
-          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }

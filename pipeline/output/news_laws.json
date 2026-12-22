@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stories": [
     {
       "id": "law.119-pub-155-2026-12-21",
@@ -23,11 +23,11 @@
           "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
         },
         {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "House sends crackdown on AI chip smuggling to Trump’s desk",
-          "url": "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/"
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+          "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"
         }
       ]
     },
@@ -49,8 +49,8 @@
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
-          "title": "Congress sends bill boosting national parks funding to Trump's desk",
-          "url": "https://thehill.com/policy/energy-environment/6289241-america-the-beautiful-nps-fws-national-parks-funding/"
+          "title": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+          "url": "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/"
         },
         {
           "outletId": "washingtonexaminer",
@@ -93,23 +93,23 @@
     },
     {
       "id": "new_laws-2026-12-16",
-      "date": "2026-12-17",
+      "date": "2026-12-16",
       "topic": "Bills signed into law",
       "chartId": "how-many-laws-does-congress-pass",
       "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump vetoes bill requiring release of more Epstein files minutes before it was due to become law",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
+        },
         {
           "outletId": "axios",
           "outlet": "Axios",
           "lean": "Lean Left",
           "title": "Trump vetoes bill calling for release of more Epstein files",
           "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Congress sends bill boosting national parks funding to Trump's desk",
-          "url": "https://thehill.com/policy/energy-environment/6289241-america-the-beautiful-nps-fws-national-parks-funding/"
         },
         {
           "outletId": "nypost",

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-22",
   "stories": [
     {
       "id": "ruling-2026-12-15",
@@ -42,29 +42,6 @@
           "lean": "Center",
           "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
           "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/"
-        }
-      ]
-    },
-    {
-      "id": "ruling_abortion-privacy-lgbtq-2026-12-07",
-      "date": "2026-12-07",
-      "topic": "Supreme Court rulings on abortion, privacy and LGBTQ rights",
-      "chartId": "how-many-cases-does-the-court-decide",
-      "groupId": "abortion-privacy-lgbtq",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Supreme Court probes parental challenge to state rules for transgender runaways",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-whether-parents-can-challenge-state-rules-transge-rcna610300"
-        },
-        {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Supreme Court hears case on parental rights, transgender minors",
-          "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/"
         }
       ]
     }
