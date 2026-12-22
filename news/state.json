@@ -1,27 +1,5 @@
 {
   "checks": {
-    "641c5faaf22f54d0e2e6": {
-      "at": "2026-12-20T06:05:17.975Z",
-      "keep": [
-        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
-        "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-        "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-        "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/"
-      ],
-      "reason": "Five outlets report the same development: Secretary Rubio's directive that Somali refugees without permanent residence can be deported, a deportation policy central to the removals chart.",
-      "chart": ""
-    },
-    "b6c1522e3938fffcc463": {
-      "at": "2026-12-20T06:05:17.975Z",
-      "keep": [
-        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
-        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
-        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
-      ],
-      "reason": "Three outlets (CBS News, Washington Examiner) report the same court ruling that holding ICE detainees at Guantanamo Bay is illegal; the most-reported development in this set.",
-      "chart": ""
-    },
     "526a3f3cfae11c5d8ee4": {
       "at": "2026-12-20T17:11:23.836Z",
       "keep": [
@@ -136,7 +114,14 @@
       "chart": ""
     }
   },
-  "dispatched": {},
+  "dispatched": {
+    "indicators-freshness.yml": {
+      "release": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally",
+      "since": "2026-12-22T08:44:40.840Z",
+      "at": "2026-12-22T08:44:40.840Z",
+      "count": 1
+    }
+  },
   "laws": {
     "119-pub-133": {
       "outlets": [
