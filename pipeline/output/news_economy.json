@@ -1,6 +1,56 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stories": [
+    {
+      "id": "inflation-2026-12-21",
+      "date": "2026-12-21",
+      "topic": "Inflation",
+      "chartId": "chart-infl",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally",
+          "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally"
+        }
+      ]
+    },
+    {
+      "id": "markets-2026-12-21",
+      "date": "2026-12-21",
+      "topic": "Stock market",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
+          "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers"
+        },
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "How wealthy investors use stock market volatility to save on taxes",
+          "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
+        }
+      ]
+    },
     {
       "id": "treasury_yields-2026-12-21",
       "date": "2026-12-21",
@@ -45,17 +95,53 @@
       ]
     },
     {
+      "id": "gasoline-2026-12-20",
+      "date": "2026-12-20",
+      "topic": "Gas prices",
+      "chartId": "chart-gas",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+          "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751"
+        },
+        {
+          "outletId": "newsweek",
+          "outlet": "Newsweek",
+          "lean": "Center",
+          "title": "Map Shows Gas Prices Across the US as Christmas Travel Chaos Predicted",
+          "url": "https://www.newsweek.com/gas-prices-map-states-christmas-travel-chaos-12844564"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Gas prices drop to $3.34 a gallon, lowest since March, White House memo hails",
+          "url": "https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails"
+        }
+      ]
+    },
+    {
       "id": "gdp-2026-12-20",
       "date": "2026-12-20",
       "topic": "Economic growth",
       "chartId": "chart-gdp",
       "headlines": [
         {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+          "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years"
+        },
+        {
           "outletId": "bloomberg",
           "outlet": "Bloomberg",
           "lean": "Center",
-          "title": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-banks-offer-higher-rates-than-boe-for-first-time-since-2020"
+          "title": "Baltics Press EU on Defense Costs, Saying They Spend 7% of GDP",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/baltics-press-eu-on-defense-costs-saying-they-spend-7-of-gdp"
         },
         {
           "outletId": "nypost",
@@ -63,86 +149,6 @@
           "lean": "Right",
           "title": "Combined income of US workers falls below 50% of GDP for first time since Great Depression",
           "url": "https://nypost.com/2026/12/20/us-news/combined-income-of-us-workers-falls-below-50-of-gdp-for-first-time-since-great-depression/"
-        }
-      ]
-    },
-    {
-      "id": "unemployment-2026-12-19",
-      "date": "2026-12-19",
-      "topic": "Unemployment",
-      "chartId": "chart-un",
-      "headlines": [
-        {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
-          "url": "https://apnews.com/article/black-unemployment-rate-women-labor-participation-52e96d31f86d4c7f5c6c255a098a05d3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "outletId": "pbsnewshour",
-          "outlet": "PBS NewsHour",
-          "lean": "Lean Left",
-          "title": "Brutal job market hits Black women hardest as long-term unemployment soars",
-          "url": "https://www.pbs.org/newshour/economy/brutal-job-market-hits-black-women-hardest-as-long-term-unemployment-soars"
-        },
-        {
-          "outletId": "newsweek",
-          "outlet": "Newsweek",
-          "lean": "Center",
-          "title": "Unemployment Map Shows States Where Joblessness Is Rising Fastest",
-          "url": "https://www.newsweek.com/unemployment-map-states-joblessness-rising-fastest-12842481"
-        }
-      ]
-    },
-    {
-      "id": "jobs-2026-12-17",
-      "date": "2026-12-17",
-      "topic": "Jobs report",
-      "chartId": "chart-jobs",
-      "headlines": [
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
-          "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_usnews"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "NYC Council passes delivery bill targeting Amazon despite warnings of extra fees, job losses",
-          "url": "https://www.foxbusiness.com/politics/nyc-council-passes-delivery-bill-targeting-amazon-warnings-extra-fees-job-losses"
-        }
-      ]
-    },
-    {
-      "id": "gasoline-2026-12-16",
-      "date": "2026-12-16",
-      "topic": "Gas prices",
-      "chartId": "chart-gas",
-      "headlines": [
-        {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
-          "url": "https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "Retail sales flatten in November from October as shoppers spent less on gas",
-          "url": "https://abcnews.com/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349"
-        },
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "U.S. Retail Sales Gains Masked by Cheaper Gas in November",
-          "url": "https://www.wsj.com/business/retail/u-s-retail-sales-remained-stable-in-november-51bd0ac8?mod=pls_whats_news_us_business_f"
         }
       ]
     }
