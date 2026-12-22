@@ -1,78 +1,5 @@
 {
   "checks": {
-    "3150051fefd159361d03": {
-      "at": "2026-12-19T21:59:53.035Z",
-      "keep": [
-        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
-        "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-        "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/"
-      ],
-      "reason": "Four outlets report the same government announcement: Secretary Rubio saying Somali refugees without permanent residence can be deported.",
-      "chart": ""
-    },
-    "8d66d53d3e4fd1ffb713": {
-      "at": "2026-12-19T21:59:53.035Z",
-      "keep": [
-        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
-        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
-        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
-      ],
-      "reason": "Three headlines (CBS, Washington Examiner) report one court ruling that holding ICE detainees at Guantanamo is illegal; this is detention, not the removals or border encounters measured by either chart.",
-      "chart": ""
-    },
-    "7c2700c7ae4ce8161e9e": {
-      "at": "2026-12-19T21:59:53.035Z",
-      "keep": [],
-      "reason": "No single current U.S. development is reported by multiple headlines: the items are analysis, a foreign rate hike, a sentiment survey, and an official's remarks on a different topic.",
-      "chart": ""
-    },
-    "1db8c48ad40e92520dfb": {
-      "at": "2026-12-19T21:59:53.035Z",
-      "keep": [],
-      "reason": "No single development is reported by multiple outlets: the Washington Examiner headline is speculative optimism about future deals, the NYT headline is a multi-topic to-do list, and the Fox News deal headline stands alone.",
-      "chart": ""
-    },
-    "a304ad1282833ad464a5": {
-      "at": "2026-12-20T00:46:15.217Z",
-      "keep": [
-        "https://www.huffpost.com/entry/rubio-says-somali-refugees-without-permanent-residence-can-be-deported_n_6b25cf25e4b0b676eb4ed439",
-        "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-        "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-        "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/"
-      ],
-      "reason": "Four outlets report Secretary Rubio's announcement that Somali refugees without permanent residence can be deported; the other headlines cover different developments or are foreign or follow-on news.",
-      "chart": ""
-    },
-    "a19cdc3b18cd70ea4daa": {
-      "at": "2026-12-20T00:46:15.217Z",
-      "keep": [
-        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
-        "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
-        "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
-      ],
-      "reason": "Three outlets (CBS News, Washington Examiner) report the same court ruling that holding ICE detainees at Guantanamo is illegal, the most-reported development in this set.",
-      "chart": ""
-    },
-    "a79258dde1398df0c213": {
-      "at": "2026-12-20T00:46:15.217Z",
-      "keep": [],
-      "reason": "The three headlines do not share one development: two center on Trump threatening to pull troops and meeting Kim Jong Un, and only the Guardian ties it to a trade deficit, which is a bilateral South Korea demand rather than the monthly U.S. goods trade deficit the chart measures.",
-      "chart": ""
-    },
-    "308f7e2ed56be2abbed5": {
-      "at": "2026-12-20T00:46:15.217Z",
-      "keep": [
-        "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462",
-        "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462",
-        "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
-        "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-        "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-        "https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary/"
-      ],
-      "reason": "Most outlets covered Commerce Secretary Lutnick's Senate testimony on chip export controls and the Nvidia chip scandal; the other headlines cover separate actions (blacklist additions, House votes) or are opinion-free but off-topic.",
-      "chart": ""
-    },
     "641c5faaf22f54d0e2e6": {
       "at": "2026-12-20T06:05:17.975Z",
       "keep": [
@@ -209,21 +136,14 @@
       "chart": ""
     }
   },
-  "dispatched": {
-    "trade-freshness.yml": {
-      "release": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
-      "since": "2026-12-19T07:44:42.271Z",
-      "at": "2026-12-19T21:59:53.035Z",
-      "count": 4
-    }
-  },
+  "dispatched": {},
   "laws": {
     "119-pub-133": {
       "outlets": [
         "guardian"
       ],
       "first": "2026-11-03",
-      "last": "2026-12-21"
+      "last": "2026-12-22"
     },
     "119-pub-142": {
       "outlets": [
@@ -236,7 +156,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-21"
+      "last": "2026-12-22"
     },
     "119-pub-43": {
       "outlets": [
@@ -260,7 +180,7 @@
         "wsj"
       ],
       "first": "2026-12-08",
-      "last": "2026-12-21"
+      "last": "2026-12-22"
     },
     "119-pub-159": {
       "outlets": [
@@ -277,7 +197,7 @@
         "wsj"
       ],
       "first": "2026-12-15",
-      "last": "2026-12-21"
+      "last": "2026-12-22"
     },
     "119-pub-112": {
       "outlets": [
