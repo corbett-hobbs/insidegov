@@ -24,6 +24,27 @@
       ]
     },
     {
+      "id": "budget_taxes-2026-12-20",
+      "date": "2026-12-20",
+      "topic": "Federal budget and taxes",
+      "headlines": [
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+          "url": "https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade/"
+        },
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+          "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts"
+        }
+      ]
+    },
+    {
       "id": "gdp-2026-12-20",
       "date": "2026-12-20",
       "topic": "Economic growth",
@@ -42,6 +63,35 @@
           "lean": "Right",
           "title": "Combined income of US workers falls below 50% of GDP for first time since Great Depression",
           "url": "https://nypost.com/2026/12/20/us-news/combined-income-of-us-workers-falls-below-50-of-gdp-for-first-time-since-great-depression/"
+        }
+      ]
+    },
+    {
+      "id": "unemployment-2026-12-19",
+      "date": "2026-12-19",
+      "topic": "Unemployment",
+      "chartId": "chart-un",
+      "headlines": [
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
+          "url": "https://apnews.com/article/black-unemployment-rate-women-labor-participation-52e96d31f86d4c7f5c6c255a098a05d3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "pbsnewshour",
+          "outlet": "PBS NewsHour",
+          "lean": "Lean Left",
+          "title": "Brutal job market hits Black women hardest as long-term unemployment soars",
+          "url": "https://www.pbs.org/newshour/economy/brutal-job-market-hits-black-women-hardest-as-long-term-unemployment-soars"
+        },
+        {
+          "outletId": "newsweek",
+          "outlet": "Newsweek",
+          "lean": "Center",
+          "title": "Unemployment Map Shows States Where Joblessness Is Rising Fastest",
+          "url": "https://www.newsweek.com/unemployment-map-states-joblessness-rising-fastest-12842481"
         }
       ]
     },
@@ -93,63 +143,6 @@
           "lean": "Center",
           "title": "U.S. Retail Sales Gains Masked by Cheaper Gas in November",
           "url": "https://www.wsj.com/business/retail/u-s-retail-sales-remained-stable-in-november-51bd0ac8?mod=pls_whats_news_us_business_f"
-        }
-      ]
-    },
-    {
-      "id": "budget_taxes-2026-12-15",
-      "date": "2026-12-15",
-      "topic": "Federal budget and taxes",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
-          "url": "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Shapiro opts in to Trump education tax credit despite Democratic skepticism",
-          "url": "https://www.washingtonexaminer.com/policy/education/4835135/josh-shapiro-trump-education-tax-credit/"
-        },
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Pennsylvania Gov. Shapiro opts into Trump school choice tax credit, bucking fellow Democrats",
-          "url": "https://www.washingtontimes.com/news/2026/dec/15/pennsylvania-gov-shapiro-opts-trump-school-choice-tax-credit-bucking/"
-        }
-      ]
-    },
-    {
-      "id": "inflation-2026-12-15",
-      "date": "2026-12-15",
-      "topic": "Inflation",
-      "chartId": "chart-infl",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-        },
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Wholesale prices ease in November, though core inflation pressures remain",
-          "url": "https://www.washingtontimes.com/news/2026/dec/15/wholesale-prices-ease-november-though-core-inflation-pressures-remain/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Wholesale inflation dips in November — but price pressures are broadening",
-          "url": "https://nypost.com/2026/12/15/business/wholesale-inflation-dips-in-november-but-price-pressures-are-broadening/"
         }
       ]
     }

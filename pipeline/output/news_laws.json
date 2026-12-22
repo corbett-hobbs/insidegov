@@ -2,6 +2,36 @@
   "asOf": "2026-12-21",
   "stories": [
     {
+      "id": "law.119-pub-155-2026-12-21",
+      "date": "2026-12-21",
+      "topic": "Bipartisan American Affordability and Jobs Act",
+      "chartId": "how-many-laws-does-congress-pass",
+      "groupId": "energy-environment",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
+          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+        },
+        {
+          "outletId": "axios",
+          "outlet": "Axios",
+          "lean": "Lean Left",
+          "title": "House sends China chip sales crackdown to Trump's desk",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "House sends crackdown on AI chip smuggling to Trump’s desk",
+          "url": "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/"
+        }
+      ]
+    },
+    {
       "id": "law.119-pub-155-2026-12-16",
       "date": "2026-12-17",
       "topic": "Bipartisan American Affordability and Jobs Act",
@@ -75,11 +105,11 @@
           "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
         },
         {
-          "outletId": "bbc",
-          "outlet": "BBC News",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+          "title": "Congress sends bill boosting national parks funding to Trump's desk",
+          "url": "https://thehill.com/policy/energy-environment/6289241-america-the-beautiful-nps-fws-national-parks-funding/"
         },
         {
           "outletId": "nypost",
@@ -87,29 +117,6 @@
           "lean": "Right",
           "title": "Trump vetoes new Epstein files bill minutes before it was set to become law",
           "url": "https://nypost.com/2026/12/17/us-news/trump-vetoes-new-epstein-files-bill-minutes-before-it-was-set-to-become-law/"
-        }
-      ]
-    },
-    {
-      "id": "law.119-pub-155-2026-12-10",
-      "date": "2026-12-10",
-      "topic": "Bipartisan American Affordability and Jobs Act",
-      "chartId": "how-many-laws-does-congress-pass",
-      "groupId": "energy-environment",
-      "headlines": [
-        {
-          "outletId": "politico",
-          "outlet": "Politico",
-          "lean": "Lean Left",
-          "title": "House tees up final farm bill passage in bipartisan vote",
-          "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-farm-bill-vote-01204705"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Democrats salvage bipartisan farm bill after hard-liners derail Mike Johnson’s plans",
-          "url": "https://www.washingtonexaminer.com/news/4830137/democratic-leadership-salvages-bipartisan-farm-bill/"
         }
       ]
     }
