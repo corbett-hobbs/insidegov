@@ -3,7 +3,7 @@
   "stories": [
     {
       "id": "inflation-2026-12-21",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "topic": "Inflation",
       "chartId": "chart-infl",
       "headlines": [
@@ -22,11 +22,40 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates"
         },
         {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
           "lean": "Lean Right",
-          "title": "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally",
-          "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally"
+          "title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/us-consumer-confidence-slumps-december-anxiety-inflation-job-market/"
+        }
+      ]
+    },
+    {
+      "id": "gasoline-2026-12-20",
+      "date": "2026-12-21",
+      "topic": "Gas prices",
+      "chartId": "chart-gas",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+          "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Early holiday sales up 5 percent amid affordability concerns",
+          "url": "https://thehill.com/business/6297573-visa-holiday-spending-growth/"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Visa: Sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/visa-sales-5-far-holiday-season-falling-gas-prices-give-americans/"
         }
       ]
     },
@@ -36,18 +65,25 @@
       "topic": "Stock market",
       "headlines": [
         {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
-          "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers"
-        },
-        {
           "outletId": "cnbc",
           "outlet": "CNBC",
           "lean": "Lean Left",
           "title": "How wealthy investors use stock market volatility to save on taxes",
           "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
+        },
+        {
+          "outletId": "bbc",
+          "outlet": "BBC News",
+          "lean": "Center",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
+          "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/"
         }
       ]
     },
@@ -91,35 +127,6 @@
           "lean": "Right",
           "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
           "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts"
-        }
-      ]
-    },
-    {
-      "id": "gasoline-2026-12-20",
-      "date": "2026-12-20",
-      "topic": "Gas prices",
-      "chartId": "chart-gas",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
-          "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751"
-        },
-        {
-          "outletId": "newsweek",
-          "outlet": "Newsweek",
-          "lean": "Center",
-          "title": "Map Shows Gas Prices Across the US as Christmas Travel Chaos Predicted",
-          "url": "https://www.newsweek.com/gas-prices-map-states-christmas-travel-chaos-12844564"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Gas prices drop to $3.34 a gallon, lowest since March, White House memo hails",
-          "url": "https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails"
         }
       ]
     },

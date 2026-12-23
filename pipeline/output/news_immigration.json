@@ -2,6 +2,35 @@
   "asOf": "2026-12-22",
   "stories": [
     {
+      "id": "removals-2026-12-22",
+      "date": "2026-12-22",
+      "topic": "Deportations",
+      "chartId": "chart-removals",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Minneapolis mayor slams Trump's order to deport Somali refugees",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/jacob-frey-minneapolis-mayor-slams-donald-trumps-order-deport-somali/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Mullin: DHS to begin removing ‘ALL’ Somali refugees who do not self-deport",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4842990/markwayne-mullin-dhs-to-remove-all-illegal-somali-refugees/"
+        }
+      ]
+    },
+    {
       "id": "green_cards-2026-12-21",
       "date": "2026-12-21",
       "topic": "Green cards",
@@ -126,27 +155,6 @@
           "lean": "Lean Right",
           "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
           "url": "https://www.washingtontimes.com/news/2026/dec/14/judge-orders-trump-administration-remove-immigration-enforcement/"
-        }
-      ]
-    },
-    {
-      "id": "immigration_courts-2026-12-14",
-      "date": "2026-12-14",
-      "topic": "Immigration court rulings",
-      "headlines": [
-        {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
-          "url": "https://abcnews.com/Politics/wireStory/judge-orders-trump-administration-remove-immigration-enforcement-rules-138918762"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Judge rules Trump can't put immigration conditions on counterterrorism, emergency preparedness funds",
-          "url": "https://thehill.com/policy/energy-environment/6280296-trump-immigration-fema-grants/"
         }
       ]
     }

@@ -7,6 +7,13 @@
       "topic": "Nuclear, coal and renewables",
       "headlines": [
         {
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "This power plant is bigger than 3 nuclear reactors. Texas says it’s ‘portable’",
+          "url": "https://www.politico.com/news/2026/12/22/want-to-permit-a-power-plant-fast-in-texas-just-put-it-on-wheels-01225662"
+        },
+        {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
@@ -14,11 +21,11 @@
           "url": "https://thehill.com/policy/energy-environment/6295849-trump-burgum-interior-park-service-fish-and-wildlife-osmre/"
         },
         {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "India Deadly Coal Mine Blast Spurs Nationwide Safety Review",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-deadly-coal-mine-blast-spurs-nationwide-safety-review"
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Amazon inks deal to build fleet of small nuclear reactors in Pennsylvania",
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4841550/amazon-inks-deal-build-fleet-small-nuclear-reactors-pennsylvania/"
         }
       ]
     },
