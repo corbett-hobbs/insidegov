@@ -1,6 +1,34 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "stories": [
+    {
+      "id": "oil_markets-2026-12-22",
+      "date": "2026-12-22",
+      "topic": "Oil markets",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Trump says no ‘immediate situation’ requires military action in Cuba",
+          "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/"
+        }
+      ]
+    },
     {
       "id": "power_sources-2026-12-21",
       "date": "2026-12-21",
@@ -111,27 +139,6 @@
           "lean": "Center",
           "title": "Key Senate Republican pledges to hold Trump administration to promises on wind projects",
           "url": "https://thehill.com/policy/energy-environment/6289424-baaja-capito-permitting-reform-wind-energy/"
-        }
-      ]
-    },
-    {
-      "id": "drilling-2026-12-11",
-      "date": "2026-12-11",
-      "topic": "Drilling and pipelines",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
-          "url": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits"
-        },
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-          "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
         }
       ]
     }

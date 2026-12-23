@@ -1,9 +1,38 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "stories": [
     {
+      "id": "tariff.CHN-2026-12-21",
+      "date": "2026-12-21",
+      "topic": "Tariffs involving China",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "axios",
+          "outlet": "Axios",
+          "lean": "Lean Left",
+          "title": "House sends China chip sales crackdown to Trump's desk",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "EU Needs Targeted Approach on China Trade Curbs, Bundesbank Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-needs-targeted-approach-on-china-trade-curbs-bundesbank-says"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Trump signals veto on chip export controls as he warns of ‘large-scale trade war’",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843423/trump-chip-export-controls-trade-war/"
+        }
+      ]
+    },
+    {
       "id": "trade_deals-2026-12-21",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "topic": "Trade deals and talks",
       "headlines": [
         {
@@ -14,11 +43,11 @@
           "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
         },
         {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
-          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f"
+          "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
+          "url": "https://thehill.com/policy/energy-environment/6295107-colorado-water-pipeline-arkansas-valley-conduit-act-boebert-trump/"
         },
         {
           "outletId": "nypost",
@@ -26,35 +55,6 @@
           "lean": "Right",
           "title": "$200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
           "url": "https://nypost.com/2026/12/22/business/200m-nvidia-chip-heist-exposes-growing-weak-link-in-ai-supply-chain/"
-        }
-      ]
-    },
-    {
-      "id": "tariff.CHN-2026-12-21",
-      "date": "2026-12-21",
-      "topic": "Tariffs involving China",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "EU Needs Targeted Approach on China Trade Curbs, Bundesbank Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-needs-targeted-approach-on-china-trade-curbs-bundesbank-says"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "China, EU push back on new US chip export legislation",
-          "url": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/"
-        },
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "China vows retaliation for new U.S. curbs on exports of advanced computer chips",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/"
         }
       ]
     },
@@ -134,35 +134,6 @@
           "lean": "Center",
           "title": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
           "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit"
-        }
-      ]
-    },
-    {
-      "id": "trade_deficit-2026-12-08",
-      "date": "2026-12-08",
-      "topic": "Trade deficit",
-      "chartId": "trade-balance",
-      "headlines": [
-        {
-          "outletId": "bea",
-          "outlet": "Bureau of Economic Analysis",
-          "lean": "Data",
-          "title": "U.S. International Trade in Goods and Services, October 2026",
-          "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
-        },
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
-          "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "US Trade Deficit Widens as Technology Import Surge Continues",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues"
         }
       ]
     }

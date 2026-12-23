@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "stories": [
     {
       "id": "removals-2026-12-22",
@@ -15,18 +15,18 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
         },
         {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Minneapolis mayor slams Trump's order to deport Somali refugees",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/jacob-frey-minneapolis-mayor-slams-donald-trumps-order-deport-somali/"
-        },
-        {
           "outletId": "washingtonexaminer",
           "outlet": "Washington Examiner",
           "lean": "Lean Right",
           "title": "Mullin: DHS to begin removing ‘ALL’ Somali refugees who do not self-deport",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4842990/markwayne-mullin-dhs-to-remove-all-illegal-somali-refugees/"
+        },
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees"
         }
       ]
     },
