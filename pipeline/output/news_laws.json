@@ -1,6 +1,35 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "stories": [
+    {
+      "id": "new_laws-2026-12-22",
+      "date": "2026-12-22",
+      "topic": "Bills signed into law",
+      "chartId": "how-many-laws-does-congress-pass",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+        },
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Trump to sign first farm bill since 2018",
+          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+        }
+      ]
+    },
     {
       "id": "law.119-pub-155-2026-12-21",
       "date": "2026-12-21",
@@ -16,11 +45,11 @@
           "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
         },
         {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "House sends China chip sales crackdown to Trump's desk",
-          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump caught between Congress and China in high-stakes chip fight",
+          "url": "https://thehill.com/homenews/administration/6298447-trump-chip-export-bill-china/"
         },
         {
           "outletId": "foxnews",

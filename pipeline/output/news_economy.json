@@ -1,32 +1,25 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "stories": [
     {
-      "id": "inflation-2026-12-21",
+      "id": "mortgage-2026-12-22",
       "date": "2026-12-22",
-      "topic": "Inflation",
-      "chartId": "chart-infl",
+      "topic": "Mortgage rates",
+      "chartId": "chart-mort",
       "headlines": [
         {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
           "lean": "Center",
-          "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates"
+          "title": "KB Home Sales Fall as Housing Market Worsens",
+          "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a?mod=pls_whats_news_us_business_f"
         },
         {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/us-consumer-confidence-slumps-december-anxiety-inflation-job-market/"
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
+          "url": "https://nypost.com/2026/12/23/business/new-home-sales-plunge-11-to-4-year-low-as-high-mortgage-rates-keep-market-in-slump/"
         }
       ]
     },
@@ -51,11 +44,40 @@
           "url": "https://thehill.com/business/6297573-visa-holiday-spending-growth/"
         },
         {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Holiday spending posts surprise jump as shoppers skip air travel, get relief from falling gas prices",
+          "url": "https://nypost.com/2026/12/22/business/holiday-spending-posts-surprise-jump-as-shoppers-skip-air-travel-get-relief-from-falling-gas-prices/"
+        }
+      ]
+    },
+    {
+      "id": "inflation-2026-12-21",
+      "date": "2026-12-21",
+      "topic": "Inflation",
+      "chartId": "chart-infl",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
           "lean": "Lean Right",
-          "title": "Visa: Sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/visa-sales-5-far-holiday-season-falling-gas-prices-give-americans/"
+          "title": "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally",
+          "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally"
         }
       ]
     },
@@ -127,35 +149,6 @@
           "lean": "Right",
           "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
           "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts"
-        }
-      ]
-    },
-    {
-      "id": "gdp-2026-12-20",
-      "date": "2026-12-20",
-      "topic": "Economic growth",
-      "chartId": "chart-gdp",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-          "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "Baltics Press EU on Defense Costs, Saying They Spend 7% of GDP",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/baltics-press-eu-on-defense-costs-saying-they-spend-7-of-gdp"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Combined income of US workers falls below 50% of GDP for first time since Great Depression",
-          "url": "https://nypost.com/2026/12/20/us-news/combined-income-of-us-workers-falls-below-50-of-gdp-for-first-time-since-great-depression/"
         }
       ]
     }
