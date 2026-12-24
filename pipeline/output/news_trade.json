@@ -1,6 +1,28 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "stories": [
+    {
+      "id": "tariff.all-2026-12-22",
+      "date": "2026-12-22",
+      "topic": "Tariffs",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump imposes 100 percent tariff on coal used in steelmaking",
+          "url": "https://thehill.com/policy/energy-environment/6296842-trump-announces-anthracite-coal-tariffs/"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Navarro calls tariffs Trump's 'greatest legacy' after coal duty",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/peter-navarro-calls-tariffs-trumps-greatest-legacy-coal-duty/"
+        }
+      ]
+    },
     {
       "id": "tariff.CHN-2026-12-21",
       "date": "2026-12-21",
@@ -55,35 +77,6 @@
           "lean": "Right",
           "title": "$200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
           "url": "https://nypost.com/2026/12/22/business/200m-nvidia-chip-heist-exposes-growing-weak-link-in-ai-supply-chain/"
-        }
-      ]
-    },
-    {
-      "id": "tariff.all-2026-12-18",
-      "date": "2026-12-18",
-      "topic": "Tariffs",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Judge orders Trump administration to reinstate grants in blue state",
-          "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Trump optimistic he’ll get trade deals with Canada and China before January deadlines",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4840191/trump-optimistic-trade-deals-canada-china-january-deadlines/"
         }
       ]
     },
