@@ -2,6 +2,35 @@
   "asOf": "2026-12-23",
   "stories": [
     {
+      "id": "inflation-2026-12-21",
+      "date": "2026-12-22",
+      "topic": "Inflation",
+      "chartId": "chart-infl",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/us-consumer-confidence-slumps-december-anxiety-inflation-job-market/"
+        }
+      ]
+    },
+    {
       "id": "mortgage-2026-12-22",
       "date": "2026-12-22",
       "topic": "Mortgage rates",
@@ -13,6 +42,13 @@
           "lean": "Center",
           "title": "KB Home Sales Fall as Housing Market Worsens",
           "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "New home sales hit 4-year low as Democrats prepare to take over Congress",
+          "url": "https://thehill.com/business/6299768-new-home-sales-four-year-low/"
         },
         {
           "outletId": "nypost",
@@ -44,40 +80,11 @@
           "url": "https://thehill.com/business/6297573-visa-holiday-spending-growth/"
         },
         {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Holiday spending posts surprise jump as shoppers skip air travel, get relief from falling gas prices",
-          "url": "https://nypost.com/2026/12/22/business/holiday-spending-posts-surprise-jump-as-shoppers-skip-air-travel-get-relief-from-falling-gas-prices/"
-        }
-      ]
-    },
-    {
-      "id": "inflation-2026-12-21",
-      "date": "2026-12-21",
-      "topic": "Inflation",
-      "chartId": "chart-infl",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates"
-        },
-        {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
           "lean": "Lean Right",
-          "title": "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally",
-          "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally"
+          "title": "Visa: Sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/visa-sales-5-far-holiday-season-falling-gas-prices-give-americans/"
         }
       ]
     },

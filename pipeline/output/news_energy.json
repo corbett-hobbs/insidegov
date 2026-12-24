@@ -7,11 +7,11 @@
       "topic": "Oil markets",
       "headlines": [
         {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Mexico warns against military action in Cuba amid U.S. pressure",
+          "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
         },
         {
           "outletId": "wsj",
