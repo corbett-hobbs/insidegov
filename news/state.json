@@ -4,8 +4,8 @@
     "indicators-freshness.yml": {
       "release": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
       "since": "2026-12-23T17:10:48.496Z",
-      "at": "2026-12-24T11:21:10.044Z",
-      "count": 4
+      "at": "2026-12-24T18:38:41.072Z",
+      "count": 5
     }
   },
   "laws": {
@@ -27,7 +27,7 @@
         "wsj"
       ],
       "first": "2026-11-16",
-      "last": "2026-12-22"
+      "last": "2026-12-24"
     },
     "119-pub-43": {
       "outlets": [
