@@ -1,5 +1,5 @@
 {
-  "head": {"fetched_at":"2026-10-30T19:11:59.642Z","series":{"id":"GFDEGDQ188S","title":"Federal Debt: Total Public Debt as Percent of Gross Domestic Product","units":"Percent of GDP","frequency":"Quarterly","seasonal_adjustment":"Seasonally Adjusted","observation_start":"1966-01-01","observation_end":"2026-04-01","last_updated":"2026-10-28 19:22:23-05","notes":"Federal Debt: Total Public Debt as Percent of Gross Domestic Product (GFDEGDQ188S) (https://fred.stlouisfed.org/series/GFDEGDQ188S) was first constructed by the Federal Reserve Bank of St. Louis in October 2012. It is calculated using Federal Government Debt: Total Public Debt (GFDEBTN) (https://fred.stlouisfed.org/series/GFDEBTN) and Gross Domestic Product, 1 Decimal (GDP) (https://fred.stlouisfed.org/series/GDP): GFDEGDQ188S = ((GFDEBTN/1000)/GDP)*100 GFDEBTN/1000 transforms GFDEBTN from millions of dollars to billions of dollars."}},
+  "head": {"fetched_at":"2026-12-24T23:26:44.587Z","series":{"id":"GFDEGDQ188S","title":"Federal Debt: Total Public Debt as Percent of Gross Domestic Product","units":"Percent of GDP","frequency":"Quarterly","seasonal_adjustment":"Seasonally Adjusted","observation_start":"1966-01-01","observation_end":"2026-07-01","last_updated":"2026-12-23 08:02:57-06","notes":"Federal Debt: Total Public Debt as Percent of Gross Domestic Product (GFDEGDQ188S) (https://fred.stlouisfed.org/series/GFDEGDQ188S) was first constructed by the Federal Reserve Bank of St. Louis in October 2012. It is calculated using Federal Government Debt: Total Public Debt (GFDEBTN) (https://fred.stlouisfed.org/series/GFDEBTN) and Gross Domestic Product, 1 Decimal (GDP) (https://fred.stlouisfed.org/series/GDP): GFDEGDQ188S = ((GFDEBTN/1000)/GDP)*100 GFDEBTN/1000 transforms GFDEBTN from millions of dollars to billions of dollars."}},
   "observations": [
     ["1966-01-01","40.33999"],
     ["1966-04-01","39.26763"],
@@ -242,6 +242,7 @@
     ["2025-07-01","120.70865"],
     ["2025-10-01","122.41233"],
     ["2026-01-01","122.43805"],
-    ["2026-04-01","121.18773"]
+    ["2026-04-01","121.18773"],
+    ["2026-07-01","121.48319"]
   ]
 }
