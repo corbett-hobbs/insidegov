@@ -88,34 +88,6 @@
       ]
     },
     {
-      "id": "trade_deals-2026-12-17",
-      "date": "2026-12-18",
-      "topic": "Trade deals and talks",
-      "headlines": [
-        {
-          "outletId": "politico",
-          "outlet": "Politico",
-          "lean": "Lean Left",
-          "title": "House sets Monday votes on chip export controls amid Nvidia scandal",
-          "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
-        },
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "House passes bill banning prediction market wagers on death, military operations",
-          "url": "https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/"
-        }
-      ]
-    },
-    {
       "id": "trade_deficit-2026-12-18",
       "date": "2026-12-18",
       "topic": "Trade deficit",
@@ -134,6 +106,34 @@
           "lean": "Center",
           "title": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
           "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit"
+        }
+      ]
+    },
+    {
+      "id": "trade_deals-2026-12-17",
+      "date": "2026-12-17",
+      "topic": "Trade deals and talks",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+        },
+        {
+          "outletId": "politico",
+          "outlet": "Politico",
+          "lean": "Lean Left",
+          "title": "House sets Monday votes on chip export controls amid Nvidia scandal",
+          "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+        },
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
         }
       ]
     }
