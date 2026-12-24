@@ -1,5 +1,5 @@
 {
-  "head": {"fetched_at":"2026-10-16T21:34:25.068Z","series":{"id":"GFDEBTN","title":"Federal Debt: Total Public Debt","units":"Millions of Dollars","frequency":"Quarterly, End of Period","seasonal_adjustment":"Not Seasonally Adjusted","observation_start":"1966-01-01","observation_end":"2026-04-01","last_updated":"2026-10-01 09:22:21-05","notes":""}},
+  "head": {"fetched_at":"2026-12-24T23:26:45.586Z","series":{"id":"GFDEBTN","title":"Federal Debt: Total Public Debt","units":"Millions of Dollars","frequency":"Quarterly, End of Period","seasonal_adjustment":"Not Seasonally Adjusted","observation_start":"1966-01-01","observation_end":"2026-07-01","last_updated":"2026-12-17 15:01:25-06","notes":""}},
   "observations": [
     ["1966-01-01","320999"],
     ["1966-04-01","316097"],
@@ -242,6 +242,7 @@
     ["2025-07-01","37637552.59555763"],
     ["2025-10-01","38514009.0"],
     ["2026-01-01","39065421.0"],
-    ["2026-04-01","39462398.0"]
+    ["2026-04-01","39462398.0"],
+    ["2026-07-01","40171825"]
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "head": {"fetched_at":"2026-10-30T19:11:59.162Z","series":{"id":"FYGFGDQ188S","title":"Federal Debt Held by the Public as Percent of Gross Domestic Product","units":"Percent of GDP","frequency":"Quarterly","seasonal_adjustment":"Seasonally Adjusted","observation_start":"1970-01-01","observation_end":"2026-04-01","last_updated":"2026-10-28 19:22:23-05","notes":"Federal Debt Held by the Public as Percent of Gross Domestic Product (FYGFGDQ188S) (https://fred.stlouisfed.org/series/FYGFGDQ188S) was first constructed by the Federal Reserve Bank of St. Louis in October 2012. It is calculated using Federal Debt Held by the Public (FYGFDPUN) (https://fred.stlouisfed.org/series/FYGFDPUN) and Gross Domestic Product, 1 Decimal (GDP) (https://fred.stlouisfed.org/series/GDP): FYGFGDQ188S = ((FYGFDPUN/1000)/GDP)*100 FYGFDPUN/1000 transforms FYGFDPUN from millions of dollars to billions of dollars."}},
+  "head": {"fetched_at":"2026-12-24T23:26:44.272Z","series":{"id":"FYGFGDQ188S","title":"Federal Debt Held by the Public as Percent of Gross Domestic Product","units":"Percent of GDP","frequency":"Quarterly","seasonal_adjustment":"Seasonally Adjusted","observation_start":"1970-01-01","observation_end":"2026-07-01","last_updated":"2026-12-23 08:02:53-06","notes":"Federal Debt Held by the Public as Percent of Gross Domestic Product (FYGFGDQ188S) (https://fred.stlouisfed.org/series/FYGFGDQ188S) was first constructed by the Federal Reserve Bank of St. Louis in October 2012. It is calculated using Federal Debt Held by the Public (FYGFDPUN) (https://fred.stlouisfed.org/series/FYGFDPUN) and Gross Domestic Product, 1 Decimal (GDP) (https://fred.stlouisfed.org/series/GDP): FYGFGDQ188S = ((FYGFDPUN/1000)/GDP)*100 FYGFDPUN/1000 transforms FYGFDPUN from millions of dollars to billions of dollars."}},
   "observations": [
     ["1970-01-01","26.71366"],
     ["1970-04-01","25.75702"],
@@ -226,6 +226,7 @@
     ["2025-07-01","97.17063"],
     ["2025-10-01","98.119"],
     ["2026-01-01","98.58503"],
-    ["2026-04-01","97.36667"]
+    ["2026-04-01","97.36667"],
+    ["2026-07-01","98.11983"]
   ]
 }
