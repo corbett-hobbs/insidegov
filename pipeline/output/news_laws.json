@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "stories": [
     {
       "id": "law.119-pub-159-2026-12-23",
@@ -16,11 +16,11 @@
           "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial"
         },
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "UAE investors pull stake in Trump family crypto company",
-          "url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/"
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "UAE official ditches stake in Trump family crypto company: Report",
+          "url": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/"
         },
         {
           "outletId": "nypost",
@@ -52,11 +52,11 @@
           "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/"
         },
         {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
           "lean": "Lean Right",
-          "title": "Donald Trump signs order making states repay SNAP benefits lost to fraud, negligence",
-          "url": "https://www.washingtontimes.com/news/2026/dec/23/donald-trump-signs-order-making-states-repay-snap-benefits-lost-fraud/"
+          "title": "Trump to sign executive order on SNAP enforcement",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843783/trump-executive-order-snap-enforcement/"
         }
       ]
     },

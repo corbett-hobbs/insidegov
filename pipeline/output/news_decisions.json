@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "stories": [
     {
       "id": "ruling-2026-12-15",
@@ -24,24 +24,24 @@
       ]
     },
     {
-      "id": "ruling-2026-12-09",
-      "date": "2026-12-09",
+      "id": "ruling-2026-12-10",
+      "date": "2026-12-10",
       "topic": "Supreme Court rulings",
       "chartId": "how-many-cases-does-the-court-decide",
       "headlines": [
         {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "Supreme Court revives a video privacy case against Paramount-owned website",
-          "url": "https://abcnews.com/US/wireStory/supreme-court-revives-video-privacy-case-paramount-owned-138800443"
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Trump administration asks Supreme Court to strike federal court’s revival of TPS for Venezuela",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4830535/trump-administration-supreme-court-court-revival-tps-venezuela/"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
-          "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/"
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
+          "url": "https://www.foxnews.com/politics/trump-administration-asks-supreme-court-block-9th-circuit-ruling-restoring-venezuelan-tps"
         }
       ]
     }

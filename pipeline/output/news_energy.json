@@ -1,17 +1,38 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "stories": [
+    {
+      "id": "emissions_rules-2026-12-23",
+      "date": "2026-12-23",
+      "topic": "Emissions rules",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump administration to scrap rules around preventing methane emissions",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump administration appeals ruling blocking strict Medicaid work rules for 'medically frail'",
+          "url": "https://thehill.com/policy/healthcare/6300332-trump-appeals-medicaid-work-rule/"
+        }
+      ]
+    },
     {
       "id": "oil_markets-2026-12-22",
       "date": "2026-12-22",
       "topic": "Oil markets",
       "headlines": [
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
+          "outletId": "cnbc",
+          "outlet": "CNBC",
           "lean": "Lean Left",
-          "title": "Mexico warns against military action in Cuba amid U.S. pressure",
-          "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
+          "title": "Trump says 'no immediate plan' for new military action against Iran",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
         },
         {
           "outletId": "wsj",
@@ -21,11 +42,11 @@
           "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f"
         },
         {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Trump says no ‘immediate situation’ requires military action in Cuba",
-          "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/"
+          "outletId": "bbc",
+          "outlet": "BBC News",
+          "lean": "Center",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -118,27 +139,6 @@
           "lean": "Lean Right",
           "title": "Trump EPA finalizes rollback of Biden truck emissions rules, claiming $18 billion in savings",
           "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4839590/epa-finalizes-rollback-biden-truck-emissions-rules/"
-        }
-      ]
-    },
-    {
-      "id": "power_sources-2026-12-17",
-      "date": "2026-12-17",
-      "topic": "Nuclear, coal and renewables",
-      "headlines": [
-        {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
-          "url": "https://abcnews.com/US/wireStory/senate-confirms-100-trump-nominees-republican-majoritys-final-139069975"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Key Senate Republican pledges to hold Trump administration to promises on wind projects",
-          "url": "https://thehill.com/policy/energy-environment/6289424-baaja-capito-permitting-reform-wind-energy/"
         }
       ]
     }
