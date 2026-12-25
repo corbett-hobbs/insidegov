@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "stories": [
     {
       "id": "tariff.all-2026-12-22",
@@ -31,6 +31,34 @@
       ]
     },
     {
+      "id": "trade_deals-2026-12-21",
+      "date": "2026-12-22",
+      "topic": "Trade deals and talks",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "$200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+          "url": "https://nypost.com/2026/12/22/business/200m-nvidia-chip-heist-exposes-growing-weak-link-in-ai-supply-chain/"
+        }
+      ]
+    },
+    {
       "id": "tariff.CHN-2026-12-21",
       "date": "2026-12-21",
       "topic": "Tariffs involving China",
@@ -56,34 +84,6 @@
           "lean": "Lean Right",
           "title": "Trump signals veto on chip export controls as he warns of ‘large-scale trade war’",
           "url": "https://www.washingtonexaminer.com/news/white-house/4843423/trump-chip-export-controls-trade-war/"
-        }
-      ]
-    },
-    {
-      "id": "trade_deals-2026-12-21",
-      "date": "2026-12-21",
-      "topic": "Trade deals and talks",
-      "headlines": [
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
-          "url": "https://thehill.com/policy/energy-environment/6295107-colorado-water-pipeline-arkansas-valley-conduit-act-boebert-trump/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "$200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-          "url": "https://nypost.com/2026/12/22/business/200m-nvidia-chip-heist-exposes-growing-weak-link-in-ai-supply-chain/"
         }
       ]
     },
@@ -129,11 +129,11 @@
           "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
         },
         {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
           "lean": "Lean Left",
-          "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
+          "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
+          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
         }
       ]
     }
