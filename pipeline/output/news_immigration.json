@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "stories": [
     {
       "id": "enforcement-2026-12-24",
@@ -21,11 +21,11 @@
           "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html"
         },
         {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-          "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Federal judge orders ICE to share detainees’ locations",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4844667/federal-judge-orders-ice-share-detainees-locations/"
         }
       ]
     },

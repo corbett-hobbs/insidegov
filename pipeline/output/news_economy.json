@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "stories": [
     {
       "id": "diesel-2026-12-24",
@@ -123,11 +123,11 @@
           "url": "https://thehill.com/business/6299768-new-home-sales-four-year-low/"
         },
         {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
-          "url": "https://nypost.com/2026/12/23/business/new-home-sales-plunge-11-to-4-year-low-as-high-mortgage-rates-keep-market-in-slump/"
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Average U.S. 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/"
         }
       ]
     },
