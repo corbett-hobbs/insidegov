@@ -15,6 +15,13 @@
           "url": "https://thehill.com/policy/energy-environment/6296842-trump-announces-anthracite-coal-tariffs/"
         },
         {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Trump signs tariff on anthracite coal imports, saying US coal mines will ‘boom’",
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844594/trump-signs-tariff-anthracite-coal-imports-us-mining-boom/"
+        },
+        {
           "outletId": "washingtontimes",
           "outlet": "Washington Times",
           "lean": "Lean Right",
@@ -108,18 +115,18 @@
       "topic": "Trade deals and talks",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
-        },
-        {
           "outletId": "politico",
           "outlet": "Politico",
           "lean": "Lean Left",
           "title": "House sets Monday votes on chip export controls amid Nvidia scandal",
           "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+        },
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
         },
         {
           "outletId": "cnbc",

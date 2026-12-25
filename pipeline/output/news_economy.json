@@ -8,6 +8,13 @@
       "chartId": "chart-diesel",
       "headlines": [
         {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Diesel prices dip below $5 for the first time since July",
+          "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
+        },
+        {
           "outletId": "abcnews",
           "outlet": "ABC News",
           "lean": "Lean Left",
@@ -20,13 +27,27 @@
           "lean": "Center",
           "title": "US Diesel Falls Below $5 a Gallon for First Time Since July",
           "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july"
+        }
+      ]
+    },
+    {
+      "id": "budget_taxes-2026-12-22",
+      "date": "2026-12-22",
+      "topic": "Federal budget and taxes",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+          "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html"
         },
         {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "U.N. deadlock forces caretaker secretary-general for first time since 1961",
-          "url": "https://www.washingtontimes.com/news/2026/dec/24/un-deadlock-forces-caretaker-secretary-general-first-time-since-1961/"
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump administration limits tax credits for some immigrants",
+          "url": "https://thehill.com/business/6298227-irs-restricts-migrant-tax-credits/"
         }
       ]
     },
@@ -136,34 +157,6 @@
           "lean": "Lean Right",
           "title": "Visa: Sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
           "url": "https://www.washingtontimes.com/news/2026/dec/22/visa-sales-5-far-holiday-season-falling-gas-prices-give-americans/"
-        }
-      ]
-    },
-    {
-      "id": "markets-2026-12-21",
-      "date": "2026-12-21",
-      "topic": "Stock market",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "How wealthy investors use stock market volatility to save on taxes",
-          "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
-        },
-        {
-          "outletId": "bbc",
-          "outlet": "BBC News",
-          "lean": "Center",
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-          "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/"
         }
       ]
     }
