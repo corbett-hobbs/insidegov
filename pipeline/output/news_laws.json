@@ -33,16 +33,16 @@
     },
     {
       "id": "new_laws-2026-12-22",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "topic": "Bills signed into law",
       "chartId": "how-many-laws-does-congress-pass",
       "headlines": [
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
+          "outletId": "nytimes",
+          "outlet": "New York Times",
           "lean": "Lean Left",
-          "title": "Trump to sign first farm bill since 2018",
-          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+          "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
         },
         {
           "outletId": "thehill",
