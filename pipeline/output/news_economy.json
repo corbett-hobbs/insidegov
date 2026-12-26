@@ -15,11 +15,11 @@
           "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
         },
         {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-          "url": "https://abcnews.com/US/wireStory/set-give-final-approval-catherine-pollard-caretaker-secretary-139152780"
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Diesel below $5 for first time in months",
+          "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
         },
         {
           "outletId": "bloomberg",
