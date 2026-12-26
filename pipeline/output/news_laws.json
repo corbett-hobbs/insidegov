@@ -1,6 +1,36 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-26",
   "stories": [
+    {
+      "id": "law.119-pub-155-2026-12-25",
+      "date": "2026-12-25",
+      "topic": "Bipartisan American Affordability and Jobs Act",
+      "chartId": "how-many-laws-does-congress-pass",
+      "groupId": "energy-environment",
+      "headlines": [
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+          "url": "https://apnews.com/article/cuba-us-military-intervention-trinidad-tobago-eb5683c09e9a1ed46214485b076d087e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "pbsnewshour",
+          "outlet": "PBS NewsHour",
+          "lean": "Lean Left",
+          "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+          "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+          "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/"
+        }
+      ]
+    },
     {
       "id": "law.119-pub-159-2026-12-23",
       "date": "2026-12-23",
@@ -62,7 +92,7 @@
     },
     {
       "id": "law.119-pub-155-2026-12-21",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "topic": "Bipartisan American Affordability and Jobs Act",
       "chartId": "how-many-laws-does-congress-pass",
       "groupId": "energy-environment",
@@ -82,41 +112,11 @@
           "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/"
         },
         {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
+          "outletId": "nypost",
+          "outlet": "New York Post",
           "lean": "Right",
-          "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-          "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"
-        }
-      ]
-    },
-    {
-      "id": "law.119-pub-155-2026-12-16",
-      "date": "2026-12-17",
-      "topic": "Bipartisan American Affordability and Jobs Act",
-      "chartId": "how-many-laws-does-congress-pass",
-      "groupId": "energy-environment",
-      "headlines": [
-        {
-          "outletId": "politico",
-          "outlet": "Politico",
-          "lean": "Lean Left",
-          "title": "Lutnick to senators: Commerce ‘augmented and enhanced’ chip export controls",
-          "url": "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
-          "url": "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Lutnick tells Congress that Commerce Department ‘enhanced’ chip export controls",
-          "url": "https://www.washingtonexaminer.com/news/senate/4837532/lutnick-congress-enhanced-chip-export-controls/"
+          "title": "Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
+          "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
         }
       ]
     },
