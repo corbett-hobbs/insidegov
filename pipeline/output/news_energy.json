@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-26",
   "stories": [
     {
       "id": "emissions_rules-2026-12-23",
@@ -42,11 +42,11 @@
           "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f"
         },
         {
-          "outletId": "bbc",
-          "outlet": "BBC News",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+          "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
+          "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
         }
       ]
     },
