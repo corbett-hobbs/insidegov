@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "stories": [
     {
       "id": "enforcement-2026-12-24",
@@ -43,18 +43,18 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
         },
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
-        },
-        {
           "outletId": "washingtonexaminer",
           "outlet": "Washington Examiner",
           "lean": "Lean Right",
           "title": "Biden-appointed judge blocks Trump administration from mass deporting Somali refugees",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4843824/biden-appointed-judge-blocks-trump-administration-mass-deporting-somali-refugees/"
+        },
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
+          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees"
         }
       ]
     },

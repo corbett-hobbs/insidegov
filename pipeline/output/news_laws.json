@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "stories": [
     {
       "id": "law.119-pub-155-2026-12-25",
@@ -9,11 +9,11 @@
       "groupId": "energy-environment",
       "headlines": [
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
           "lean": "Lean Left",
-          "title": "U.S. lawmakers warn Trump against military action in Cuba",
-          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+          "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
         },
         {
           "outletId": "thehill",
