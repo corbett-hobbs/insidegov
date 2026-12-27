@@ -3,24 +3,17 @@
   "stories": [
     {
       "id": "law.119-pub-155-2026-12-25",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "topic": "Bipartisan American Affordability and Jobs Act",
       "chartId": "how-many-laws-does-congress-pass",
       "groupId": "energy-environment",
       "headlines": [
         {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
           "lean": "Lean Left",
-          "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
-          "url": "https://apnews.com/article/cuba-us-military-intervention-trinidad-tobago-eb5683c09e9a1ed46214485b076d087e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "outletId": "pbsnewshour",
-          "outlet": "PBS NewsHour",
-          "lean": "Lean Left",
-          "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-          "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+          "title": "U.S. lawmakers warn Trump against military action in Cuba",
+          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
         },
         {
           "outletId": "thehill",
@@ -28,6 +21,13 @@
           "lean": "Center",
           "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
           "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Lawmakers from both parties oppose military operation against Cuba",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/"
         }
       ]
     },
@@ -92,17 +92,17 @@
     },
     {
       "id": "law.119-pub-155-2026-12-21",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "topic": "Bipartisan American Affordability and Jobs Act",
       "chartId": "how-many-laws-does-congress-pass",
       "groupId": "energy-environment",
       "headlines": [
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
           "lean": "Lean Left",
-          "title": "Trump to sign first farm bill since 2018",
-          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+          "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
+          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
         },
         {
           "outletId": "thehill",

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "stories": [
     {
       "id": "enforcement-2026-12-24",
@@ -50,11 +50,11 @@
           "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
         },
         {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
-          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees"
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Biden-appointed judge blocks Trump administration from mass deporting Somali refugees",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4843824/biden-appointed-judge-blocks-trump-administration-mass-deporting-somali-refugees/"
         }
       ]
     },

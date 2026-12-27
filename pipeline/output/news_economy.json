@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "stories": [
     {
       "id": "diesel-2026-12-24",
@@ -15,18 +15,18 @@
           "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Diesel below $5 for first time in months",
-          "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
-        },
-        {
           "outletId": "bloomberg",
           "outlet": "Bloomberg",
           "lean": "Center",
           "title": "US Diesel Falls Below $5 a Gallon for First Time Since July",
           "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Diesel below $5 for first time in months",
+          "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
         }
       ]
     },
