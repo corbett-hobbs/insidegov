@@ -1,3775 +1,3775 @@
 {
   "source": "https://wikimedia.org/api/rest_v1/metrics/pageviews",
   "agent": "user",
-  "start": "2026-09-21",
-  "end": "2026-12-19",
+  "start": "2026-09-28",
+  "end": "2026-12-26",
   "days": 90,
-  "fetched_at": "2026-12-21",
+  "fetched_at": "2026-12-28",
   "rows": [
     {
       "id": "A000055",
       "title": "Robert Aderholt",
       "median": 100,
-      "total": 10871,
+      "total": 10824,
       "redirects": 5
     },
     {
       "id": "A000148",
       "title": "Jake Auchincloss",
       "median": 397,
-      "total": 49593,
+      "total": 49213,
       "redirects": 0
     },
     {
       "id": "A000369",
       "title": "Mark Amodei",
       "median": 167,
-      "total": 20849,
+      "total": 20777,
       "redirects": 5
     },
     {
       "id": "A000370",
       "title": "Alma Adams",
-      "median": 126,
-      "total": 15376,
+      "median": 130,
+      "total": 15808,
       "redirects": 3
     },
     {
       "id": "A000371",
       "title": "Pete Aguilar",
       "median": 238,
-      "total": 34406,
+      "total": 34901,
       "redirects": 3
     },
     {
       "id": "A000372",
       "title": "Rick Allen (politician)",
       "median": 64,
-      "total": 7331,
+      "total": 7329,
       "redirects": 2
     },
     {
       "id": "A000375",
       "title": "Jodey Arrington",
-      "median": 92,
-      "total": 9621,
+      "median": 95,
+      "total": 9682,
       "redirects": 2
     },
     {
       "id": "A000379",
       "title": "Mark Alford",
-      "median": 96,
-      "total": 11300,
+      "median": 88,
+      "total": 11047,
       "redirects": 1
     },
     {
       "id": "A000380",
       "title": "Gabe Amo",
       "median": 123,
-      "total": 15926,
+      "total": 15890,
       "redirects": 4
     },
     {
       "id": "A000381",
       "title": "Yassamin Ansari",
-      "median": 455,
-      "total": 108469,
+      "median": 493,
+      "total": 109218,
       "redirects": 1
     },
     {
       "id": "A000382",
       "title": "Angela Alsobrooks",
-      "median": 587,
-      "total": 114544,
+      "median": 543,
+      "total": 113854,
       "redirects": 5
     },
     {
       "id": "A000383",
       "title": "Alan Armstrong",
-      "median": 492,
-      "total": 65018,
+      "median": 478,
+      "total": 64481,
       "redirects": 4
     },
     {
       "id": "B000490",
       "title": "Sanford Bishop",
       "median": 120,
-      "total": 14311,
+      "total": 14297,
       "redirects": 8
     },
     {
       "id": "B000668",
       "title": "Cliff Bentz",
       "median": 75,
-      "total": 8794,
+      "total": 8758,
       "redirects": 0
     },
     {
       "id": "B000740",
       "title": "Stephanie Bice",
-      "median": 200,
-      "total": 20880,
+      "median": 197,
+      "total": 20542,
       "redirects": 4
     },
     {
       "id": "B000825",
       "title": "Lauren Boebert",
-      "median": 2169,
-      "total": 711223,
+      "median": 2143,
+      "total": 774939,
       "redirects": 11
     },
     {
       "id": "B001230",
       "title": "Tammy Baldwin",
-      "median": 597,
-      "total": 84691,
+      "median": 585,
+      "total": 84567,
       "redirects": 10
     },
     {
       "id": "B001236",
       "title": "John Boozman",
-      "median": 293,
-      "total": 34979,
+      "median": 314,
+      "total": 35678,
       "redirects": 8
     },
     {
       "id": "B001243",
       "title": "Marsha Blackburn",
-      "median": 1887,
-      "total": 294954,
+      "median": 1832,
+      "total": 291134,
       "redirects": 10
     },
     {
       "id": "B001257",
       "title": "Gus Bilirakis",
-      "median": 134,
-      "total": 13531,
+      "median": 126,
+      "total": 12324,
       "redirects": 3
     },
     {
       "id": "B001260",
       "title": "Vern Buchanan",
-      "median": 104,
-      "total": 10398,
+      "median": 102,
+      "total": 10242,
       "redirects": 4
     },
     {
       "id": "B001261",
       "title": "John Barrasso",
-      "median": 506,
-      "total": 74301,
+      "median": 491,
+      "total": 72998,
       "redirects": 19
     },
     {
       "id": "B001267",
       "title": "Michael Bennet",
-      "median": 603,
-      "total": 70507,
-      "redirects": 15
+      "median": 599,
+      "total": 70257,
+      "redirects": 14
     },
     {
       "id": "B001277",
       "title": "Richard Blumenthal",
-      "median": 1071,
-      "total": 138008,
+      "median": 1066,
+      "total": 137975,
       "redirects": 10
     },
     {
       "id": "B001278",
       "title": "Suzanne Bonamici",
       "median": 104,
-      "total": 10828,
+      "total": 10868,
       "redirects": 3
     },
     {
       "id": "B001281",
       "title": "Joyce Beatty",
-      "median": 141,
-      "total": 17658,
+      "median": 136,
+      "total": 16222,
       "redirects": 8
     },
     {
       "id": "B001282",
       "title": "Andy Barr",
-      "median": 874,
-      "total": 149507,
+      "median": 895,
+      "total": 149391,
       "redirects": 13
     },
     {
       "id": "B001285",
       "title": "Julia Brownley",
-      "median": 79,
-      "total": 15893,
+      "median": 81,
+      "total": 16042,
       "redirects": 3
     },
     {
       "id": "B001287",
       "title": "Ami Bera",
       "median": 188,
-      "total": 27392,
+      "total": 27597,
       "redirects": 5
     },
     {
       "id": "B001288",
       "title": "Cory Booker",
-      "median": 2356,
-      "total": 287626,
+      "median": 2263,
+      "total": 281581,
       "redirects": 7
     },
     {
       "id": "B001291",
       "title": "Brian Babin",
       "median": 74,
-      "total": 8275,
+      "total": 8245,
       "redirects": 5
     },
     {
       "id": "B001292",
       "title": "Don Beyer",
-      "median": 215,
-      "total": 27830,
+      "median": 209,
+      "total": 26620,
       "redirects": 13
     },
     {
       "id": "B001295",
       "title": "Mike Bost",
       "median": 112,
-      "total": 12765,
+      "total": 13404,
       "redirects": 5
     },
     {
       "id": "B001296",
       "title": "Brendan Boyle",
-      "median": 211,
-      "total": 33110,
+      "median": 216,
+      "total": 33556,
       "redirects": 3
     },
     {
       "id": "B001298",
       "title": "Don Bacon",
-      "median": 517,
-      "total": 59826,
+      "median": 539,
+      "total": 61882,
       "redirects": 4
     },
     {
       "id": "B001299",
       "title": "Jim Banks",
-      "median": 296,
-      "total": 55276,
+      "median": 304,
+      "total": 55875,
       "redirects": 4
     },
     {
       "id": "B001300",
       "title": "Nanette Barragán",
-      "median": 84,
-      "total": 9082,
+      "median": 85,
+      "total": 9213,
       "redirects": 6
     },
     {
       "id": "B001301",
       "title": "Jack Bergman",
       "median": 140,
-      "total": 15855,
+      "total": 15444,
       "redirects": 3
     },
     {
       "id": "B001302",
       "title": "Andy Biggs",
       "median": 596,
-      "total": 72046,
+      "total": 70635,
       "redirects": 4
     },
     {
       "id": "B001303",
       "title": "Lisa Blunt Rochester",
-      "median": 466,
-      "total": 77225,
+      "median": 471,
+      "total": 77837,
       "redirects": 7
     },
     {
       "id": "B001305",
       "title": "Ted Budd",
       "median": 522,
-      "total": 73469,
+      "total": 73752,
       "redirects": 7
     },
     {
       "id": "B001306",
       "title": "Troy Balderson",
       "median": 67,
-      "total": 7168,
+      "total": 7126,
       "redirects": 3
     },
     {
       "id": "B001307",
       "title": "Jim Baird (politician)",
       "median": 87,
-      "total": 10790,
+      "total": 10806,
       "redirects": 4
     },
     {
       "id": "B001309",
       "title": "Tim Burchett",
-      "median": 525,
-      "total": 75248,
+      "median": 593,
+      "total": 77591,
       "redirects": 4
     },
     {
       "id": "B001313",
       "title": "Shontel Brown",
-      "median": 174,
-      "total": 21953,
+      "median": 184,
+      "total": 22469,
       "redirects": 2
     },
     {
       "id": "B001314",
       "title": "Aaron Bean",
       "median": 85,
-      "total": 8762,
+      "total": 8764,
       "redirects": 1
     },
     {
       "id": "B001315",
       "title": "Nikki Budzinski",
-      "median": 91,
-      "total": 11220,
+      "median": 90,
+      "total": 11109,
       "redirects": 2
     },
     {
       "id": "B001316",
       "title": "Eric Burlison",
-      "median": 116,
-      "total": 12997,
+      "median": 130,
+      "total": 14160,
       "redirects": 1
     },
     {
       "id": "B001317",
       "title": "Josh Brecheen",
       "median": 68,
-      "total": 7959,
+      "total": 7967,
       "redirects": 1
     },
     {
       "id": "B001318",
       "title": "Becca Balint",
       "median": 319,
-      "total": 36585,
+      "total": 36736,
       "redirects": 3
     },
     {
       "id": "B001319",
       "title": "Katie Britt",
-      "median": 1305,
-      "total": 371581,
+      "median": 1414,
+      "total": 390495,
       "redirects": 11
     },
     {
       "id": "B001321",
       "title": "Tom Barrett (Michigan politician)",
-      "median": 324,
-      "total": 38910,
+      "median": 311,
+      "total": 37403,
       "redirects": 0
     },
     {
       "id": "B001322",
       "title": "Michael Baumgartner",
-      "median": 177,
-      "total": 22692,
+      "median": 176,
+      "total": 22411,
       "redirects": 1
     },
     {
       "id": "B001323",
       "title": "Nick Begich III",
-      "median": 540,
-      "total": 114088,
+      "median": 528,
+      "total": 112214,
       "redirects": 1
     },
     {
       "id": "B001324",
       "title": "Wesley Bell",
       "median": 193,
-      "total": 25369,
+      "total": 25158,
       "redirects": 1
     },
     {
       "id": "B001325",
       "title": "Sheri Biggs",
-      "median": 88,
-      "total": 10664,
+      "median": 89,
+      "total": 10800,
       "redirects": 0
     },
     {
       "id": "B001326",
       "title": "Janelle Bynum",
-      "median": 151,
-      "total": 18298,
+      "median": 159,
+      "total": 18424,
       "redirects": 3
     },
     {
       "id": "B001327",
       "title": "Rob Bresnahan",
-      "median": 293,
-      "total": 36700,
+      "median": 290,
+      "total": 35517,
       "redirects": 2
     },
     {
       "id": "B001328",
       "title": "Everton Blair",
       "median": 251,
-      "total": 29878,
+      "total": 29546,
       "redirects": 2
     },
     {
       "id": "C000059",
       "title": "Ken Calvert",
       "median": 262,
-      "total": 34317,
+      "total": 34250,
       "redirects": 3
     },
     {
       "id": "C000127",
       "title": "Maria Cantwell",
-      "median": 422,
-      "total": 58530,
+      "median": 500,
+      "total": 60983,
       "redirects": 8
     },
     {
       "id": "C000537",
       "title": "Jim Clyburn",
-      "median": 411,
-      "total": 75228,
+      "median": 408,
+      "total": 74871,
       "redirects": 5
     },
     {
       "id": "C000880",
       "title": "Mike Crapo",
-      "median": 262,
-      "total": 39400,
+      "median": 269,
+      "total": 39609,
       "redirects": 9
     },
     {
       "id": "C001035",
       "title": "Susan Collins",
-      "median": 3501,
-      "total": 601903,
-      "redirects": 5
+      "median": 2892,
+      "total": 574465,
+      "redirects": 8
     },
     {
       "id": "C001039",
       "title": "Kat Cammack",
-      "median": 153,
-      "total": 18464,
+      "median": 154,
+      "total": 18477,
       "redirects": 2
     },
     {
       "id": "C001047",
       "title": "Shelley Moore Capito",
       "median": 483,
-      "total": 73936,
+      "total": 73750,
       "redirects": 12
     },
     {
       "id": "C001051",
       "title": "John Carter (Texas politician)",
       "median": 112,
-      "total": 14251,
+      "total": 14196,
       "redirects": 3
     },
     {
       "id": "C001053",
       "title": "Tom Cole",
-      "median": 141,
-      "total": 15135,
+      "median": 138,
+      "total": 14976,
       "redirects": 3
     },
     {
       "id": "C001055",
       "title": "Ed Case",
       "median": 144,
-      "total": 16300,
+      "total": 16424,
       "redirects": 5
     },
     {
       "id": "C001056",
       "title": "John Cornyn",
       "median": 2004,
-      "total": 344238,
+      "total": 340426,
       "redirects": 11
     },
     {
       "id": "C001059",
       "title": "Jim Costa",
-      "median": 148,
-      "total": 16678,
+      "median": 147,
+      "total": 16301,
       "redirects": 4
     },
     {
       "id": "C001061",
       "title": "Emanuel Cleaver",
-      "median": 124,
-      "total": 14703,
+      "median": 118,
+      "total": 13893,
       "redirects": 4
     },
     {
       "id": "C001063",
       "title": "Henry Cuellar",
       "median": 302,
-      "total": 45203,
+      "total": 44413,
       "redirects": 8
     },
     {
       "id": "C001066",
       "title": "Kathy Castor",
-      "median": 514,
-      "total": 51639,
+      "median": 398,
+      "total": 48097,
       "redirects": 4
     },
     {
       "id": "C001067",
       "title": "Yvette Clarke",
-      "median": 181,
-      "total": 22920,
+      "median": 177,
+      "total": 22730,
       "redirects": 5
     },
     {
       "id": "C001068",
       "title": "Steve Cohen (politician)",
       "median": 395,
-      "total": 49305,
+      "total": 44317,
       "redirects": 3
     },
     {
       "id": "C001069",
       "title": "Joe Courtney (politician)",
-      "median": 83,
+      "median": 84,
       "total": 9473,
       "redirects": 4
     },
     {
       "id": "C001072",
       "title": "André Carson",
-      "median": 202,
-      "total": 33079,
+      "median": 199,
+      "total": 32577,
       "redirects": 3
     },
     {
       "id": "C001075",
       "title": "Bill Cassidy",
-      "median": 936,
-      "total": 146970,
+      "median": 961,
+      "total": 148219,
       "redirects": 8
     },
     {
       "id": "C001080",
       "title": "Judy Chu",
       "median": 159,
-      "total": 17915,
+      "total": 17871,
       "redirects": 4
     },
     {
       "id": "C001087",
       "title": "Rick Crawford (politician)",
       "median": 106,
-      "total": 14864,
+      "total": 14946,
       "redirects": 3
     },
     {
       "id": "C001088",
       "title": "Chris Coons",
       "median": 570,
-      "total": 71930,
+      "total": 71571,
       "redirects": 9
     },
     {
       "id": "C001091",
       "title": "Joaquin Castro",
-      "median": 201,
-      "total": 24740,
+      "median": 194,
+      "total": 24271,
       "redirects": 1
     },
     {
       "id": "C001095",
       "title": "Tom Cotton",
-      "median": 1262,
-      "total": 171950,
+      "median": 1267,
+      "total": 171362,
       "redirects": 9
     },
     {
       "id": "C001096",
       "title": "Kevin Cramer",
       "median": 203,
-      "total": 32494,
+      "total": 32660,
       "redirects": 5
     },
     {
       "id": "C001098",
       "title": "Ted Cruz",
-      "median": 3149,
-      "total": 594251,
+      "median": 3098,
+      "total": 590684,
       "redirects": 23
     },
     {
       "id": "C001101",
       "title": "Katherine Clark",
       "median": 595,
-      "total": 142464,
+      "total": 143548,
       "redirects": 2
     },
     {
       "id": "C001103",
       "title": "Buddy Carter",
-      "median": 172,
-      "total": 24241,
+      "median": 179,
+      "total": 24532,
       "redirects": 5
     },
     {
       "id": "C001108",
       "title": "James Comer",
-      "median": 372,
-      "total": 47255,
+      "median": 383,
+      "total": 48366,
       "redirects": 7
     },
     {
       "id": "C001110",
       "title": "Lou Correa",
-      "median": 148,
-      "total": 24945,
+      "median": 146,
+      "total": 24795,
       "redirects": 2
     },
     {
       "id": "C001112",
       "title": "Salud Carbajal",
-      "median": 96,
-      "total": 10189,
+      "median": 97,
+      "total": 10249,
       "redirects": 2
     },
     {
       "id": "C001113",
       "title": "Catherine Cortez Masto",
-      "median": 358,
-      "total": 65526,
+      "median": 375,
+      "total": 66006,
       "redirects": 11
     },
     {
       "id": "C001114",
       "title": "John Curtis",
-      "median": 402,
-      "total": 53908,
+      "median": 387,
+      "total": 45819,
       "redirects": 9
     },
     {
       "id": "C001115",
       "title": "Michael Cloud",
       "median": 67,
-      "total": 7059,
+      "total": 7080,
       "redirects": 3
     },
     {
       "id": "C001116",
       "title": "Andrew Clyde",
-      "median": 85,
-      "total": 10234,
+      "median": 87,
+      "total": 10489,
       "redirects": 2
     },
     {
       "id": "C001117",
       "title": "Sean Casten",
-      "median": 152,
-      "total": 17460,
+      "median": 143,
+      "total": 17135,
       "redirects": 3
     },
     {
       "id": "C001118",
       "title": "Ben Cline",
-      "median": 140,
-      "total": 15201,
+      "median": 139,
+      "total": 14693,
       "redirects": 3
     },
     {
       "id": "C001119",
       "title": "Angie Craig",
-      "median": 365,
-      "total": 48740,
+      "median": 373,
+      "total": 50045,
       "redirects": 3
     },
     {
       "id": "C001120",
       "title": "Dan Crenshaw",
-      "median": 738,
-      "total": 183761,
+      "median": 714,
+      "total": 182816,
       "redirects": 6
     },
     {
       "id": "C001121",
       "title": "Jason Crow",
-      "median": 413,
-      "total": 64024,
+      "median": 396,
+      "total": 63493,
       "redirects": 1
     },
     {
       "id": "C001123",
       "title": "Gil Cisneros",
       "median": 120,
-      "total": 14941,
+      "total": 14907,
       "redirects": 8
     },
     {
       "id": "C001125",
       "title": "Troy Carter (politician)",
-      "median": 162,
-      "total": 17266,
+      "median": 155,
+      "total": 16848,
       "redirects": 3
     },
     {
       "id": "C001126",
       "title": "Mike Carey (politician)",
       "median": 160,
-      "total": 21720,
+      "total": 21627,
       "redirects": 0
     },
     {
       "id": "C001129",
       "title": "Mike Collins (politician)",
-      "median": 946,
-      "total": 207785,
+      "median": 894,
+      "total": 202268,
       "redirects": 1
     },
     {
       "id": "C001130",
       "title": "Jasmine Crockett",
       "median": 2381,
-      "total": 377469,
+      "total": 376099,
       "redirects": 3
     },
     {
       "id": "C001131",
       "title": "Greg Casar",
-      "median": 434,
-      "total": 59271,
+      "median": 426,
+      "total": 54582,
       "redirects": 0
     },
     {
       "id": "C001132",
       "title": "Eli Crane",
       "median": 334,
-      "total": 43687,
+      "total": 43003,
       "redirects": 0
     },
     {
       "id": "C001133",
       "title": "Juan Ciscomani",
       "median": 254,
-      "total": 28643,
+      "total": 28349,
       "redirects": 2
     },
     {
       "id": "C001136",
       "title": "Herb Conaway",
-      "median": 101,
-      "total": 11062,
+      "median": 100,
+      "total": 11010,
       "redirects": 0
     },
     {
       "id": "C001137",
       "title": "Jeff Crank",
-      "median": 145,
-      "total": 19947,
+      "median": 143,
+      "total": 19598,
       "redirects": 0
     },
     {
       "id": "D000032",
       "title": "Byron Donalds",
-      "median": 4115,
-      "total": 956551,
+      "median": 4035,
+      "total": 949233,
       "redirects": 1
     },
     {
       "id": "D000096",
       "title": "Danny Davis (Illinois politician)",
       "median": 107,
-      "total": 12156,
+      "total": 12192,
       "redirects": 4
     },
     {
       "id": "D000197",
       "title": "Diana DeGette",
-      "median": 228,
-      "total": 35358,
+      "median": 232,
+      "total": 35890,
       "redirects": 5
     },
     {
       "id": "D000216",
       "title": "Rosa DeLauro",
       "median": 660,
-      "total": 76591,
+      "total": 81545,
       "redirects": 5
     },
     {
       "id": "D000230",
       "title": "Don Davis (North Carolina politician)",
-      "median": 449,
-      "total": 43883,
+      "median": 446,
+      "total": 42478,
       "redirects": 4
     },
     {
       "id": "D000399",
       "title": "Lloyd Doggett",
-      "median": 193,
-      "total": 22688,
+      "median": 186,
+      "total": 22041,
       "redirects": 7
     },
     {
       "id": "D000530",
       "title": "Chris Deluzio",
-      "median": 380,
-      "total": 46713,
+      "median": 393,
+      "total": 48026,
       "redirects": 1
     },
     {
       "id": "D000563",
       "title": "Dick Durbin",
       "median": 1015,
-      "total": 144196,
+      "total": 144966,
       "redirects": 9
     },
     {
       "id": "D000594",
       "title": "Monica De La Cruz",
-      "median": 414,
-      "total": 60597,
+      "median": 408,
+      "total": 59508,
       "redirects": 1
     },
     {
       "id": "D000600",
       "title": "Mario Díaz-Balart",
       "median": 221,
-      "total": 28325,
+      "total": 28089,
       "redirects": 24
     },
     {
       "id": "D000616",
       "title": "Scott DesJarlais",
-      "median": 193,
-      "total": 76687,
+      "median": 195,
+      "total": 77563,
       "redirects": 4
     },
     {
       "id": "D000617",
       "title": "Suzan DelBene",
-      "median": 161,
-      "total": 20027,
+      "median": 158,
+      "total": 19978,
       "redirects": 10
     },
     {
       "id": "D000618",
       "title": "Steve Daines",
-      "median": 324,
-      "total": 37729,
+      "median": 322,
+      "total": 37288,
       "redirects": 8
     },
     {
       "id": "D000622",
       "title": "Tammy Duckworth",
-      "median": 1432,
-      "total": 274246,
+      "median": 1372,
+      "total": 270444,
       "redirects": 10
     },
     {
       "id": "D000623",
       "title": "Mark DeSaulnier",
-      "median": 100,
-      "total": 11290,
+      "median": 101,
+      "total": 11465,
       "redirects": 4
     },
     {
       "id": "D000624",
       "title": "Debbie Dingell",
       "median": 471,
-      "total": 133470,
+      "total": 133513,
       "redirects": 11
     },
     {
       "id": "D000626",
       "title": "Warren Davidson",
-      "median": 140,
-      "total": 18213,
+      "median": 141,
+      "total": 18543,
       "redirects": 3
     },
     {
       "id": "D000628",
       "title": "Neal Dunn",
-      "median": 86,
-      "total": 9190,
+      "median": 88,
+      "total": 9144,
       "redirects": 3
     },
     {
       "id": "D000629",
       "title": "Sharice Davids",
-      "median": 368,
-      "total": 49307,
+      "median": 365,
+      "total": 49013,
       "redirects": 3
     },
     {
       "id": "D000631",
       "title": "Madeleine Dean",
-      "median": 292,
-      "total": 38322,
+      "median": 304,
+      "total": 39626,
       "redirects": 3
     },
     {
       "id": "D000634",
       "title": "Troy Downing",
       "median": 122,
-      "total": 15089,
+      "total": 15103,
       "redirects": 2
     },
     {
       "id": "D000635",
       "title": "Maxine Dexter",
-      "median": 133,
-      "total": 14812,
+      "median": 134,
+      "total": 14833,
       "redirects": 1
     },
     {
       "id": "E000071",
       "title": "Jake Ellzey",
-      "median": 88,
-      "total": 10188,
+      "median": 92,
+      "total": 10525,
       "redirects": 0
     },
     {
       "id": "E000235",
       "title": "Mike Ezell",
       "median": 62,
-      "total": 7554,
+      "total": 7524,
       "redirects": 2
     },
     {
       "id": "E000246",
       "title": "Chuck Edwards",
-      "median": 250,
-      "total": 54862,
+      "median": 262,
+      "total": 55740,
       "redirects": 2
     },
     {
       "id": "E000294",
       "title": "Tom Emmer",
       "median": 495,
-      "total": 83897,
+      "total": 84141,
       "redirects": 12
     },
     {
       "id": "E000295",
       "title": "Joni Ernst",
-      "median": 810,
-      "total": 118605,
+      "median": 847,
+      "total": 128973,
       "redirects": 12
     },
     {
       "id": "E000296",
       "title": "Dwight Evans (politician)",
-      "median": 89,
-      "total": 10936,
+      "median": 90,
+      "total": 10991,
       "redirects": 2
     },
     {
       "id": "E000297",
       "title": "Adriano Espaillat",
-      "median": 267,
-      "total": 29916,
+      "median": 266,
+      "total": 29483,
       "redirects": 5
     },
     {
       "id": "E000298",
       "title": "Ron Estes",
-      "median": 77,
-      "total": 8486,
+      "median": 73,
+      "total": 8306,
       "redirects": 3
     },
     {
       "id": "E000299",
       "title": "Veronica Escobar",
       "median": 131,
-      "total": 16368,
+      "total": 16381,
       "redirects": 1
     },
     {
       "id": "E000300",
       "title": "Gabe Evans",
-      "median": 581,
-      "total": 56939,
+      "median": 534,
+      "total": 52907,
       "redirects": 0
     },
     {
       "id": "E000301",
       "title": "Sarah Elfreth",
       "median": 136,
-      "total": 14944,
+      "total": 14942,
       "redirects": 1
     },
     {
       "id": "F000110",
       "title": "Cleo Fields",
-      "median": 253,
-      "total": 31307,
+      "median": 262,
+      "total": 31699,
       "redirects": 1
     },
     {
       "id": "F000246",
       "title": "Pat Fallon",
       "median": 102,
-      "total": 13957,
+      "total": 13918,
       "redirects": 1
     },
     {
       "id": "F000446",
       "title": "Randy Feenstra",
-      "median": 182,
-      "total": 19497,
+      "median": 180,
+      "total": 19062,
       "redirects": 3
     },
     {
       "id": "F000450",
       "title": "Virginia Foxx",
-      "median": 745,
-      "total": 571678,
+      "median": 835,
+      "total": 577020,
       "redirects": 8
     },
     {
       "id": "F000454",
       "title": "Bill Foster (politician)",
-      "median": 118,
-      "total": 15390,
+      "median": 117,
+      "total": 15374,
       "redirects": 6
     },
     {
       "id": "F000459",
       "title": "Chuck Fleischmann",
-      "median": 127,
-      "total": 13794,
+      "median": 129,
+      "total": 14121,
       "redirects": 3
     },
     {
       "id": "F000462",
       "title": "Lois Frankel",
       "median": 194,
-      "total": 25319,
+      "total": 25323,
       "redirects": 2
     },
     {
       "id": "F000463",
       "title": "Deb Fischer",
       "median": 263,
-      "total": 89698,
+      "total": 89633,
       "redirects": 6
     },
     {
       "id": "F000466",
       "title": "Brian Fitzpatrick (American politician)",
-      "median": 965,
-      "total": 117605,
+      "median": 942,
+      "total": 120542,
       "redirects": 2
     },
     {
       "id": "F000468",
       "title": "Lizzie Fletcher",
       "median": 158,
-      "total": 16694,
+      "total": 16552,
       "redirects": 13
     },
     {
       "id": "F000469",
       "title": "Russ Fulcher",
-      "median": 79,
-      "total": 8421,
+      "median": 78,
+      "total": 8269,
       "redirects": 4
     },
     {
       "id": "F000470",
       "title": "Michelle Fischbach",
-      "median": 166,
-      "total": 19820,
+      "median": 170,
+      "total": 20301,
       "redirects": 4
     },
     {
       "id": "F000471",
       "title": "Scott Fitzgerald (politician)",
       "median": 72,
-      "total": 8438,
+      "total": 8413,
       "redirects": 1
     },
     {
       "id": "F000472",
       "title": "Scott Franklin (politician)",
-      "median": 56,
-      "total": 5846,
+      "median": 55,
+      "total": 5793,
       "redirects": 4
     },
     {
       "id": "F000474",
       "title": "Mike Flood (politician)",
       "median": 149,
-      "total": 19043,
+      "total": 18901,
       "redirects": 2
     },
     {
       "id": "F000475",
       "title": "Brad Finstad",
       "median": 280,
-      "total": 40852,
+      "total": 40832,
       "redirects": 0
     },
     {
       "id": "F000476",
       "title": "Maxwell Frost",
       "median": 666,
-      "total": 102892,
+      "total": 103030,
       "redirects": 3
     },
     {
       "id": "F000477",
       "title": "Valerie Foushee",
-      "median": 122,
-      "total": 14633,
+      "median": 115,
+      "total": 14489,
       "redirects": 1
     },
     {
       "id": "F000478",
       "title": "Russell Fry",
       "median": 86,
-      "total": 9617,
+      "total": 9808,
       "redirects": 1
     },
     {
       "id": "F000479",
       "title": "John Fetterman",
-      "median": 2512,
-      "total": 482685,
+      "median": 2259,
+      "total": 463690,
       "redirects": 11
     },
     {
       "id": "F000480",
       "title": "Vince Fong",
-      "median": 172,
-      "total": 29444,
+      "median": 174,
+      "total": 29645,
       "redirects": 2
     },
     {
       "id": "F000481",
       "title": "Shomari Figures",
       "median": 305,
-      "total": 51275,
+      "total": 50831,
       "redirects": 2
     },
     {
       "id": "F000482",
       "title": "Julie Fedorchak",
       "median": 126,
-      "total": 15501,
+      "total": 15533,
       "redirects": 3
     },
     {
       "id": "F000483",
       "title": "Laura Friedman",
-      "median": 109,
-      "total": 12218,
+      "median": 107,
+      "total": 11932,
       "redirects": 0
     },
     {
       "id": "F000484",
       "title": "Randy Fine",
-      "median": 690,
-      "total": 78664,
+      "median": 673,
+      "total": 76651,
       "redirects": 3
     },
     {
       "id": "F000485",
       "title": "Clay Fuller",
-      "median": 186,
-      "total": 24272,
+      "median": 188,
+      "total": 24214,
       "redirects": 1
     },
     {
       "id": "G000386",
       "title": "Chuck Grassley",
-      "median": 3231,
-      "total": 436596,
+      "median": 3088,
+      "total": 421481,
       "redirects": 16
     },
     {
       "id": "G000546",
       "title": "Sam Graves",
       "median": 85,
-      "total": 9363,
+      "total": 9335,
       "redirects": 8
     },
     {
       "id": "G000553",
       "title": "Al Green (politician)",
-      "median": 442,
-      "total": 94985,
+      "median": 432,
+      "total": 94842,
       "redirects": 3
     },
     {
       "id": "G000555",
       "title": "Kirsten Gillibrand",
-      "median": 1229,
-      "total": 178922,
-      "redirects": 27
+      "median": 1215,
+      "total": 177656,
+      "redirects": 32
     },
     {
       "id": "G000558",
       "title": "Brett Guthrie",
       "median": 79,
-      "total": 7971,
+      "total": 7939,
       "redirects": 2
     },
     {
       "id": "G000559",
       "title": "John Garamendi",
-      "median": 166,
-      "total": 19127,
+      "median": 174,
+      "total": 19446,
       "redirects": 4
     },
     {
       "id": "G000565",
       "title": "Paul Gosar",
-      "median": 307,
-      "total": 35985,
+      "median": 312,
+      "total": 36408,
       "redirects": 7
     },
     {
       "id": "G000568",
       "title": "Morgan Griffith",
-      "median": 91,
-      "total": 10362,
+      "median": 90,
+      "total": 10225,
       "redirects": 2
     },
     {
       "id": "G000574",
       "title": "Ruben Gallego",
       "median": 903,
-      "total": 129543,
+      "total": 129727,
       "redirects": 8
     },
     {
       "id": "G000576",
       "title": "Glenn Grothman",
-      "median": 94,
-      "total": 10650,
+      "median": 92,
+      "total": 10380,
       "redirects": 4
     },
     {
       "id": "G000581",
       "title": "Vicente Gonzalez (American politician)",
-      "median": 276,
-      "total": 30613,
+      "median": 266,
+      "total": 29556,
       "redirects": 0
     },
     {
       "id": "G000583",
       "title": "Josh Gottheimer",
-      "median": 362,
-      "total": 40971,
+      "median": 367,
+      "total": 40577,
       "redirects": 6
     },
     {
       "id": "G000585",
       "title": "Jimmy Gomez",
-      "median": 312,
-      "total": 105322,
+      "median": 331,
+      "total": 106911,
       "redirects": 0
     },
     {
       "id": "G000586",
       "title": "Chuy García",
-      "median": 153,
-      "total": 17374,
+      "median": 154,
+      "total": 17409,
       "redirects": 11
     },
     {
       "id": "G000587",
       "title": "Sylvia Garcia",
-      "median": 77,
-      "total": 8622,
+      "median": 79,
+      "total": 8720,
       "redirects": 3
     },
     {
       "id": "G000589",
       "title": "Lance Gooden",
       "median": 76,
-      "total": 10085,
+      "total": 10055,
       "redirects": 1
     },
     {
       "id": "G000591",
       "title": "Michael Guest (politician)",
-      "median": 75,
-      "total": 9629,
+      "median": 76,
+      "total": 9668,
       "redirects": 3
     },
     {
       "id": "G000592",
       "title": "Jared Golden",
-      "median": 319,
-      "total": 55403,
+      "median": 310,
+      "total": 48464,
       "redirects": 6
     },
     {
       "id": "G000593",
       "title": "Carlos A. Gimenez",
-      "median": 174,
-      "total": 19882,
+      "median": 180,
+      "total": 21308,
       "redirects": 3
     },
     {
       "id": "G000597",
       "title": "Andrew Garbarino",
       "median": 140,
-      "total": 20106,
+      "total": 19947,
       "redirects": 4
     },
     {
       "id": "G000598",
       "title": "Robert Garcia (California congressman)",
-      "median": 604,
-      "total": 209312,
+      "median": 792,
+      "total": 213940,
       "redirects": 2
     },
     {
       "id": "G000599",
       "title": "Dan Goldman",
-      "median": 458,
-      "total": 58923,
+      "median": 422,
+      "total": 58364,
       "redirects": 8
     },
     {
       "id": "G000600",
       "title": "Marie Gluesenkamp Perez",
-      "median": 910,
-      "total": 105613,
+      "median": 878,
+      "total": 101521,
       "redirects": 6
     },
     {
       "id": "G000601",
       "title": "Craig Goldman",
-      "median": 74,
-      "total": 7999,
+      "median": 76,
+      "total": 8024,
       "redirects": 0
     },
     {
       "id": "G000602",
       "title": "Laura Gillen",
-      "median": 167,
-      "total": 26450,
+      "median": 160,
+      "total": 25769,
       "redirects": 0
     },
     {
       "id": "G000603",
       "title": "Brandon Gill",
-      "median": 2320,
-      "total": 270346,
+      "median": 2347,
+      "total": 274822,
       "redirects": 1
     },
     {
       "id": "G000604",
       "title": "Maggie Goodlander",
-      "median": 454,
-      "total": 54215,
+      "median": 447,
+      "total": 53408,
       "redirects": 2
     },
     {
       "id": "G000605",
       "title": "Adam Gray",
-      "median": 226,
-      "total": 22069,
+      "median": 224,
+      "total": 21319,
       "redirects": 1
     },
     {
       "id": "G000606",
       "title": "Adelita Grijalva",
-      "median": 222,
-      "total": 27068,
+      "median": 221,
+      "total": 26975,
       "redirects": 1
     },
     {
       "id": "G000608",
       "title": "Darline Graham",
       "median": 2337,
-      "total": 501889,
+      "total": 496709,
       "redirects": 12
     },
     {
       "id": "H000273",
       "title": "John Hickenlooper",
       "median": 701,
-      "total": 82775,
+      "total": 82633,
       "redirects": 14
     },
     {
       "id": "H000601",
       "title": "Bill Hagerty",
-      "median": 456,
-      "total": 72932,
+      "median": 448,
+      "total": 70994,
       "redirects": 10
     },
     {
       "id": "H000874",
       "title": "Steny Hoyer",
-      "median": 372,
-      "total": 55634,
+      "median": 376,
+      "total": 56039,
       "redirects": 5
     },
     {
       "id": "H001042",
       "title": "Mazie Hirono",
       "median": 447,
-      "total": 55185,
+      "total": 55512,
       "redirects": 8
     },
     {
       "id": "H001046",
       "title": "Martin Heinrich",
       "median": 325,
-      "total": 41674,
+      "total": 41741,
       "redirects": 8
     },
     {
       "id": "H001047",
       "title": "Jim Himes",
-      "median": 406,
-      "total": 46659,
+      "median": 393,
+      "total": 44943,
       "redirects": 4
     },
     {
       "id": "H001052",
       "title": "Andy Harris (politician)",
       "median": 459,
-      "total": 133976,
+      "total": 134509,
       "redirects": 6
     },
     {
       "id": "H001058",
       "title": "Bill Huizenga",
-      "median": 227,
-      "total": 32194,
+      "median": 225,
+      "total": 31686,
       "redirects": 6
     },
     {
       "id": "H001061",
       "title": "John Hoeven",
-      "median": 206,
-      "total": 22077,
+      "median": 213,
+      "total": 22330,
       "redirects": 14
     },
     {
       "id": "H001066",
       "title": "Steven Horsford",
-      "median": 148,
-      "total": 17389,
+      "median": 143,
+      "total": 16803,
       "redirects": 4
     },
     {
       "id": "H001067",
       "title": "Richard Hudson (American politician)",
-      "median": 231,
-      "total": 57702,
+      "median": 235,
+      "total": 58428,
       "redirects": 7
     },
     {
       "id": "H001068",
       "title": "Jared Huffman",
       "median": 236,
-      "total": 28249,
+      "total": 28775,
       "redirects": 5
     },
     {
       "id": "H001072",
       "title": "French Hill (politician)",
       "median": 169,
-      "total": 21273,
+      "total": 21244,
       "redirects": 2
     },
     {
       "id": "H001076",
       "title": "Maggie Hassan",
-      "median": 528,
-      "total": 67703,
+      "median": 536,
+      "total": 68945,
       "redirects": 12
     },
     {
       "id": "H001077",
       "title": "Clay Higgins",
-      "median": 279,
-      "total": 55507,
+      "median": 282,
+      "total": 56387,
       "redirects": 3
     },
     {
       "id": "H001079",
       "title": "Cindy Hyde-Smith",
       "median": 1102,
-      "total": 649620,
+      "total": 651149,
       "redirects": 3
     },
     {
       "id": "H001081",
       "title": "Jahana Hayes",
-      "median": 125,
-      "total": 15133,
+      "median": 131,
+      "total": 15689,
       "redirects": 2
     },
     {
       "id": "H001082",
       "title": "Kevin Hern",
-      "median": 504,
-      "total": 75865,
+      "median": 575,
+      "total": 78381,
       "redirects": 4
     },
     {
       "id": "H001085",
       "title": "Chrissy Houlahan",
       "median": 133,
-      "total": 16976,
+      "total": 16928,
       "redirects": 10
     },
     {
       "id": "H001086",
       "title": "Diana Harshbarger",
-      "median": 77,
-      "total": 8563,
+      "median": 78,
+      "total": 8605,
       "redirects": 1
     },
     {
       "id": "H001089",
       "title": "Josh Hawley",
-      "median": 2369,
-      "total": 249807,
+      "median": 2250,
+      "total": 242095,
       "redirects": 11
     },
     {
       "id": "H001090",
       "title": "Josh Harder",
       "median": 127,
-      "total": 12622,
+      "total": 12668,
       "redirects": 3
     },
     {
       "id": "H001091",
       "title": "Ashley Hinson",
-      "median": 1989,
-      "total": 258115,
+      "median": 1633,
+      "total": 241441,
       "redirects": 3
     },
     {
       "id": "H001093",
       "title": "Erin Houchin",
       "median": 108,
-      "total": 14005,
+      "total": 13989,
       "redirects": 0
     },
     {
       "id": "H001094",
       "title": "Val Hoyle",
       "median": 96,
-      "total": 10063,
+      "total": 9892,
       "redirects": 1
     },
     {
       "id": "H001095",
       "title": "Wesley Hunt",
-      "median": 329,
-      "total": 40559,
+      "median": 340,
+      "total": 41959,
       "redirects": 1
     },
     {
       "id": "H001096",
       "title": "Harriet Hageman",
-      "median": 513,
-      "total": 83709,
+      "median": 518,
+      "total": 84581,
       "redirects": 3
     },
     {
       "id": "H001098",
       "title": "Abe Hamadeh",
       "median": 332,
-      "total": 50320,
+      "total": 49975,
       "redirects": 3
     },
     {
       "id": "H001099",
       "title": "Mike Haridopolos",
-      "median": 139,
-      "total": 14618,
+      "median": 141,
+      "total": 14661,
       "redirects": 1
     },
     {
       "id": "H001100",
       "title": "Jeff Hurd",
-      "median": 168,
-      "total": 29527,
+      "median": 173,
+      "total": 30921,
       "redirects": 2
     },
     {
       "id": "H001101",
       "title": "Pat Harrigan",
       "median": 164,
-      "total": 22758,
+      "total": 22869,
       "redirects": 0
     },
     {
       "id": "H001102",
       "title": "Mark Harris (North Carolina politician)",
       "median": 114,
-      "total": 14553,
+      "total": 14618,
       "redirects": 0
     },
     {
       "id": "H001103",
       "title": "Pablo Hernández Rivera",
-      "median": 169,
-      "total": 19197,
+      "median": 176,
+      "total": 19717,
       "redirects": 2
     },
     {
       "id": "H001104",
       "title": "Jon Husted",
       "median": 3212,
-      "total": 514024,
+      "total": 505188,
       "redirects": 8
     },
     {
       "id": "I000056",
       "title": "Darrell Issa",
-      "median": 358,
-      "total": 42057,
+      "median": 357,
+      "total": 41684,
       "redirects": 4
     },
     {
       "id": "I000058",
       "title": "Glenn Ivey",
-      "median": 105,
-      "total": 12145,
+      "median": 106,
+      "total": 12142,
       "redirects": 1
     },
     {
       "id": "J000288",
       "title": "Hank Johnson",
       "median": 320,
-      "total": 42783,
+      "total": 42811,
       "redirects": 6
     },
     {
       "id": "J000289",
       "title": "Jim Jordan",
-      "median": 1070,
-      "total": 252323,
+      "median": 1173,
+      "total": 256261,
       "redirects": 13
     },
     {
       "id": "J000293",
       "title": "Ron Johnson",
-      "median": 597,
-      "total": 93439,
+      "median": 617,
+      "total": 94159,
       "redirects": 13
     },
     {
       "id": "J000294",
       "title": "Hakeem Jeffries",
       "median": 3621,
-      "total": 1179973,
+      "total": 1188074,
       "redirects": 5
     },
     {
       "id": "J000295",
       "title": "David Joyce (politician)",
-      "median": 91,
-      "total": 9641,
+      "median": 86,
+      "total": 9297,
       "redirects": 4
     },
     {
       "id": "J000298",
       "title": "Pramila Jayapal",
-      "median": 805,
-      "total": 99537,
+      "median": 788,
+      "total": 97966,
       "redirects": 1
     },
     {
       "id": "J000299",
       "title": "Mike Johnson",
-      "median": 3082,
-      "total": 475828,
+      "median": 3159,
+      "total": 481520,
       "redirects": 17
     },
     {
       "id": "J000301",
       "title": "Dusty Johnson",
-      "median": 119,
-      "total": 13660,
+      "median": 117,
+      "total": 13487,
       "redirects": 10
     },
     {
       "id": "J000302",
       "title": "John Joyce (American politician)",
       "median": 68,
-      "total": 7847,
+      "total": 7814,
       "redirects": 4
     },
     {
       "id": "J000304",
       "title": "Ronny Jackson",
-      "median": 231,
-      "total": 22796,
+      "median": 224,
+      "total": 22339,
       "redirects": 2
     },
     {
       "id": "J000305",
       "title": "Sara Jacobs",
-      "median": 326,
-      "total": 50395,
+      "median": 362,
+      "total": 50938,
       "redirects": 2
     },
     {
       "id": "J000307",
       "title": "John James (Michigan politician)",
-      "median": 868,
-      "total": 135641,
+      "median": 795,
+      "total": 131821,
       "redirects": 4
     },
     {
       "id": "J000309",
       "title": "Jonathan Jackson (Illinois politician)",
-      "median": 165,
-      "total": 23334,
+      "median": 168,
+      "total": 23594,
       "redirects": 3
     },
     {
       "id": "J000310",
       "title": "Julie Johnson (politician)",
       "median": 157,
-      "total": 22098,
+      "total": 22028,
       "redirects": 1
     },
     {
       "id": "J000311",
       "title": "Brian Jack",
       "median": 108,
-      "total": 13019,
+      "total": 13103,
       "redirects": 0
     },
     {
       "id": "J000312",
       "title": "Jim Justice",
-      "median": 695,
-      "total": 87792,
+      "median": 650,
+      "total": 83441,
       "redirects": 7
     },
     {
       "id": "K000009",
       "title": "Marcy Kaptur",
-      "median": 460,
-      "total": 61239,
+      "median": 452,
+      "total": 59998,
       "redirects": 8
     },
     {
       "id": "K000367",
       "title": "Amy Klobuchar",
-      "median": 2361,
-      "total": 412462,
+      "median": 2506,
+      "total": 441413,
       "redirects": 17
     },
     {
       "id": "K000375",
       "title": "Bill Keating",
-      "median": 116,
-      "total": 14165,
+      "median": 122,
+      "total": 14365,
       "redirects": 6
     },
     {
       "id": "K000376",
       "title": "Mike Kelly (Pennsylvania politician)",
-      "median": 113,
-      "total": 13477,
+      "median": 112,
+      "total": 13345,
       "redirects": 7
     },
     {
       "id": "K000377",
       "title": "Mark Kelly",
-      "median": 2560,
-      "total": 313658,
+      "median": 2498,
+      "total": 308378,
       "redirects": 7
     },
     {
       "id": "K000383",
       "title": "Angus King",
       "median": 931,
-      "total": 146604,
+      "total": 145525,
       "redirects": 10
     },
     {
       "id": "K000384",
       "title": "Tim Kaine",
       "median": 883,
-      "total": 101164,
+      "total": 99576,
       "redirects": 12
     },
     {
       "id": "K000385",
       "title": "Robin Kelly",
-      "median": 154,
-      "total": 17859,
+      "median": 152,
+      "total": 17582,
       "redirects": 2
     },
     {
       "id": "K000388",
       "title": "Trent Kelly",
       "median": 88,
-      "total": 11393,
+      "total": 11406,
       "redirects": 2
     },
     {
       "id": "K000389",
       "title": "Ro Khanna",
-      "median": 2512,
-      "total": 406159,
+      "median": 3280,
+      "total": 430884,
       "redirects": 2
     },
     {
       "id": "K000391",
       "title": "Raja Krishnamoorthi",
-      "median": 427,
-      "total": 55814,
+      "median": 443,
+      "total": 56288,
       "redirects": 5
     },
     {
       "id": "K000392",
       "title": "David Kustoff",
       "median": 71,
-      "total": 7505,
+      "total": 7408,
       "redirects": 4
     },
     {
       "id": "K000393",
       "title": "John Kennedy (Louisiana politician)",
-      "median": 5833,
-      "total": 893174,
+      "median": 6085,
+      "total": 911288,
       "redirects": 10
     },
     {
       "id": "K000394",
       "title": "Andy Kim",
-      "median": 594,
-      "total": 96878,
+      "median": 659,
+      "total": 101909,
       "redirects": 7
     },
     {
       "id": "K000397",
       "title": "Young Kim",
       "median": 404,
-      "total": 48089,
+      "total": 47301,
       "redirects": 1
     },
     {
       "id": "K000398",
       "title": "Thomas Kean Jr.",
-      "median": 474,
-      "total": 62095,
+      "median": 404,
+      "total": 59656,
       "redirects": 11
     },
     {
       "id": "K000399",
       "title": "Jen Kiggans",
-      "median": 312,
-      "total": 31135,
+      "median": 269,
+      "total": 29411,
       "redirects": 1
     },
     {
       "id": "K000400",
       "title": "Sydney Kamlager-Dove",
-      "median": 175,
-      "total": 23060,
+      "median": 182,
+      "total": 23339,
       "redirects": 3
     },
     {
       "id": "K000401",
       "title": "Kevin Kiley (politician)",
-      "median": 622,
-      "total": 81639,
+      "median": 602,
+      "total": 79762,
       "redirects": 2
     },
     {
       "id": "K000402",
       "title": "Tim Kennedy (politician)",
       "median": 114,
-      "total": 13259,
+      "total": 13043,
       "redirects": 1
     },
     {
       "id": "K000403",
       "title": "Mike Kennedy",
       "median": 154,
-      "total": 15236,
+      "total": 15275,
       "redirects": 4
     },
     {
       "id": "K000404",
       "title": "Kimberlyn King-Hinds",
-      "median": 100,
-      "total": 12341,
+      "median": 104,
+      "total": 12657,
       "redirects": 0
     },
     {
       "id": "K000405",
       "title": "Brad Knott",
       "median": 124,
-      "total": 17085,
+      "total": 17294,
       "redirects": 0
     },
     {
       "id": "L000273",
       "title": "Teresa Leger Fernández",
-      "median": 115,
-      "total": 15580,
+      "median": 121,
+      "total": 16309,
       "redirects": 9
     },
     {
       "id": "L000397",
       "title": "Zoe Lofgren",
-      "median": 148,
-      "total": 16487,
+      "median": 153,
+      "total": 16908,
       "redirects": 4
     },
     {
       "id": "L000491",
       "title": "Frank Lucas (Oklahoma politician)",
       "median": 62,
-      "total": 6363,
+      "total": 6326,
       "redirects": 4
     },
     {
       "id": "L000557",
       "title": "John B. Larson",
-      "median": 134,
-      "total": 15184,
+      "median": 133,
+      "total": 14976,
       "redirects": 2
     },
     {
       "id": "L000560",
       "title": "Rick Larsen",
-      "median": 89,
-      "total": 9928,
+      "median": 92,
+      "total": 10303,
       "redirects": 2
     },
     {
       "id": "L000562",
       "title": "Stephen Lynch (politician)",
-      "median": 119,
-      "total": 14439,
+      "median": 116,
+      "total": 14315,
       "redirects": 4
     },
     {
       "id": "L000566",
       "title": "Bob Latta",
-      "median": 70,
-      "total": 7442,
+      "median": 69,
+      "total": 7280,
       "redirects": 5
     },
     {
       "id": "L000570",
       "title": "Ben Ray Luján",
       "median": 335,
-      "total": 46007,
+      "total": 45808,
       "redirects": 8
     },
     {
       "id": "L000571",
       "title": "Cynthia Lummis",
-      "median": 404,
-      "total": 64791,
+      "median": 408,
+      "total": 65989,
       "redirects": 10
     },
     {
       "id": "L000575",
       "title": "James Lankford",
-      "median": 354,
-      "total": 47431,
+      "median": 356,
+      "total": 48053,
       "redirects": 7
     },
     {
       "id": "L000577",
       "title": "Mike Lee",
-      "median": 548,
-      "total": 64716,
+      "median": 546,
+      "total": 64379,
       "redirects": 13
     },
     {
       "id": "L000582",
       "title": "Ted Lieu",
-      "median": 432,
-      "total": 74592,
+      "median": 461,
+      "total": 76339,
       "redirects": 5
     },
     {
       "id": "L000583",
       "title": "Barry Loudermilk",
-      "median": 74,
-      "total": 8350,
+      "median": 71,
+      "total": 8336,
       "redirects": 3
     },
     {
       "id": "L000585",
       "title": "Darin LaHood",
-      "median": 156,
-      "total": 18648,
+      "median": 152,
+      "total": 18343,
       "redirects": 5
     },
     {
       "id": "L000590",
       "title": "Susie Lee",
       "median": 350,
-      "total": 69127,
+      "total": 68443,
       "redirects": 1
     },
     {
       "id": "L000593",
       "title": "Mike Levin",
       "median": 135,
-      "total": 15286,
+      "total": 15257,
       "redirects": 4
     },
     {
       "id": "L000595",
       "title": "Julia Letlow",
       "median": 865,
-      "total": 159283,
+      "total": 160307,
       "redirects": 11
     },
     {
       "id": "L000596",
       "title": "Anna Paulina Luna",
-      "median": 1855,
-      "total": 226205,
+      "median": 1971,
+      "total": 229116,
       "redirects": 10
     },
     {
       "id": "L000597",
       "title": "Laurel Lee",
       "median": 160,
-      "total": 21389,
+      "total": 21652,
       "redirects": 3
     },
     {
       "id": "L000598",
       "title": "Nick LaLota",
-      "median": 202,
-      "total": 27425,
+      "median": 201,
+      "total": 27266,
       "redirects": 3
     },
     {
       "id": "L000599",
       "title": "Mike Lawler",
-      "median": 1333,
-      "total": 179025,
+      "median": 1215,
+      "total": 168878,
       "redirects": 5
     },
     {
       "id": "L000600",
       "title": "Nick Langworthy",
-      "median": 106,
-      "total": 12231,
+      "median": 100,
+      "total": 11969,
       "redirects": 4
     },
     {
       "id": "L000601",
       "title": "Greg Landsman",
-      "median": 186,
-      "total": 18834,
+      "median": 177,
+      "total": 18214,
       "redirects": 1
     },
     {
       "id": "L000602",
       "title": "Summer Lee",
       "median": 325,
-      "total": 45660,
+      "total": 45280,
       "redirects": 3
     },
     {
       "id": "L000603",
       "title": "Morgan Luttrell",
-      "median": 234,
-      "total": 39173,
+      "median": 238,
+      "total": 40117,
       "redirects": 0
     },
     {
       "id": "L000606",
       "title": "George Latimer (New York politician)",
       "median": 214,
-      "total": 26013,
+      "total": 25910,
       "redirects": 2
     },
     {
       "id": "L000607",
       "title": "Sam Liccardo",
-      "median": 145,
-      "total": 16288,
+      "median": 146,
+      "total": 16326,
       "redirects": 1
     },
     {
       "id": "M000133",
       "title": "Ed Markey",
       "median": 735,
-      "total": 94391,
+      "total": 93690,
       "redirects": 8
     },
     {
       "id": "M000194",
       "title": "Nancy Mace",
-      "median": 2780,
-      "total": 452510,
+      "median": 2747,
+      "total": 442351,
       "redirects": 8
     },
     {
       "id": "M000312",
       "title": "Jim McGovern (American politician)",
-      "median": 247,
-      "total": 32506,
+      "median": 278,
+      "total": 35226,
       "redirects": 6
     },
     {
       "id": "M000317",
       "title": "Nicole Malliotakis",
       "median": 342,
-      "total": 50227,
+      "total": 49996,
       "redirects": 2
     },
     {
       "id": "M000355",
       "title": "Mitch McConnell",
-      "median": 5570,
-      "total": 820223,
+      "median": 4875,
+      "total": 765548,
       "redirects": 44
     },
     {
       "id": "M000687",
       "title": "Kweisi Mfume",
-      "median": 186,
-      "total": 20278,
+      "median": 189,
+      "total": 20510,
       "redirects": 10
     },
     {
       "id": "M000871",
       "title": "Tracey Mann",
-      "median": 98,
-      "total": 11750,
+      "median": 99,
+      "total": 11746,
       "redirects": 1
     },
     {
       "id": "M000934",
       "title": "Jerry Moran",
-      "median": 410,
-      "total": 57954,
+      "median": 419,
+      "total": 59468,
       "redirects": 7
     },
     {
       "id": "M001111",
       "title": "Patty Murray",
-      "median": 839,
-      "total": 120298,
+      "median": 864,
+      "total": 121382,
       "redirects": 14
     },
     {
       "id": "M001136",
       "title": "Lisa McClain",
-      "median": 271,
-      "total": 35397,
+      "median": 268,
+      "total": 35281,
       "redirects": 6
     },
     {
       "id": "M001137",
       "title": "Gregory Meeks",
-      "median": 212,
-      "total": 32999,
+      "median": 223,
+      "total": 33665,
       "redirects": 4
     },
     {
       "id": "M001143",
       "title": "Betty McCollum",
-      "median": 131,
-      "total": 15023,
+      "median": 132,
+      "total": 15498,
       "redirects": 5
     },
     {
       "id": "M001153",
       "title": "Lisa Murkowski",
-      "median": 1012,
-      "total": 201781,
+      "median": 1029,
+      "total": 204782,
       "redirects": 7
     },
     {
       "id": "M001157",
       "title": "Michael McCaul",
-      "median": 147,
-      "total": 27800,
+      "median": 149,
+      "total": 28244,
       "redirects": 9
     },
     {
       "id": "M001160",
       "title": "Gwen Moore",
       "median": 84,
-      "total": 10839,
+      "total": 10936,
       "redirects": 4
     },
     {
       "id": "M001163",
       "title": "Doris Matsui",
       "median": 357,
-      "total": 48363,
+      "total": 47481,
       "redirects": 8
     },
     {
       "id": "M001169",
       "title": "Chris Murphy",
       "median": 969,
-      "total": 311512,
+      "total": 310888,
       "redirects": 8
     },
     {
       "id": "M001176",
       "title": "Jeff Merkley",
       "median": 606,
-      "total": 67415,
+      "total": 67871,
       "redirects": 9
     },
     {
       "id": "M001177",
       "title": "Tom McClintock",
-      "median": 168,
-      "total": 64869,
+      "median": 194,
+      "total": 66960,
       "redirects": 8
     },
     {
       "id": "M001184",
       "title": "Thomas Massie",
-      "median": 2534,
-      "total": 781974,
+      "median": 2610,
+      "total": 824360,
       "redirects": 9
     },
     {
       "id": "M001188",
       "title": "Grace Meng",
-      "median": 197,
-      "total": 34152,
+      "median": 220,
+      "total": 35170,
       "redirects": 1
     },
     {
       "id": "M001194",
       "title": "John Moolenaar",
-      "median": 151,
-      "total": 26708,
+      "median": 142,
+      "total": 26398,
       "redirects": 3
     },
     {
       "id": "M001196",
       "title": "Seth Moulton",
-      "median": 270,
-      "total": 33200,
+      "median": 269,
+      "total": 33051,
       "redirects": 5
     },
     {
       "id": "M001198",
       "title": "Roger Marshall",
-      "median": 1716,
-      "total": 231842,
+      "median": 1594,
+      "total": 225626,
       "redirects": 5
     },
     {
       "id": "M001199",
       "title": "Brian Mast",
-      "median": 421,
-      "total": 96181,
+      "median": 419,
+      "total": 97611,
       "redirects": 4
     },
     {
       "id": "M001204",
       "title": "Dan Meuser",
-      "median": 128,
-      "total": 125151,
+      "median": 150,
+      "total": 130664,
       "redirects": 2
     },
     {
       "id": "M001205",
       "title": "Carol Miller (politician)",
       "median": 92,
-      "total": 10424,
+      "total": 10455,
       "redirects": 2
     },
     {
       "id": "M001206",
       "title": "Joseph Morelle",
       "median": 107,
-      "total": 11927,
+      "total": 11910,
       "redirects": 4
     },
     {
       "id": "M001208",
       "title": "Lucy McBath",
-      "median": 205,
-      "total": 24771,
+      "median": 219,
+      "total": 27054,
       "redirects": 11
     },
     {
       "id": "M001210",
       "title": "Greg Murphy (politician)",
-      "median": 205,
-      "total": 30658,
+      "median": 219,
+      "total": 30811,
       "redirects": 2
     },
     {
       "id": "M001211",
       "title": "Mary Miller (politician)",
-      "median": 162,
-      "total": 18369,
+      "median": 154,
+      "total": 17912,
       "redirects": 3
     },
     {
       "id": "M001212",
       "title": "Barry Moore (American politician)",
       "median": 431,
-      "total": 65800,
+      "total": 66340,
       "redirects": 2
     },
     {
       "id": "M001213",
       "title": "Blake Moore",
       "median": 160,
-      "total": 20283,
+      "total": 20389,
       "redirects": 4
     },
     {
       "id": "M001214",
       "title": "Frank J. Mrvan",
-      "median": 136,
-      "total": 18823,
+      "median": 138,
+      "total": 18609,
       "redirects": 2
     },
     {
       "id": "M001215",
       "title": "Mariannette Miller-Meeks",
-      "median": 355,
-      "total": 43596,
+      "median": 329,
+      "total": 41570,
       "redirects": 7
     },
     {
       "id": "M001216",
       "title": "Cory Mills",
-      "median": 196,
-      "total": 36170,
+      "median": 207,
+      "total": 40055,
       "redirects": 1
     },
     {
       "id": "M001217",
       "title": "Jared Moskowitz",
-      "median": 534,
-      "total": 60538,
+      "median": 517,
+      "total": 59413,
       "redirects": 2
     },
     {
       "id": "M001218",
       "title": "Rich McCormick",
-      "median": 327,
-      "total": 36640,
+      "median": 319,
+      "total": 35878,
       "redirects": 0
     },
     {
       "id": "M001219",
       "title": "James Moylan",
       "median": 121,
-      "total": 22976,
+      "total": 23114,
       "redirects": 3
     },
     {
       "id": "M001220",
       "title": "Morgan McGarvey",
-      "median": 115,
-      "total": 13956,
+      "median": 113,
+      "total": 14010,
       "redirects": 0
     },
     {
       "id": "M001222",
       "title": "Max Miller (politician)",
-      "median": 957,
-      "total": 118007,
+      "median": 873,
+      "total": 114186,
       "redirects": 3
     },
     {
       "id": "M001223",
       "title": "Seth Magaziner",
       "median": 125,
-      "total": 14413,
+      "total": 14390,
       "redirects": 1
     },
     {
       "id": "M001224",
       "title": "Nathaniel Moran",
-      "median": 84,
-      "total": 9766,
+      "median": 85,
+      "total": 9732,
       "redirects": 0
     },
     {
       "id": "M001225",
       "title": "Kevin Mullin",
-      "median": 98,
-      "total": 10677,
+      "median": 97,
+      "total": 10559,
       "redirects": 0
     },
     {
       "id": "M001226",
       "title": "Rob Menendez",
-      "median": 241,
-      "total": 31010,
+      "median": 252,
+      "total": 31236,
       "redirects": 2
     },
     {
       "id": "M001227",
       "title": "Jennifer McClellan",
-      "median": 93,
-      "total": 10098,
+      "median": 89,
+      "total": 9972,
       "redirects": 3
     },
     {
       "id": "M001228",
       "title": "Celeste Maloy",
-      "median": 142,
-      "total": 16420,
+      "median": 143,
+      "total": 16566,
       "redirects": 0
     },
     {
       "id": "M001229",
       "title": "LaMonica McIver",
-      "median": 163,
-      "total": 41494,
+      "median": 154,
+      "total": 40791,
       "redirects": 1
     },
     {
       "id": "M001230",
       "title": "Ryan Mackenzie",
-      "median": 275,
-      "total": 29263,
+      "median": 260,
+      "total": 28008,
       "redirects": 2
     },
     {
       "id": "M001231",
       "title": "John W. Mannion",
-      "median": 101,
-      "total": 11276,
+      "median": 98,
+      "total": 11151,
       "redirects": 1
     },
     {
       "id": "M001232",
       "title": "April McClain Delaney",
-      "median": 134,
-      "total": 13766,
+      "median": 133,
+      "total": 13619,
       "redirects": 2
     },
     {
       "id": "M001233",
       "title": "Mark Messmer",
       "median": 55,
-      "total": 6412,
+      "total": 6312,
       "redirects": 1
     },
     {
       "id": "M001234",
       "title": "Kelly Morrison",
-      "median": 299,
-      "total": 34517,
-      "redirects": 1
+      "median": 341,
+      "total": 116782,
+      "redirects": 3
     },
     {
       "id": "M001235",
       "title": "Riley Moore",
-      "median": 216,
-      "total": 24532,
+      "median": 214,
+      "total": 24156,
       "redirects": 2
     },
     {
       "id": "M001236",
       "title": "Tim Moore (North Carolina politician)",
-      "median": 208,
-      "total": 39627,
+      "median": 212,
+      "total": 40163,
       "redirects": 2
     },
     {
       "id": "M001237",
       "title": "Kristen McDonald Rivet",
-      "median": 180,
-      "total": 19584,
+      "median": 178,
+      "total": 18609,
       "redirects": 0
     },
     {
       "id": "M001238",
       "title": "Sarah McBride",
-      "median": 1125,
-      "total": 246118,
+      "median": 1215,
+      "total": 248670,
       "redirects": 4
     },
     {
       "id": "M001239",
       "title": "John McGuire (Virginia politician)",
-      "median": 201,
-      "total": 23302,
+      "median": 197,
+      "total": 23535,
       "redirects": 1
     },
     {
       "id": "M001240",
       "title": "Addison McDowell",
       "median": 133,
-      "total": 24747,
+      "total": 24831,
       "redirects": 3
     },
     {
       "id": "M001241",
       "title": "Dave Min",
-      "median": 186,
-      "total": 22106,
+      "median": 182,
+      "total": 21640,
       "redirects": 2
     },
     {
       "id": "M001242",
       "title": "Bernie Moreno",
       "median": 1532,
-      "total": 226084,
+      "total": 224123,
       "redirects": 4
     },
     {
       "id": "M001243",
       "title": "Dave McCormick",
-      "median": 952,
-      "total": 119202,
+      "median": 924,
+      "total": 116038,
       "redirects": 6
     },
     {
       "id": "M001244",
       "title": "Ashley Moody",
       "median": 1976,
-      "total": 305204,
+      "total": 298219,
       "redirects": 7
     },
     {
       "id": "M001245",
       "title": "Christian Menefee",
       "median": 264,
-      "total": 40146,
+      "total": 39963,
       "redirects": 2
     },
     {
       "id": "M001246",
       "title": "Analilia Mejia",
-      "median": 291,
-      "total": 39683,
+      "median": 290,
+      "total": 38891,
       "redirects": 2
     },
     {
       "id": "N000002",
       "title": "Jerry Nadler",
-      "median": 385,
-      "total": 48177,
+      "median": 400,
+      "total": 49003,
       "redirects": 7
     },
     {
       "id": "N000015",
       "title": "Richard Neal",
-      "median": 181,
-      "total": 21265,
+      "median": 178,
+      "total": 20925,
       "redirects": 6
     },
     {
       "id": "N000026",
       "title": "Troy Nehls",
-      "median": 146,
-      "total": 17396,
+      "median": 150,
+      "total": 17750,
       "redirects": 3
     },
     {
       "id": "N000147",
       "title": "Eleanor Holmes Norton",
-      "median": 241,
-      "total": 29391,
+      "median": 245,
+      "total": 29998,
       "redirects": 6
     },
     {
       "id": "N000188",
       "title": "Donald Norcross",
-      "median": 103,
-      "total": 11334,
+      "median": 100,
+      "total": 11078,
       "redirects": 2
     },
     {
       "id": "N000189",
       "title": "Dan Newhouse",
-      "median": 100,
-      "total": 12071,
+      "median": 103,
+      "total": 12889,
       "redirects": 3
     },
     {
       "id": "N000190",
       "title": "Ralph Norman",
-      "median": 282,
-      "total": 50355,
+      "median": 287,
+      "total": 50911,
       "redirects": 5
     },
     {
       "id": "N000191",
       "title": "Joe Neguse",
-      "median": 682,
-      "total": 92199,
+      "median": 719,
+      "total": 96468,
       "redirects": 3
     },
     {
       "id": "N000193",
       "title": "Zach Nunn",
-      "median": 268,
-      "total": 31570,
+      "median": 257,
+      "total": 31490,
       "redirects": 7
     },
     {
       "id": "O000019",
       "title": "Jay Obernolte",
-      "median": 144,
-      "total": 22195,
+      "median": 141,
+      "total": 21687,
       "redirects": 3
     },
     {
       "id": "O000086",
       "title": "Burgess Owens",
       "median": 167,
-      "total": 19652,
+      "total": 19492,
       "redirects": 2
     },
     {
       "id": "O000172",
       "title": "Alexandria Ocasio-Cortez",
-      "median": 8364,
-      "total": 1419299,
+      "median": 8241,
+      "total": 1402396,
       "redirects": 27
     },
     {
       "id": "O000173",
       "title": "Ilhan Omar",
       "median": 4667,
-      "total": 1517191,
+      "total": 1521485,
       "redirects": 21
     },
     {
       "id": "O000174",
       "title": "Jon Ossoff",
       "median": 15876,
-      "total": 2924812,
+      "total": 2919304,
       "redirects": 9
     },
     {
       "id": "O000175",
       "title": "Andy Ogles",
-      "median": 261,
-      "total": 59943,
+      "median": 272,
+      "total": 62510,
       "redirects": 8
     },
     {
       "id": "O000176",
       "title": "Johnny Olszewski",
-      "median": 109,
-      "total": 13576,
+      "median": 111,
+      "total": 13744,
       "redirects": 5
     },
     {
       "id": "O000177",
       "title": "Bob Onder",
-      "median": 67,
-      "total": 8363,
+      "median": 63,
+      "total": 8132,
       "redirects": 2
     },
     {
       "id": "P000034",
       "title": "Frank Pallone",
       "median": 152,
-      "total": 16444,
+      "total": 16414,
       "redirects": 9
     },
     {
       "id": "P000048",
       "title": "August Pfluger",
-      "median": 111,
-      "total": 15377,
+      "median": 112,
+      "total": 15416,
       "redirects": 3
     },
     {
       "id": "P000145",
       "title": "Alex Padilla",
-      "median": 749,
-      "total": 93707,
+      "median": 756,
+      "total": 94007,
       "redirects": 2
     },
     {
       "id": "P000197",
       "title": "Nancy Pelosi",
-      "median": 3464,
-      "total": 553391,
+      "median": 3563,
+      "total": 551558,
       "redirects": 20
     },
     {
       "id": "P000595",
       "title": "Gary Peters",
-      "median": 966,
-      "total": 206576,
+      "median": 945,
+      "total": 205252,
       "redirects": 11
     },
     {
       "id": "P000597",
       "title": "Chellie Pingree",
       "median": 320,
-      "total": 44847,
+      "total": 44849,
       "redirects": 12
     },
     {
       "id": "P000603",
       "title": "Rand Paul",
-      "median": 1233,
-      "total": 154562,
+      "median": 1272,
+      "total": 159622,
       "redirects": 21
     },
     {
       "id": "P000605",
       "title": "Scott Perry",
-      "median": 367,
-      "total": 52528,
+      "median": 359,
+      "total": 51409,
       "redirects": 7
     },
     {
       "id": "P000607",
       "title": "Mark Pocan",
       "median": 152,
-      "total": 19223,
+      "total": 19413,
       "redirects": 5
     },
     {
       "id": "P000608",
       "title": "Scott Peters (politician)",
       "median": 125,
-      "total": 13964,
+      "total": 13901,
       "redirects": 4
     },
     {
       "id": "P000609",
       "title": "Gary Palmer",
       "median": 59,
-      "total": 6321,
+      "total": 6396,
       "redirects": 5
     },
     {
       "id": "P000610",
       "title": "Stacey Plaskett",
-      "median": 331,
-      "total": 62827,
+      "median": 343,
+      "total": 63792,
       "redirects": 2
     },
     {
       "id": "P000613",
       "title": "Jimmy Panetta",
-      "median": 180,
-      "total": 18587,
+      "median": 183,
+      "total": 26025,
       "redirects": 5
     },
     {
       "id": "P000614",
       "title": "Chris Pappas (American politician)",
       "median": 2094,
-      "total": 469761,
+      "total": 461125,
       "redirects": 4
     },
     {
       "id": "P000617",
       "title": "Ayanna Pressley",
       "median": 906,
-      "total": 198579,
+      "total": 197037,
       "redirects": 7
     },
     {
       "id": "P000620",
       "title": "Brittany Pettersen",
       "median": 122,
-      "total": 19749,
+      "total": 19716,
       "redirects": 1
     },
     {
       "id": "P000621",
       "title": "Nellie Pou",
       "median": 126,
-      "total": 13233,
+      "total": 12940,
       "redirects": 1
     },
     {
       "id": "P000622",
       "title": "Jimmy Patronis",
-      "median": 149,
-      "total": 16633,
+      "median": 151,
+      "total": 16766,
       "redirects": 0
     },
     {
       "id": "Q000023",
       "title": "Mike Quigley",
       "median": 229,
-      "total": 23314,
+      "total": 23591,
       "redirects": 5
     },
     {
       "id": "R000122",
       "title": "Jack Reed (Rhode Island politician)",
-      "median": 435,
-      "total": 69235,
+      "median": 502,
+      "total": 81863,
       "redirects": 6
     },
     {
       "id": "R000305",
       "title": "Deborah Ross (politician)",
       "median": 125,
-      "total": 14193,
+      "total": 14232,
       "redirects": 3
     },
     {
       "id": "R000395",
       "title": "Hal Rogers",
       "median": 294,
-      "total": 44695,
+      "total": 44901,
       "redirects": 6
     },
     {
       "id": "R000575",
       "title": "Mike Rogers (Alabama politician)",
-      "median": 198,
-      "total": 23343,
+      "median": 200,
+      "total": 23391,
       "redirects": 4
     },
     {
       "id": "R000579",
       "title": "Pat Ryan (politician)",
-      "median": 350,
-      "total": 59430,
+      "median": 361,
+      "total": 60173,
       "redirects": 1
     },
     {
       "id": "R000584",
       "title": "Jim Risch",
-      "median": 450,
-      "total": 57068,
+      "median": 436,
+      "total": 55584,
       "redirects": 9
     },
     {
       "id": "R000599",
       "title": "Raul Ruiz (politician)",
       "median": 93,
-      "total": 9978,
+      "total": 9952,
       "redirects": 2
     },
     {
       "id": "R000600",
       "title": "Amata Coleman Radewagen",
-      "median": 102,
-      "total": 12036,
+      "median": 103,
+      "total": 12195,
       "redirects": 13
     },
     {
       "id": "R000603",
       "title": "David Rouzer",
       "median": 110,
-      "total": 12831,
+      "total": 12910,
       "redirects": 5
     },
     {
       "id": "R000605",
       "title": "Mike Rounds",
-      "median": 269,
-      "total": 36010,
+      "median": 268,
+      "total": 35169,
       "redirects": 9
     },
     {
       "id": "R000606",
       "title": "Jamie Raskin",
-      "median": 1074,
-      "total": 156804,
+      "median": 1069,
+      "total": 158097,
       "redirects": 8
     },
     {
       "id": "R000608",
       "title": "Jacky Rosen",
       "median": 279,
-      "total": 37562,
+      "total": 37793,
       "redirects": 10
     },
     {
       "id": "R000609",
       "title": "John Rutherford (Florida politician)",
-      "median": 83,
-      "total": 29831,
+      "median": 89,
+      "total": 30775,
       "redirects": 4
     },
     {
       "id": "R000610",
       "title": "Guy Reschenthaler",
-      "median": 97,
-      "total": 11013,
+      "median": 96,
+      "total": 10853,
       "redirects": 4
     },
     {
       "id": "R000612",
       "title": "John Rose (Tennessee politician)",
-      "median": 89,
-      "total": 9165,
+      "median": 88,
+      "total": 8952,
       "redirects": 2
     },
     {
       "id": "R000614",
       "title": "Chip Roy",
-      "median": 462,
-      "total": 93738,
+      "median": 472,
+      "total": 94767,
       "redirects": 1
     },
     {
       "id": "R000617",
       "title": "Delia Ramirez",
-      "median": 307,
-      "total": 48434,
+      "median": 296,
+      "total": 47010,
       "redirects": 2
     },
     {
       "id": "R000618",
       "title": "Pete Ricketts",
-      "median": 826,
-      "total": 132260,
+      "median": 806,
+      "total": 129091,
       "redirects": 8
     },
     {
       "id": "R000619",
       "title": "Michael Rulli",
-      "median": 84,
-      "total": 11039,
+      "median": 87,
+      "total": 11281,
       "redirects": 2
     },
     {
       "id": "R000620",
       "title": "Luz Rivas",
-      "median": 77,
-      "total": 8424,
+      "median": 75,
+      "total": 8328,
       "redirects": 1
     },
     {
       "id": "R000621",
       "title": "Emily Randall",
-      "median": 122,
-      "total": 14847,
+      "median": 123,
+      "total": 14894,
       "redirects": 0
     },
     {
       "id": "R000622",
       "title": "Josh Riley",
-      "median": 154,
-      "total": 15511,
+      "median": 143,
+      "total": 14769,
       "redirects": 0
     },
     {
       "id": "S000033",
       "title": "Bernie Sanders",
       "median": 5538,
-      "total": 747603,
+      "total": 740838,
       "redirects": 22
     },
     {
       "id": "S000148",
       "title": "Chuck Schumer",
       "median": 3809,
-      "total": 1179144,
+      "total": 1181933,
       "redirects": 16
     },
     {
       "id": "S000168",
       "title": "María Elvira Salazar",
-      "median": 515,
-      "total": 89206,
+      "median": 490,
+      "total": 77061,
       "redirects": 2
     },
     {
       "id": "S000185",
       "title": "Bobby Scott (politician)",
       "median": 130,
-      "total": 15570,
+      "total": 15504,
       "redirects": 4
     },
     {
       "id": "S000250",
       "title": "Pete Sessions",
-      "median": 199,
-      "total": 35360,
+      "median": 217,
+      "total": 35638,
       "redirects": 4
     },
     {
       "id": "S000344",
       "title": "Brad Sherman",
       "median": 133,
-      "total": 14315,
+      "total": 15352,
       "redirects": 7
     },
     {
       "id": "S000510",
       "title": "Adam Smith (Washington politician)",
-      "median": 212,
-      "total": 27205,
+      "median": 215,
+      "total": 28895,
       "redirects": 3
     },
     {
       "id": "S000522",
       "title": "Chris Smith (New Jersey politician)",
       "median": 261,
-      "total": 41605,
+      "total": 41798,
       "redirects": 5
     },
     {
       "id": "S000929",
       "title": "Victoria Spartz",
-      "median": 433,
-      "total": 101225,
+      "median": 454,
+      "total": 102903,
       "redirects": 2
     },
     {
       "id": "S001145",
       "title": "Jan Schakowsky",
-      "median": 119,
-      "total": 13953,
+      "median": 120,
+      "total": 14084,
       "redirects": 7
     },
     {
       "id": "S001148",
       "title": "Mike Simpson",
       "median": 87,
-      "total": 10208,
+      "total": 9905,
       "redirects": 7
     },
     {
       "id": "S001150",
       "title": "Adam Schiff",
       "median": 1133,
-      "total": 124682,
+      "total": 124412,
       "redirects": 7
     },
     {
       "id": "S001156",
       "title": "Linda Sánchez",
-      "median": 122,
-      "total": 14716,
+      "median": 125,
+      "total": 14830,
       "redirects": 5
     },
     {
       "id": "S001159",
       "title": "Marilyn Strickland",
       "median": 122,
-      "total": 20447,
+      "total": 20388,
       "redirects": 0
     },
     {
       "id": "S001172",
       "title": "Adrian Smith (politician)",
       "median": 76,
-      "total": 7873,
+      "total": 7829,
       "redirects": 4
     },
     {
       "id": "S001176",
       "title": "Steve Scalise",
-      "median": 541,
-      "total": 94353,
+      "median": 533,
+      "total": 94103,
       "redirects": 7
     },
     {
       "id": "S001181",
       "title": "Jeanne Shaheen",
-      "median": 861,
-      "total": 109614,
+      "median": 863,
+      "total": 109364,
       "redirects": 11
     },
     {
       "id": "S001183",
       "title": "David Schweikert",
       "median": 196,
-      "total": 25824,
+      "total": 25619,
       "redirects": 4
     },
     {
       "id": "S001184",
       "title": "Tim Scott",
-      "median": 1069,
-      "total": 180296,
+      "median": 1130,
+      "total": 184015,
       "redirects": 9
     },
     {
       "id": "S001185",
       "title": "Terri Sewell",
       "median": 142,
-      "total": 21783,
+      "total": 21860,
       "redirects": 6
     },
     {
       "id": "S001188",
       "title": "Marlin Stutzman",
       "median": 116,
-      "total": 21291,
+      "total": 21124,
       "redirects": 3
     },
     {
       "id": "S001189",
       "title": "Austin Scott",
-      "median": 70,
-      "total": 8172,
+      "median": 73,
+      "total": 8209,
       "redirects": 5
     },
     {
       "id": "S001190",
       "title": "Brad Schneider",
-      "median": 142,
-      "total": 16103,
+      "median": 147,
+      "total": 16260,
       "redirects": 4
     },
     {
       "id": "S001194",
       "title": "Brian Schatz",
-      "median": 654,
-      "total": 114745,
+      "median": 732,
+      "total": 117949,
       "redirects": 8
     },
     {
       "id": "S001195",
       "title": "Jason Smith (American politician)",
-      "median": 149,
-      "total": 21488,
+      "median": 137,
+      "total": 14320,
       "redirects": 3
     },
     {
       "id": "S001196",
       "title": "Elise Stefanik",
       "median": 1298,
-      "total": 181638,
+      "total": 183299,
       "redirects": 8
     },
     {
       "id": "S001198",
       "title": "Dan Sullivan (U.S. senator)",
-      "median": 1343,
-      "total": 278855,
+      "median": 1365,
+      "total": 279161,
       "redirects": 13
     },
     {
       "id": "S001199",
       "title": "Lloyd Smucker",
-      "median": 99,
-      "total": 11499,
+      "median": 94,
+      "total": 11097,
       "redirects": 3
     },
     {
       "id": "S001200",
       "title": "Darren Soto",
-      "median": 267,
-      "total": 30711,
+      "median": 266,
+      "total": 29837,
       "redirects": 2
     },
     {
       "id": "S001201",
       "title": "Tom Suozzi",
-      "median": 679,
-      "total": 65037,
+      "median": 594,
+      "total": 57196,
       "redirects": 4
     },
     {
       "id": "S001203",
       "title": "Tina Smith",
-      "median": 575,
-      "total": 91682,
+      "median": 630,
+      "total": 97322,
       "redirects": 10
     },
     {
       "id": "S001205",
       "title": "Mary Gay Scanlon",
       "median": 120,
-      "total": 13901,
+      "total": 13808,
       "redirects": 0
     },
     {
       "id": "S001208",
       "title": "Elissa Slotkin",
-      "median": 3514,
-      "total": 506596,
+      "median": 3765,
+      "total": 526645,
       "redirects": 5
     },
     {
       "id": "S001211",
       "title": "Greg Stanton",
       "median": 169,
-      "total": 17673,
+      "total": 17706,
       "redirects": 4
     },
     {
       "id": "S001212",
       "title": "Pete Stauber",
-      "median": 123,
-      "total": 13189,
+      "median": 124,
+      "total": 13176,
       "redirects": 2
     },
     {
       "id": "S001213",
       "title": "Bryan Steil",
       "median": 291,
-      "total": 37736,
+      "total": 37410,
       "redirects": 3
     },
     {
       "id": "S001214",
       "title": "Greg Steube",
-      "median": 100,
-      "total": 14370,
+      "median": 103,
+      "total": 14445,
       "redirects": 5
     },
     {
       "id": "S001215",
       "title": "Haley Stevens",
       "median": 2903,
-      "total": 1828357,
+      "total": 1834361,
       "redirects": 19
     },
     {
       "id": "S001216",
       "title": "Kim Schrier",
       "median": 106,
-      "total": 11627,
+      "total": 11621,
       "redirects": 4
     },
     {
       "id": "S001217",
       "title": "Rick Scott",
-      "median": 1286,
-      "total": 146304,
+      "median": 1274,
+      "total": 144526,
       "redirects": 14
     },
     {
       "id": "S001218",
       "title": "Melanie Stansbury",
-      "median": 246,
-      "total": 38894,
+      "median": 244,
+      "total": 37446,
       "redirects": 5
     },
     {
       "id": "S001220",
       "title": "Dale Strong",
       "median": 77,
-      "total": 8871,
+      "total": 8834,
       "redirects": 0
     },
     {
       "id": "S001221",
       "title": "Hillary Scholten",
       "median": 218,
-      "total": 34086,
+      "total": 33811,
       "redirects": 0
     },
     {
       "id": "S001223",
       "title": "Emilia Sykes",
-      "median": 193,
-      "total": 19448,
+      "median": 178,
+      "total": 18702,
       "redirects": 1
     },
     {
       "id": "S001224",
       "title": "Keith Self",
       "median": 174,
-      "total": 23829,
+      "total": 23622,
       "redirects": 1
     },
     {
       "id": "S001225",
       "title": "Eric Sorensen (politician)",
-      "median": 86,
-      "total": 11622,
+      "median": 87,
+      "total": 11665,
       "redirects": 0
     },
     {
       "id": "S001226",
       "title": "Andrea Salinas",
       "median": 69,
-      "total": 7279,
+      "total": 7264,
       "redirects": 1
     },
     {
       "id": "S001227",
       "title": "Eric Schmitt",
-      "median": 675,
-      "total": 265113,
+      "median": 695,
+      "total": 267510,
       "redirects": 7
     },
     {
       "id": "S001228",
       "title": "Derek Schmidt",
       "median": 155,
-      "total": 16455,
+      "total": 16414,
       "redirects": 4
     },
     {
       "id": "S001229",
       "title": "Jefferson Shreve",
       "median": 125,
-      "total": 14139,
+      "total": 14145,
       "redirects": 0
     },
     {
       "id": "S001230",
       "title": "Suhas Subramanyam",
-      "median": 275,
-      "total": 45691,
+      "median": 282,
+      "total": 46189,
       "redirects": 1
     },
     {
       "id": "S001231",
       "title": "Lateefah Simon",
-      "median": 257,
-      "total": 33323,
+      "median": 258,
+      "total": 33684,
       "redirects": 1
     },
     {
       "id": "S001232",
       "title": "Tim Sheehy",
       "median": 472,
-      "total": 61095,
+      "total": 60305,
       "redirects": 7
     },
     {
       "id": "T000165",
       "title": "Tom Tiffany",
-      "median": 793,
-      "total": 88745,
+      "median": 735,
+      "total": 84295,
       "redirects": 4
     },
     {
       "id": "T000193",
       "title": "Bennie Thompson",
       "median": 242,
-      "total": 55990,
+      "total": 56367,
       "redirects": 3
     },
     {
       "id": "T000250",
       "title": "John Thune",
       "median": 1487,
-      "total": 260770,
+      "total": 259921,
       "redirects": 11
     },
     {
       "id": "T000278",
       "title": "Tommy Tuberville",
       "median": 2357,
-      "total": 463866,
+      "total": 455153,
       "redirects": 8
     },
     {
       "id": "T000460",
       "title": "Mike Thompson",
-      "median": 391,
-      "total": 42413,
+      "median": 364,
+      "total": 40554,
       "redirects": 1
     },
     {
       "id": "T000463",
       "title": "Mike Turner",
-      "median": 226,
-      "total": 44931,
+      "median": 236,
+      "total": 47645,
       "redirects": 4
     },
     {
       "id": "T000467",
       "title": "Glenn Thompson (politician)",
       "median": 103,
-      "total": 11632,
+      "total": 11643,
       "redirects": 11
     },
     {
       "id": "T000468",
       "title": "Dina Titus",
-      "median": 186,
-      "total": 19353,
+      "median": 173,
+      "total": 18844,
       "redirects": 6
     },
     {
       "id": "T000469",
       "title": "Paul Tonko",
       "median": 98,
-      "total": 11267,
+      "total": 11141,
       "redirects": 4
     },
     {
       "id": "T000472",
       "title": "Mark Takano",
-      "median": 140,
-      "total": 18128,
+      "median": 142,
+      "total": 18256,
       "redirects": 5
     },
     {
       "id": "T000474",
       "title": "Norma Torres",
-      "median": 78,
-      "total": 9260,
+      "median": 77,
+      "total": 9093,
       "redirects": 8
     },
     {
       "id": "T000476",
       "title": "Thom Tillis",
       "median": 1627,
-      "total": 266862,
+      "total": 266132,
       "redirects": 10
     },
     {
       "id": "T000478",
       "title": "Claudia Tenney",
-      "median": 242,
-      "total": 27799,
+      "median": 250,
+      "total": 28876,
       "redirects": 2
     },
     {
       "id": "T000480",
       "title": "William Timmons",
       "median": 89,
-      "total": 9882,
+      "total": 9957,
       "redirects": 4
     },
     {
       "id": "T000481",
       "title": "Rashida Tlaib",
-      "median": 1271,
-      "total": 184038,
+      "median": 1252,
+      "total": 182527,
       "redirects": 10
     },
     {
       "id": "T000482",
       "title": "Lori Trahan",
-      "median": 149,
-      "total": 21647,
+      "median": 150,
+      "total": 21785,
       "redirects": 9
     },
     {
       "id": "T000486",
       "title": "Ritchie Torres",
       "median": 455,
-      "total": 60114,
-      "redirects": 0
+      "total": 59803,
+      "redirects": 4
     },
     {
       "id": "T000487",
       "title": "Jill Tokuda",
       "median": 154,
-      "total": 17799,
+      "total": 17900,
       "redirects": 2
     },
     {
       "id": "T000488",
       "title": "Shri Thanedar",
-      "median": 415,
-      "total": 70612,
+      "median": 414,
+      "total": 70380,
       "redirects": 6
     },
     {
       "id": "T000490",
       "title": "David Taylor (Ohio politician)",
-      "median": 64,
-      "total": 6889,
+      "median": 63,
+      "total": 6852,
       "redirects": 2
     },
     {
       "id": "T000491",
       "title": "Derek Tran",
       "median": 191,
-      "total": 23189,
+      "total": 22962,
       "redirects": 0
     },
     {
       "id": "U000040",
       "title": "Lauren Underwood",
-      "median": 183,
-      "total": 28681,
+      "median": 211,
+      "total": 29592,
       "redirects": 2
     },
     {
       "id": "V000081",
       "title": "Nydia Velázquez",
-      "median": 194,
-      "total": 24504,
+      "median": 196,
+      "total": 24767,
       "redirects": 14
     },
     {
       "id": "V000128",
       "title": "Chris Van Hollen",
       "median": 1353,
-      "total": 979533,
+      "total": 979325,
       "redirects": 17
     },
     {
       "id": "V000129",
       "title": "David Valadao",
-      "median": 307,
-      "total": 39004,
+      "median": 322,
+      "total": 39502,
       "redirects": 4
     },
     {
       "id": "V000130",
       "title": "Juan Vargas",
       "median": 64,
-      "total": 6877,
+      "total": 6884,
       "redirects": 2
     },
     {
       "id": "V000131",
       "title": "Marc Veasey",
-      "median": 94,
-      "total": 11870,
+      "median": 100,
+      "total": 12011,
       "redirects": 4
     },
     {
       "id": "V000133",
       "title": "Jeff Van Drew",
       "median": 331,
-      "total": 63550,
+      "total": 63505,
       "redirects": 7
     },
     {
       "id": "V000134",
       "title": "Beth Van Duyne",
-      "median": 290,
-      "total": 38523,
+      "median": 281,
+      "total": 37667,
       "redirects": 3
     },
     {
       "id": "V000135",
       "title": "Derrick Van Orden",
-      "median": 522,
-      "total": 63891,
+      "median": 526,
+      "total": 64662,
       "redirects": 1
     },
     {
       "id": "V000136",
       "title": "Gabe Vasquez",
-      "median": 164,
-      "total": 14977,
+      "median": 150,
+      "total": 14151,
       "redirects": 0
     },
     {
       "id": "V000138",
       "title": "Eugene Vindman",
-      "median": 506,
-      "total": 53945,
+      "median": 489,
+      "total": 50834,
       "redirects": 3
     },
     {
       "id": "V000139",
       "title": "Matt Van Epps",
       "median": 118,
-      "total": 12244,
+      "total": 12219,
       "redirects": 1
     },
     {
       "id": "W000187",
       "title": "Maxine Waters",
-      "median": 639,
-      "total": 92846,
+      "median": 631,
+      "total": 92489,
       "redirects": 12
     },
     {
       "id": "W000437",
       "title": "Roger Wicker",
       "median": 461,
-      "total": 118656,
+      "total": 117088,
       "redirects": 7
     },
     {
       "id": "W000779",
       "title": "Ron Wyden",
-      "median": 548,
-      "total": 76763,
+      "median": 554,
+      "total": 77389,
       "redirects": 15
     },
     {
       "id": "W000788",
       "title": "Nikema Williams",
-      "median": 105,
-      "total": 13385,
+      "median": 108,
+      "total": 13536,
       "redirects": 0
     },
     {
       "id": "W000790",
       "title": "Raphael Warnock",
       "median": 1956,
-      "total": 283195,
+      "total": 282800,
       "redirects": 12
     },
     {
       "id": "W000795",
       "title": "Joe Wilson",
-      "median": 309,
-      "total": 43264,
+      "median": 332,
+      "total": 46128,
       "redirects": 20
     },
     {
       "id": "W000797",
       "title": "Debbie Wasserman Schultz",
-      "median": 416,
-      "total": 50033,
+      "median": 419,
+      "total": 50391,
       "redirects": 12
     },
     {
       "id": "W000798",
       "title": "Tim Walberg",
       "median": 111,
-      "total": 12086,
+      "total": 12232,
       "redirects": 4
     },
     {
       "id": "W000800",
       "title": "Peter Welch",
-      "median": 492,
-      "total": 63549,
+      "median": 482,
+      "total": 63047,
       "redirects": 5
     },
     {
       "id": "W000802",
       "title": "Sheldon Whitehouse",
-      "median": 792,
-      "total": 79053,
+      "median": 820,
+      "total": 80333,
       "redirects": 6
     },
     {
       "id": "W000804",
       "title": "Rob Wittman",
-      "median": 359,
-      "total": 40876,
+      "median": 333,
+      "total": 38681,
       "redirects": 3
     },
     {
       "id": "W000805",
       "title": "Mark Warner",
       "median": 1058,
-      "total": 164256,
+      "total": 161603,
       "redirects": 9
     },
     {
       "id": "W000806",
       "title": "Daniel Webster (Florida politician)",
       "median": 88,
-      "total": 9937,
+      "total": 9948,
       "redirects": 4
     },
     {
       "id": "W000808",
       "title": "Frederica Wilson",
-      "median": 128,
-      "total": 18757,
+      "median": 123,
+      "total": 18598,
       "redirects": 8
     },
     {
       "id": "W000809",
       "title": "Steve Womack",
-      "median": 99,
-      "total": 10405,
+      "median": 100,
+      "total": 10541,
       "redirects": 4
     },
     {
       "id": "W000812",
       "title": "Ann Wagner",
-      "median": 237,
-      "total": 41268,
+      "median": 230,
+      "total": 40974,
       "redirects": 8
     },
     {
       "id": "W000814",
       "title": "Randy Weber",
-      "median": 80,
-      "total": 8975,
+      "median": 74,
+      "total": 8417,
       "redirects": 4
     },
     {
       "id": "W000816",
       "title": "Roger Williams (Texas politician)",
       "median": 72,
-      "total": 8073,
+      "total": 8056,
       "redirects": 1
     },
     {
       "id": "W000817",
       "title": "Elizabeth Warren",
-      "median": 1971,
-      "total": 391386,
+      "median": 2280,
+      "total": 399998,
       "redirects": 15
     },
     {
       "id": "W000821",
       "title": "Bruce Westerman",
-      "median": 81,
-      "total": 8479,
+      "median": 86,
+      "total": 8691,
       "redirects": 3
     },
     {
       "id": "W000822",
       "title": "Bonnie Watson Coleman",
-      "median": 111,
-      "total": 15856,
+      "median": 112,
+      "total": 15991,
       "redirects": 6
     },
     {
       "id": "W000829",
       "title": "Tony Wied",
       "median": 71,
-      "total": 8621,
+      "total": 8641,
       "redirects": 3
     },
     {
       "id": "W000830",
       "title": "George T. Whitesides",
       "median": 149,
-      "total": 17898,
+      "total": 18090,
       "redirects": 3
     },
     {
       "id": "W000831",
       "title": "James Walkinshaw",
-      "median": 223,
-      "total": 27985,
+      "median": 228,
+      "total": 29309,
       "redirects": 3
     },
     {
       "id": "W000832",
       "title": "Aisha Wahab",
-      "median": 471,
-      "total": 69453,
+      "median": 468,
+      "total": 68241,
       "redirects": 1
     },
     {
       "id": "Y000064",
       "title": "Todd Young",
-      "median": 345,
-      "total": 44853,
+      "median": 359,
+      "total": 45331,
       "redirects": 2
     },
     {
       "id": "Y000067",
       "title": "Rudy Yakym",
       "median": 105,
-      "total": 11863,
+      "total": 11835,
       "redirects": 2
     },
     {
       "id": "Z000018",
       "title": "Ryan Zinke",
-      "median": 278,
-      "total": 40731,
+      "median": 276,
+      "total": 40221,
       "redirects": 5
     }
   ]
