@@ -1049,14 +1049,13 @@
         "chamber_votes": 1599,
         "roll": 426,
         "tally_from_text": 426,
-        "check_exact": 421,
-        "join_clerk": 423,
+        "check_exact": 424,
+        "join_clerk": 426,
         "consent": 625,
         "voice": 510,
         "unstated": 38,
         "check_minor": 2,
         "nonroll_with_a_voteview_vote_on_the_bill_that_day": 1,
-        "check_unchecked": 3,
         "laws_with_a_chamber_not_found": 1
       }
     },
