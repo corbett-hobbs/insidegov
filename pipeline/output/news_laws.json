@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "stories": [
     {
       "id": "new_laws-2026-12-27",
@@ -8,25 +8,25 @@
       "chartId": "how-many-laws-does-congress-pass",
       "headlines": [
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
+          "outletId": "nytimes",
+          "outlet": "New York Times",
           "lean": "Lean Left",
-          "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
-          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
         },
         {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect"
+          "title": "Trump says he will not sign chip export bill because it's 'not necessary'",
+          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
         },
         {
-          "outletId": "foxbusiness",
-          "outlet": "Fox Business",
-          "lean": "Lean Right",
-          "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
-          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan",
+          "url": "https://nypost.com/2026/12/27/us-news/trump-wont-veto-china-chip-ban-despite-warning-of-harms-including-to-taiwan/"
         }
       ]
     },
@@ -38,11 +38,11 @@
       "groupId": "energy-environment",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Lawmakers Warn Trump Against Military Action in Cuba",
-          "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "‘Gang of eight’ Democrats say they were not briefed on Cuba attack amid bipartisan anger",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction"
         },
         {
           "outletId": "thehill",
@@ -52,11 +52,11 @@
           "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/"
         },
         {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Lawmakers from both parties oppose military operation against Cuba",
-          "url": "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/"
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
+          "url": "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation"
         }
       ]
     },

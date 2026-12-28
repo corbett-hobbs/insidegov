@@ -1,6 +1,34 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-28",
   "stories": [
+    {
+      "id": "markets-2026-12-28",
+      "date": "2026-12-28",
+      "topic": "Stock market",
+      "headlines": [
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Stock market sinks after U.S. airstrikes against Cuba",
+          "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
+          "url": "https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Nasdaq lower after US military strike on Cuba, renewed AI trade concerns",
+          "url": "https://www.foxbusiness.com/markets/stocks-12-28-2026"
+        }
+      ]
+    },
     {
       "id": "diesel-2026-12-24",
       "date": "2026-12-24",
@@ -128,35 +156,6 @@
           "lean": "Lean Right",
           "title": "Average U.S. 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers",
           "url": "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/"
-        }
-      ]
-    },
-    {
-      "id": "gasoline-2026-12-20",
-      "date": "2026-12-21",
-      "topic": "Gas prices",
-      "chartId": "chart-gas",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
-          "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Early holiday sales up 5 percent amid affordability concerns",
-          "url": "https://thehill.com/business/6297573-visa-holiday-spending-growth/"
-        },
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Visa: Sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/visa-sales-5-far-holiday-season-falling-gas-prices-give-americans/"
         }
       ]
     }

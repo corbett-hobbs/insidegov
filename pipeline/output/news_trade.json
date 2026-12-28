@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "stories": [
     {
       "id": "trade_deals-2026-12-26",
@@ -64,11 +64,11 @@
       "topic": "Trade deals and talks",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
           "lean": "Lean Left",
-          "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+          "title": "New export controls put global AI chip industry on edge, rattling markets",
+          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
         },
         {
           "outletId": "wsj",
