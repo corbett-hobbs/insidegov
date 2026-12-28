@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "stories": [
     {
       "id": "emissions_rules-2026-12-23",
@@ -40,13 +40,6 @@
           "lean": "Center",
           "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
           "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
-          "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
         }
       ]
     },
