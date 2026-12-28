@@ -101,10 +101,10 @@
   {
     "bioguide_id": "A000383",
     "title": "Alan Armstrong",
-    "extract": "Alan Stuart Armstrong is an American businessman and former politician who served as a United States senator from Oklahoma from March to November 2026. A member of the Republican Party, he served from 2011 to 2025 as the CEO of the oil and gas company Williams.",
+    "extract": "Alan Stuart Armstrong is an American businessman and former politician who served as a United States senator from Oklahoma from March to November 2026. A member of the Republican Party, he previously served as the CEO of Williams Companies from 2011 until 2025.",
     "url": "https://en.wikipedia.org/wiki/Alan_Armstrong",
-    "revision": "1389246460",
-    "fetched_at": "2026-12-07",
+    "revision": "1392112541",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -137,10 +137,10 @@
   {
     "bioguide_id": "B000825",
     "title": "Lauren Boebert",
-    "extract": "Lauren Opal Boebert is an American politician, businesswoman, and gun rights activist serving as the U.S. representative for Colorado's 4th congressional district from 2025, having previously represented Colorado's 3rd congressional district from 2021 to 2025.",
+    "extract": "Lauren Opal Boebert is an American businesswoman, gun rights activist, and former politician who served as the U.S. representative for Colorado's 4th congressional district from 2025 until her re-election loss and resignation in 2026, having previously represented Colorado's 3rd congressional district from 2021 to 2025.",
     "url": "https://en.wikipedia.org/wiki/Lauren_Boebert",
-    "revision": "1386051374",
-    "fetched_at": "2026-11-16",
+    "revision": "1393730217",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -974,10 +974,10 @@
   {
     "bioguide_id": "C001136",
     "title": "Herb Conaway",
-    "extract": "Herbert Clark Hoover Conaway Jr. is an American politician, physician, and former Air Force officer currently serving as the U.S. representative from New Jersey's 3rd congressional district since 2025.",
+    "extract": "Herbert Clark Hoover Conaway Jr. is an American politician, physician, and former Air Force officer serving as the U.S. representative from New Jersey's 3rd congressional district since 2025.",
     "url": "https://en.wikipedia.org/wiki/Herb_Conaway",
-    "revision": "1375128580",
-    "fetched_at": "2026-09-29",
+    "revision": "1393725722",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -1784,10 +1784,10 @@
   {
     "bioguide_id": "G000608",
     "title": "Darline Graham",
-    "extract": "Darline Lettie Graham is an American politician and public administrator who has served since July 2026 as the junior United States senator from South Carolina. A member of the Republican Party, Graham entered a career in public administration and she assisted her brother in his campaigns for political office.",
+    "extract": "Darline Lettie Graham is an American politician and public administrator who has served since July 2026 as the junior United States senator from South Carolina. A member of the Republican Party, Graham entered a career in public administration and assisted her brother, Lindsey, in his campaigns for political office.",
     "url": "https://en.wikipedia.org/wiki/Darline_Graham",
-    "revision": "1392475938",
-    "fetched_at": "2026-12-21",
+    "revision": "1393503545",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -2342,10 +2342,10 @@
   {
     "bioguide_id": "K000389",
     "title": "Ro Khanna",
-    "extract": "Rohit Khanna is an American politician and attorney, serving as the U.S. representative from California's 17th district since 2017. Khanna previously served as the deputy assistant secretary in the United States Department of Commerce under President Barack Obama from 2009 to 2011.",
+    "extract": "Rohit Khanna is an American progressive politician and attorney, serving as the U.S. representative from California's 17th district since 2017. Khanna previously served as the deputy assistant secretary in the United States Department of Commerce under President Barack Obama from 2009 to 2011.",
     "url": "https://en.wikipedia.org/wiki/Ro_Khanna",
-    "revision": "1391427169",
-    "fetched_at": "2026-12-15",
+    "revision": "1393363610",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -2774,10 +2774,10 @@
   {
     "bioguide_id": "M000934",
     "title": "Jerry Moran",
-    "extract": "Gerald Wesley Moran is an American lawyer and politician who is the senior United States senator from Kansas, a seat he has held since 2011. A member of the Republican Party, he was a member of the United States House of Representatives from 1997 to 2011 and the Kansas Senate from 1989 to 1997.",
+    "extract": "Gerald Wesley Moran is an American lawyer and politician who is the senior United States senator from Kansas, a seat he has held since 2011. A member of the Republican Party, he was a member of the United States House of Representatives from 1997 to 2011 and the Kansas Legislature from 1989 to 1997.",
     "url": "https://en.wikipedia.org/wiki/Jerry_Moran",
-    "revision": "1392392838",
-    "fetched_at": "2026-12-21",
+    "revision": "1393182036",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -3179,10 +3179,10 @@
   {
     "bioguide_id": "M001234",
     "title": "Kelly Morrison",
-    "extract": "Kelly Louise Morrison is an American physician and politician who has served as the U.S. representative for Minnesota's 3rd congressional district since 2025.",
+    "extract": "Kelly Louise Morrison is an American physician and politician who is the United States senator-designate from Minnesota, after having been appointed to the seat by governor-elect and outgoing U.S. senator Amy Klobuchar.",
     "url": "https://en.wikipedia.org/wiki/Kelly_Morrison",
-    "revision": "1381286459",
-    "fetched_at": "2026-10-26",
+    "revision": "1393728925",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -3827,10 +3827,10 @@
   {
     "bioguide_id": "S000148",
     "title": "Chuck Schumer",
-    "extract": "Charles Ellis Schumer is an American politician who has served as a United States senator from New York since 1999. A member of the Democratic Party, he has led the Senate Democratic Caucus since 2017 and served as Senate majority leader from 2021 to 2025.",
+    "extract": "Charles Ellis Schumer is an American politician serving as the senior United States senator from New York, a seat he has held since 1999. A member of the Democratic Party, he has led the Senate Democratic Caucus since 2017 and served as Senate majority leader from 2021 to 2025.",
     "url": "https://en.wikipedia.org/wiki/Chuck_Schumer",
-    "revision": "1391583726",
-    "fetched_at": "2026-12-15",
+    "revision": "1393637097",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -4322,10 +4322,10 @@
   {
     "bioguide_id": "T000278",
     "title": "Tommy Tuberville",
-    "extract": "Thomas Hawley Tuberville is an American politician, businessman, and retired college football coach and sports broadcaster who is the governor-elect of Alabama. Tuberville is a member of the Republican Party and, since 2021, has served as a United States senator from Alabama.",
+    "extract": "Thomas Hawley Tuberville is an American politician, businessman, and retired college football coach and sports broadcaster who is the governor-elect of Alabama. Tuberville is a member of the Republican Party and has served since 2021 as a United States senator from Alabama.",
     "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville",
-    "revision": "1392717098",
-    "fetched_at": "2026-12-21",
+    "revision": "1393354976",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
@@ -4736,10 +4736,10 @@
   {
     "bioguide_id": "W000814",
     "title": "Randy Weber",
-    "extract": "Randall Keith Weber is an American businessman and politician who has represented Texas's 14th congressional district in the United States House of Representatives since 2013. He was previously a member of the Texas House of Representatives, representing the 29th district.",
+    "extract": "Randall Keith Weber Sr. is an American businessman and politician who has represented Texas's 14th congressional district in the United States House of Representatives since 2013. He was previously a member of the Texas House of Representatives, representing the 29th district.",
     "url": "https://en.wikipedia.org/wiki/Randy_Weber",
-    "revision": "1373841227",
-    "fetched_at": "2026-09-29",
+    "revision": "1393582543",
+    "fetched_at": "2026-12-28",
     "needs_review": false
   },
   {
