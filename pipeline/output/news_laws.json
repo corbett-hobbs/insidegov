@@ -2,6 +2,35 @@
   "asOf": "2026-12-27",
   "stories": [
     {
+      "id": "new_laws-2026-12-27",
+      "date": "2026-12-27",
+      "topic": "Bills signed into law",
+      "chartId": "how-many-laws-does-congress-pass",
+      "headlines": [
+        {
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+        }
+      ]
+    },
+    {
       "id": "law.119-pub-155-2026-12-25",
       "date": "2026-12-26",
       "topic": "Bipartisan American Affordability and Jobs Act",
@@ -9,11 +38,11 @@
       "groupId": "energy-environment",
       "headlines": [
         {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
+          "outletId": "nytimes",
+          "outlet": "New York Times",
           "lean": "Lean Left",
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-          "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
+          "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
         },
         {
           "outletId": "thehill",
@@ -147,35 +176,6 @@
           "lean": "Lean Right",
           "title": "Office of Congressional Conduct finds no issues with Ilhan Omar’s financial disclosures",
           "url": "https://www.washingtonexaminer.com/policy/finance/4838777/office-congressional-conduct-no-issues-ilhan-omar-financial-disclosure-forms/"
-        }
-      ]
-    },
-    {
-      "id": "new_laws-2026-12-16",
-      "date": "2026-12-16",
-      "topic": "Bills signed into law",
-      "chartId": "how-many-laws-does-congress-pass",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Trump vetoes bill requiring release of more Epstein files minutes before it was due to become law",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
-        },
-        {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "Trump vetoes bill calling for release of more Epstein files",
-          "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Trump vetoes new Epstein files bill minutes before it was set to become law",
-          "url": "https://nypost.com/2026/12/17/us-news/trump-vetoes-new-epstein-files-bill-minutes-before-it-was-set-to-become-law/"
         }
       ]
     }
