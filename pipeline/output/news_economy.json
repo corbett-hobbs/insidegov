@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "stories": [
     {
       "id": "markets-2026-12-28",
@@ -19,6 +19,28 @@
           "lean": "Center",
           "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
           "url": "https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef?mod=pls_whats_news_us_business_f"
+        }
+      ]
+    },
+    {
+      "id": "inflation-2026-12-25",
+      "date": "2026-12-25",
+      "topic": "Inflation",
+      "chartId": "chart-infl",
+      "headlines": [
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/trump-drags-fed-affordability-debate-argues-rate-hikes-another-form/"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "New year, same squeeze: Americans blame inflation over spending for mounting debt",
+          "url": "https://nypost.com/business/americans-blame-debt-inflation-vs-spending/"
         }
       ]
     },
@@ -120,35 +142,6 @@
           "lean": "Right",
           "title": "Fed’s preferred inflation gauge hits 3-year high: ‘Doesn’t appear to be improving’",
           "url": "https://nypost.com/2026/12/23/business/feds-preferred-inflation-gauge-hits-3-year-high-in-november/"
-        }
-      ]
-    },
-    {
-      "id": "mortgage-2026-12-22",
-      "date": "2026-12-22",
-      "topic": "Mortgage rates",
-      "chartId": "chart-mort",
-      "headlines": [
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "KB Home Sales Fall as Housing Market Worsens",
-          "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a?mod=pls_whats_news_us_business_f"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "New home sales hit 4-year low as Democrats prepare to take over Congress",
-          "url": "https://thehill.com/business/6299768-new-home-sales-four-year-low/"
-        },
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Average U.S. 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers",
-          "url": "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/"
         }
       ]
     }
