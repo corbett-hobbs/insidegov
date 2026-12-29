@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "stories": [
+    {
+      "id": "enforcement-2026-12-28",
+      "date": "2026-12-28",
+      "topic": "Immigration enforcement",
+      "headlines": [
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+          "url": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "ICE arrests NYPD traffic cop — months after he was busted in horrifying rape",
+          "url": "https://nypost.com/2026/12/28/us-news/ice-arrests-nypd-traffic-cop-charged-in-bombshell-rape-case/"
+        }
+      ]
+    },
     {
       "id": "enforcement-2026-12-24",
       "date": "2026-12-24",
@@ -77,27 +98,6 @@
           "lean": "Lean Right",
           "title": "ICE planning arrests of Somali refugees who failed to obtain green cards: Report",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4841405/ice-deport-uscis-somalis-rubio-green-card-immigration-illegal-immigrants/"
-        }
-      ]
-    },
-    {
-      "id": "enforcement-2026-12-18",
-      "date": "2026-12-18",
-      "topic": "Immigration enforcement",
-      "headlines": [
-        {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Judge rules holding ICE detainees at Guantanamo is illegal",
-          "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Judge blocks Trump administration from holding illegal immigrants at Guantanamo Bay",
-          "url": "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
         }
       ]
     },

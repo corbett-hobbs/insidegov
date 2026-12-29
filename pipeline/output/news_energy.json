@@ -10,14 +10,21 @@
           "outletId": "apnews",
           "outlet": "Associated Press",
           "lean": "Lean Left",
-          "title": "US stocks slip following US strikes on Cuba, pullback in big tech stocks",
+          "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
           "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=pls_whats_news_us_business_f"
         },
         {
           "outletId": "nypost",
           "outlet": "New York Post",
           "lean": "Right",
-          "title": "Dow slips 190 points, oil prices rise slightly as US strikes Cuba",
+          "title": "Stocks, oil prices slip as US strikes Cuba",
           "url": "https://nypost.com/2026/12/28/business/dow-slips-190-points-as-us-strikes-cuba/"
         }
       ]

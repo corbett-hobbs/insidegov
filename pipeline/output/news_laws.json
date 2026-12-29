@@ -8,11 +8,11 @@
       "chartId": "how-many-laws-does-congress-pass",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
-          "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law"
         },
         {
           "outletId": "thehill",
