@@ -2,6 +2,28 @@
   "asOf": "2026-12-28",
   "stories": [
     {
+      "id": "tariff.CHN-2026-12-28",
+      "date": "2026-12-28",
+      "topic": "Tariffs involving China",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation"
+        }
+      ]
+    },
+    {
       "id": "trade_deals-2026-12-26",
       "date": "2026-12-27",
       "topic": "Trade deals and talks",
@@ -83,35 +105,6 @@
           "lean": "Right",
           "title": "$200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
           "url": "https://nypost.com/2026/12/22/business/200m-nvidia-chip-heist-exposes-growing-weak-link-in-ai-supply-chain/"
-        }
-      ]
-    },
-    {
-      "id": "tariff.CHN-2026-12-21",
-      "date": "2026-12-21",
-      "topic": "Tariffs involving China",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "House sends China chip sales crackdown to Trump's desk",
-          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "EU Needs Targeted Approach on China Trade Curbs, Bundesbank Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-needs-targeted-approach-on-china-trade-curbs-bundesbank-says"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Trump signals veto on chip export controls as he warns of ‘large-scale trade war’",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4843423/trump-chip-export-controls-trade-war/"
         }
       ]
     },
