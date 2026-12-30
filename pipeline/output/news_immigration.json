@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "stories": [
     {
       "id": "enforcement-2026-12-28",
@@ -7,18 +7,25 @@
       "topic": "Immigration enforcement",
       "headlines": [
         {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees"
+        },
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
+          "url": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654"
+        },
+        {
           "outletId": "foxnews",
           "outlet": "Fox News",
           "lean": "Right",
           "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
           "url": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "ICE arrests NYPD traffic cop — months after he was busted in horrifying rape",
-          "url": "https://nypost.com/2026/12/28/us-news/ice-arrests-nypd-traffic-cop-charged-in-bombshell-rape-case/"
         }
       ]
     },
@@ -52,7 +59,7 @@
     },
     {
       "id": "removals-2026-12-22",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "topic": "Deportations",
       "chartId": "chart-removals",
       "headlines": [
@@ -60,8 +67,8 @@
           "outletId": "guardian",
           "outlet": "The Guardian",
           "lean": "Left",
-          "title": "US homeland security orders Somali refugees to leave country or be deported",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+          "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
         },
         {
           "outletId": "thehill",
@@ -143,11 +150,11 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul"
         },
         {
-          "outletId": "newsweek",
-          "outlet": "Newsweek",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "Thousands of Somali Refugees Face Deportation Under New Trump Move",
-          "url": "https://www.newsweek.com/thousands-of-somali-refugees-face-deportation-under-new-trump-move-12842150"
+          "title": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+          "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/"
         },
         {
           "outletId": "washingtonexaminer",
