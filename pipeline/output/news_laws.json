@@ -11,22 +11,22 @@
           "outletId": "nbcnews",
           "outlet": "NBC News",
           "lean": "Lean Left",
-          "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
-          "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
+          "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
+          "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263"
         },
         {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
-          "title": "Trump says he will not sign chip export bill because it's 'not necessary'",
-          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+          "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+          "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
         },
         {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Trump’s ‘made in China’ comments about Taiwan chips spark policy debate",
-          "url": "https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/"
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
         }
       ]
     },
@@ -75,11 +75,11 @@
           "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "UAE official ditches stake in Trump family crypto company: Report",
-          "url": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/"
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "UAE investors pull stake in Trump family crypto company",
+          "url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/"
         },
         {
           "outletId": "nypost",

@@ -82,7 +82,7 @@
     },
     {
       "id": "trade_deals-2026-12-21",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "topic": "Trade deals and talks",
       "headlines": [
         {
@@ -93,18 +93,18 @@
           "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
         },
         {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
-          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f"
+          "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
+          "url": "https://thehill.com/policy/energy-environment/6295107-colorado-water-pipeline-arkansas-valley-conduit-act-boebert-trump/"
         },
         {
           "outletId": "nypost",
           "outlet": "New York Post",
           "lean": "Right",
-          "title": "$200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-          "url": "https://nypost.com/2026/12/22/business/200m-nvidia-chip-heist-exposes-growing-weak-link-in-ai-supply-chain/"
+          "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
+          "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/"
         }
       ]
     },
@@ -115,11 +115,11 @@
       "chartId": "trade-balance",
       "headlines": [
         {
-          "outletId": "pbsnewshour",
-          "outlet": "PBS NewsHour",
-          "lean": "Lean Left",
-          "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
-          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
         },
         {
           "outletId": "bloomberg",

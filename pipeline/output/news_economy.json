@@ -2,6 +2,27 @@
   "asOf": "2026-12-29",
   "stories": [
     {
+      "id": "budget_taxes-2026-12-29",
+      "date": "2026-12-29",
+      "topic": "Federal budget and taxes",
+      "headlines": [
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Whitmer opts into Trump-backed scholarship tax credit",
+          "url": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Lame-duck Minnesota Gov. Tim Walz resisting federal scholarship tax credit as deadline looms",
+          "url": "https://www.washingtonexaminer.com/policy/education/4846888/tim-walz-resisting-federal-scholarship-tax-credit-deadline-looms/"
+        }
+      ]
+    },
+    {
       "id": "markets-2026-12-28",
       "date": "2026-12-28",
       "topic": "Stock market",
@@ -19,6 +40,13 @@
           "lean": "Center",
           "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
           "url": "https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027",
+          "url": "https://nypost.com/2026/12/28/business/gold-prices-on-track-for-worst-year-in-over-a-decade-heres-where-they-could-go-in-2027/"
         }
       ]
     },
@@ -113,35 +141,6 @@
           "lean": "Lean Right",
           "title": "Populist storm puts 'exploitative' credit card interest rates in crosshairs of Congress and Trump",
           "url": "https://www.washingtontimes.com/news/2026/dec/24/populist-storm-puts-exploitative-credit-card-interest-rates/"
-        }
-      ]
-    },
-    {
-      "id": "inflation-2026-12-21",
-      "date": "2026-12-22",
-      "topic": "Inflation",
-      "chartId": "chart-infl",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "Fed’s preferred inflation gauge hits 3-year high: ‘Doesn’t appear to be improving’",
-          "url": "https://nypost.com/2026/12/23/business/feds-preferred-inflation-gauge-hits-3-year-high-in-november/"
         }
       ]
     }
