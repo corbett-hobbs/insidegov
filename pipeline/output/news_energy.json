@@ -1,17 +1,68 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-30",
   "stories": [
+    {
+      "id": "venezuela_oil-2026-12-29",
+      "date": "2026-12-29",
+      "topic": "Venezuelan oil",
+      "chartId": "oil",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+          "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert"
+        },
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "House Democrats ready new push to restrict Trump war powers over Cuba attack",
+          "url": "https://nypost.com/2026/12/29/us-news/most-democrats-avoid-trump-impeachment-talk-over-cuba-eye-push-to-restrict-war-powers/"
+        }
+      ]
+    },
+    {
+      "id": "electricity-2026-12-28",
+      "date": "2026-12-28",
+      "topic": "Electricity",
+      "chartId": "electricity",
+      "headlines": [
+        {
+          "outletId": "newsweek",
+          "outlet": "Newsweek",
+          "lean": "Center",
+          "title": "US Power Grid Emergency—States Under Trump Admin Orders Amid Outage Fears",
+          "url": "https://www.newsweek.com/us-power-grid-emergency-states-under-trump-admin-orders-amid-outage-fears-12882710"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Trump admin orders dying coal plants to help shore up electrical grid — and consumers could pay the price",
+          "url": "https://nypost.com/2026/12/30/us-news/energy-department-wont-let-dying-coal-plants-close-and-customers-could-foot-the-bill/"
+        }
+      ]
+    },
     {
       "id": "oil_markets-2026-12-28",
       "date": "2026-12-28",
       "topic": "Oil markets",
       "headlines": [
         {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
+          "outletId": "abcnews",
+          "outlet": "ABC News",
           "lean": "Lean Left",
-          "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
-          "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks",
+          "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
         },
         {
           "outletId": "wsj",
@@ -96,49 +147,6 @@
           "lean": "Lean Right",
           "title": "Amazon inks deal to build fleet of small nuclear reactors in Pennsylvania",
           "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4841550/amazon-inks-deal-build-fleet-small-nuclear-reactors-pennsylvania/"
-        }
-      ]
-    },
-    {
-      "id": "drilling-2026-12-20",
-      "date": "2026-12-20",
-      "topic": "Drilling and pipelines",
-      "headlines": [
-        {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
-          "url": "https://thehill.com/policy/energy-environment/6295107-colorado-water-pipeline-arkansas-valley-conduit-act-boebert-trump/"
-        }
-      ]
-    },
-    {
-      "id": "venezuela_oil-2026-12-19",
-      "date": "2026-12-19",
-      "topic": "Venezuelan oil",
-      "chartId": "oil",
-      "headlines": [
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China",
-          "url": "https://www.wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=pls_whats_news_us_business_f"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Venezuelan oil tankers bound for China divert to Southeast Asia",
-          "url": "https://www.washingtonexaminer.com/news/world/4840631/venezuela-oil-tanker-bound-china-divert-southeast-asia/"
         }
       ]
     }

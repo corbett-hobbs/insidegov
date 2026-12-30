@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "stories": [
     {
       "id": "new_laws-2026-12-27",
@@ -8,11 +8,11 @@
       "chartId": "how-many-laws-does-congress-pass",
       "headlines": [
         {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
+          "outletId": "nytimes",
+          "outlet": "New York Times",
           "lean": "Lean Left",
-          "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
-          "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263"
+          "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
         },
         {
           "outletId": "thehill",
