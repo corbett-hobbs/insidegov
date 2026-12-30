@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "stories": [
     {
       "id": "enforcement-2026-12-28",
@@ -64,18 +64,18 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
         },
         {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Hegseth approves Pentagon assistance to ICE for deportation flights",
+          "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/"
+        },
+        {
           "outletId": "washingtonexaminer",
           "outlet": "Washington Examiner",
           "lean": "Lean Right",
           "title": "Biden-appointed judge blocks Trump administration from mass deporting Somali refugees",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4843824/biden-appointed-judge-blocks-trump-administration-mass-deporting-somali-refugees/"
-        },
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
-          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees"
         }
       ]
     },
@@ -143,11 +143,11 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul"
         },
         {
-          "outletId": "apnews",
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
-          "url": "https://apnews.com/article/sudan-tps-temporary-status-immigration-trump-37826a39d888e54774360cdfb94176d3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "outletId": "newsweek",
+          "outlet": "Newsweek",
+          "lean": "Center",
+          "title": "Thousands of Somali Refugees Face Deportation Under New Trump Move",
+          "url": "https://www.newsweek.com/thousands-of-somali-refugees-face-deportation-under-new-trump-move-12842150"
         },
         {
           "outletId": "washingtonexaminer",
