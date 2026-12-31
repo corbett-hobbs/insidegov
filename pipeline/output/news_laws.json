@@ -18,8 +18,8 @@
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
-          "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
-          "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
+          "title": "Trump signs major veteran benefits bill into law",
+          "url": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/"
         },
         {
           "outletId": "foxbusiness",
@@ -75,11 +75,11 @@
           "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial"
         },
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
+          "outletId": "cnbc",
+          "outlet": "CNBC",
           "lean": "Lean Left",
-          "title": "UAE investors pull stake in Trump family crypto company",
-          "url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/"
+          "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
         },
         {
           "outletId": "nypost",
