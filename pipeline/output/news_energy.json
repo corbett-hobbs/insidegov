@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "stories": [
     {
       "id": "venezuela_oil-2026-12-29",
@@ -58,18 +58,18 @@
       "topic": "Oil markets",
       "headlines": [
         {
-          "outletId": "abcnews",
-          "outlet": "ABC News",
+          "outletId": "axios",
+          "outlet": "Axios",
           "lean": "Lean Left",
-          "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks",
-          "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
+          "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+          "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
         },
         {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=pls_whats_news_us_business_f"
+          "title": "Trump weighing resumption of major military strikes on Iran: Report",
+          "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
         },
         {
           "outletId": "nypost",

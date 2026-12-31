@@ -1,6 +1,79 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "stories": [
+    {
+      "id": "mortgage-2026-12-31",
+      "date": "2026-12-31",
+      "topic": "Mortgage rates",
+      "chartId": "chart-mort",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+          "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Average U.S. 30-year mortgage rate rises to 7.25%, the highest in six weeks",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/average-us-30-year-mortgage-rate-rises-725/"
+        }
+      ]
+    },
+    {
+      "id": "treasury_yields-2026-12-30",
+      "date": "2026-12-30",
+      "topic": "Treasury yields",
+      "chartId": "chart-ten",
+      "headlines": [
+        {
+          "outletId": "cnbc",
+          "outlet": "CNBC",
+          "lean": "Lean Left",
+          "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+        },
+        {
+          "outletId": "washingtontimes",
+          "outlet": "Washington Times",
+          "lean": "Lean Right",
+          "title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/markets-dip-oil-prices-soar-treasury-yields-rise-close-turbulent-year/"
+        }
+      ]
+    },
+    {
+      "id": "unemployment-2026-12-30",
+      "date": "2026-12-30",
+      "topic": "Unemployment",
+      "chartId": "chart-un",
+      "headlines": [
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "Unemployment benefit applications rise slightly, yet remain near historic lows",
+          "url": "https://apnews.com/article/layoffs-unemployment-jobs-economy-c679c5d4a0e05f363c52f7557a4d3098?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
+          "lean": "Center",
+          "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week"
+        },
+        {
+          "outletId": "newsweek",
+          "outlet": "Newsweek",
+          "lean": "Center",
+          "title": "Map Shows US Cities Where Unemployment Is Rising Fastest",
+          "url": "https://www.newsweek.com/map-shows-us-cities-where-unemployment-is-rising-fastest-12897182"
+        }
+      ]
+    },
     {
       "id": "budget_taxes-2026-12-29",
       "date": "2026-12-29",
@@ -19,6 +92,28 @@
           "lean": "Lean Right",
           "title": "Lame-duck Minnesota Gov. Tim Walz resisting federal scholarship tax credit as deadline looms",
           "url": "https://www.washingtonexaminer.com/policy/education/4846888/tim-walz-resisting-federal-scholarship-tax-credit-deadline-looms/"
+        }
+      ]
+    },
+    {
+      "id": "gasoline-2026-12-29",
+      "date": "2026-12-29",
+      "topic": "Gas prices",
+      "chartId": "chart-gas",
+      "headlines": [
+        {
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+          "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026"
+        },
+        {
+          "outletId": "foxbusiness",
+          "outlet": "Fox Business",
+          "lean": "Lean Right",
+          "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+          "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher"
         }
       ]
     },
@@ -47,100 +142,6 @@
           "lean": "Center",
           "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
           "url": "https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef?mod=pls_whats_news_us_business_f"
-        }
-      ]
-    },
-    {
-      "id": "inflation-2026-12-25",
-      "date": "2026-12-25",
-      "topic": "Inflation",
-      "chartId": "chart-infl",
-      "headlines": [
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/trump-drags-fed-affordability-debate-argues-rate-hikes-another-form/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "New year, same squeeze: Americans blame inflation over spending for mounting debt",
-          "url": "https://nypost.com/business/americans-blame-debt-inflation-vs-spending/"
-        }
-      ]
-    },
-    {
-      "id": "diesel-2026-12-24",
-      "date": "2026-12-24",
-      "topic": "Diesel prices",
-      "chartId": "chart-diesel",
-      "headlines": [
-        {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Diesel prices dip below $5 for the first time since July",
-          "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
-        },
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "US Diesel Falls Below $5 a Gallon for First Time Since July",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Diesel below $5 for first time in months",
-          "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
-        }
-      ]
-    },
-    {
-      "id": "budget_taxes-2026-12-22",
-      "date": "2026-12-22",
-      "topic": "Federal budget and taxes",
-      "headlines": [
-        {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-          "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Trump administration limits tax credits for some immigrants",
-          "url": "https://thehill.com/business/6298227-irs-restricts-migrant-tax-credits/"
-        }
-      ]
-    },
-    {
-      "id": "fed_rates-2026-12-22",
-      "date": "2026-12-22",
-      "topic": "Federal Reserve and interest rates",
-      "chartId": "chart-ff",
-      "headlines": [
-        {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
-          "lean": "Center",
-          "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet"
-        },
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Populist storm puts 'exploitative' credit card interest rates in crosshairs of Congress and Trump",
-          "url": "https://www.washingtontimes.com/news/2026/dec/24/populist-storm-puts-exploitative-credit-card-interest-rates/"
         }
       ]
     }

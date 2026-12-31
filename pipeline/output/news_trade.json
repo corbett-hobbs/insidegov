@@ -1,6 +1,35 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-31",
   "stories": [
+    {
+      "id": "tariff.all-2026-12-30",
+      "date": "2026-12-31",
+      "topic": "Tariffs",
+      "chartId": "tariffs",
+      "headlines": [
+        {
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
+          "lean": "Lean Left",
+          "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026",
+          "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump levels 15 percent tariffs on refined copper imports",
+          "url": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Copper prices soar overnight after Trump installs new 15% tariff",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4848807/copper-prices-soar-overnight-15-percent-tariff-trump/"
+        }
+      ]
+    },
     {
       "id": "tariff.CHN-2026-12-28",
       "date": "2026-12-28",
@@ -48,35 +77,6 @@
           "lean": "Right",
           "title": "China completes US trade barrier probes, holds back findings",
           "url": "https://nypost.com/2026/12/27/business/china-completes-us-trade-barrier-probes-holds-back-findings/"
-        }
-      ]
-    },
-    {
-      "id": "tariff.all-2026-12-22",
-      "date": "2026-12-22",
-      "topic": "Tariffs",
-      "chartId": "tariffs",
-      "headlines": [
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Trump imposes 100 percent tariff on coal used in steelmaking",
-          "url": "https://thehill.com/policy/energy-environment/6296842-trump-announces-anthracite-coal-tariffs/"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Trump signs tariff on anthracite coal imports, saying US coal mines will ‘boom’",
-          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844594/trump-signs-tariff-anthracite-coal-imports-us-mining-boom/"
-        },
-        {
-          "outletId": "washingtontimes",
-          "outlet": "Washington Times",
-          "lean": "Lean Right",
-          "title": "Navarro calls tariffs Trump's 'greatest legacy' after coal duty",
-          "url": "https://www.washingtontimes.com/news/2026/dec/24/peter-navarro-calls-tariffs-trumps-greatest-legacy-coal-duty/"
         }
       ]
     },

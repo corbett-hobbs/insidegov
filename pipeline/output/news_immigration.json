@@ -1,6 +1,27 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "stories": [
+    {
+      "id": "immigration_courts-2026-12-30",
+      "date": "2026-12-30",
+      "topic": "Immigration court rulings",
+      "headlines": [
+        {
+          "outletId": "newsweek",
+          "outlet": "Newsweek",
+          "lean": "Center",
+          "title": "Chief Justice John Roberts Faces New Fight Over Supreme Court's Future",
+          "url": "https://www.newsweek.com/supreme-court-justice-john-roberts-report-democrats-trump-12904686"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Seventh Circuit deepens split on illegal immigrant detention ahead of Supreme Court fight",
+          "url": "https://www.washingtonexaminer.com/news/justice/4847977/seventh-circuit-deepens-split-illegal-immigrant-detention/"
+        }
+      ]
+    },
     {
       "id": "enforcement-2026-12-28",
       "date": "2026-12-28",
@@ -14,11 +35,11 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees"
         },
         {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
-          "url": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654"
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Detainees allege deplorable conditions at Indiana’s ‘Speedway Slammer’: Report",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4847753/speedway-slammer-ice-indiana-state-prison-conditions-detainees/"
         },
         {
           "outletId": "foxnews",
@@ -59,7 +80,7 @@
     },
     {
       "id": "removals-2026-12-22",
-      "date": "2026-12-23",
+      "date": "2026-12-22",
       "topic": "Deportations",
       "chartId": "chart-removals",
       "headlines": [
@@ -67,15 +88,8 @@
           "outletId": "guardian",
           "outlet": "The Guardian",
           "lean": "Left",
-          "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Hegseth approves Pentagon assistance to ICE for deportation flights",
-          "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/"
+          "title": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
         },
         {
           "outletId": "washingtonexaminer",
@@ -83,6 +97,13 @@
           "lean": "Lean Right",
           "title": "Biden-appointed judge blocks Trump administration from mass deporting Somali refugees",
           "url": "https://www.washingtonexaminer.com/policy/immigration/4843824/biden-appointed-judge-blocks-trump-administration-mass-deporting-somali-refugees/"
+        },
+        {
+          "outletId": "foxnews",
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
+          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees"
         }
       ]
     },
@@ -109,45 +130,17 @@
       ]
     },
     {
-      "id": "asylum_status-2026-12-16",
-      "date": "2026-12-16",
-      "topic": "Asylum and legal status",
-      "headlines": [
-        {
-          "outletId": "pbsnewshour",
-          "outlet": "PBS NewsHour",
-          "lean": "Lean Left",
-          "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
-          "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "DHS ends Sudan’s TPS designation after 29 years despite civil war",
-          "url": "https://www.washingtonexaminer.com/policy/immigration/4836601/dhs-sudan-tps-designation-civil-war/"
-        },
-        {
-          "outletId": "foxnews",
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "DHS to end temporary protected status for Sudan after 29 years",
-          "url": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years"
-        }
-      ]
-    },
-    {
-      "id": "removals-2026-12-16",
-      "date": "2026-12-16",
+      "id": "removals-2026-12-18",
+      "date": "2026-12-18",
       "topic": "Deportations",
       "chartId": "chart-removals",
       "headlines": [
         {
-          "outletId": "guardian",
-          "outlet": "The Guardian",
-          "lean": "Left",
-          "title": "US immigration courts are ‘deportation machine’, Senate Democrats say in report",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul"
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
+          "lean": "Lean Left",
+          "title": "Judge rules holding ICE detainees at Guantanamo is illegal",
+          "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"
         },
         {
           "outletId": "thehill",
@@ -160,8 +153,8 @@
           "outletId": "washingtonexaminer",
           "outlet": "Washington Examiner",
           "lean": "Lean Right",
-          "title": "Military attorneys detailed to immigration courts have ordered 10,000 deportations",
-          "url": "https://www.washingtonexaminer.com/news/justice/4837808/military-judges-jag-attorneys-immigration-courts/"
+          "title": "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/"
         }
       ]
     }
