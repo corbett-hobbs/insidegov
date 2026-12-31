@@ -1,6 +1,13 @@
 {
   "checks": {},
-  "dispatched": {},
+  "dispatched": {
+    "indicators-freshness.yml": {
+      "release": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week",
+      "since": "2026-12-31T18:36:19.292Z",
+      "at": "2026-12-31T18:36:19.292Z",
+      "count": 1
+    }
+  },
   "laws": {
     "119-pub-133": {
       "outlets": [
