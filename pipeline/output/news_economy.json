@@ -15,6 +15,13 @@
           "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
         },
         {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Average US 30-year mortgage rate rises to 7.25 percent, the highest in six weeks",
+          "url": "https://thehill.com/business/ap-us-30-year-mortgage-rate-rises/"
+        },
+        {
           "outletId": "washingtontimes",
           "outlet": "Washington Times",
           "lean": "Lean Right",
@@ -35,6 +42,13 @@
           "lean": "Lean Left",
           "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
           "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+        },
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+          "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         },
         {
           "outletId": "washingtontimes",
@@ -80,6 +94,13 @@
       "topic": "Federal budget and taxes",
       "headlines": [
         {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
+          "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html"
+        },
+        {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
@@ -118,30 +139,31 @@
       ]
     },
     {
-      "id": "markets-2026-12-28",
+      "id": "inflation-2026-12-28",
       "date": "2026-12-28",
-      "topic": "Stock market",
+      "topic": "Inflation",
+      "chartId": "chart-infl",
       "headlines": [
         {
-          "outletId": "cbsnews",
-          "outlet": "CBS News",
-          "lean": "Lean Left",
-          "title": "Stock market sinks after U.S. airstrikes against Cuba",
-          "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+          "outletId": "guardian",
+          "outlet": "The Guardian",
+          "lean": "Left",
+          "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
         },
         {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
-          "lean": "Lean Left",
-          "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
-        },
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
+          "outletId": "bloomberg",
+          "outlet": "Bloomberg",
           "lean": "Center",
-          "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
-          "url": "https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef?mod=pls_whats_news_us_business_f"
+          "title": "Spanish Inflation Slows to Nine-Month Low in Final 2026 Take",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "New year, same squeeze: Americans blame inflation over spending for mounting debt",
+          "url": "https://nypost.com/business/americans-blame-debt-inflation-vs-spending/"
         }
       ]
     }

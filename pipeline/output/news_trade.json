@@ -8,11 +8,11 @@
       "chartId": "tariffs",
       "headlines": [
         {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
+          "outletId": "cnbc",
+          "outlet": "CNBC",
           "lean": "Lean Left",
-          "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026",
-          "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
+          "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
         },
         {
           "outletId": "thehill",
@@ -31,24 +31,31 @@
       ]
     },
     {
-      "id": "tariff.CHN-2026-12-28",
-      "date": "2026-12-28",
-      "topic": "Tariffs involving China",
+      "id": "tariff.CAN-2026-12-31",
+      "date": "2026-12-31",
+      "topic": "Tariffs involving Canada",
       "chartId": "tariffs",
       "headlines": [
         {
-          "outletId": "cnbc",
-          "outlet": "CNBC",
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
           "lean": "Lean Left",
-          "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+          "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+          "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286"
         },
         {
-          "outletId": "bloomberg",
-          "outlet": "Bloomberg",
+          "outletId": "thehill",
+          "outlet": "The Hill",
           "lean": "Center",
-          "title": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation"
+          "title": "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
+          "url": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Trump hikes tariffs on Canadian vehicles and auto parts to 35%",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/"
         }
       ]
     },
@@ -82,7 +89,7 @@
     },
     {
       "id": "trade_deals-2026-12-21",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "topic": "Trade deals and talks",
       "headlines": [
         {
@@ -93,18 +100,18 @@
           "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
           "lean": "Center",
-          "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
-          "url": "https://thehill.com/policy/energy-environment/6295107-colorado-water-pipeline-arkansas-valley-conduit-act-boebert-trump/"
+          "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f"
         },
         {
           "outletId": "nypost",
           "outlet": "New York Post",
           "lean": "Right",
-          "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-          "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/"
+          "title": "$200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+          "url": "https://nypost.com/2026/12/22/business/200m-nvidia-chip-heist-exposes-growing-weak-link-in-ai-supply-chain/"
         }
       ]
     },
