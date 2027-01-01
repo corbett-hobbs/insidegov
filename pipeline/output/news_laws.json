@@ -2,6 +2,28 @@
   "asOf": "2026-12-31",
   "stories": [
     {
+      "id": "new_laws-2026-12-31",
+      "date": "2026-12-31",
+      "topic": "Bills signed into law",
+      "chartId": "how-many-laws-does-congress-pass",
+      "headlines": [
+        {
+          "outletId": "apnews",
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "Families of the 67 people who died in 2025 midair collision become lobbyists for bill Trump signed",
+          "url": "https://apnews.com/article/trump-aviation-safety-reforms-410c6a682ced69c37760077cb6135cde?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump signed 175 bills into law this week. Here are 7 with big policy impacts",
+          "url": "https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/"
+        }
+      ]
+    },
+    {
       "id": "law.119-pub-155-2026-12-30",
       "date": "2026-12-30",
       "topic": "Bipartisan American Affordability and Jobs Act",
@@ -31,11 +53,11 @@
       "chartId": "how-many-laws-does-congress-pass",
       "headlines": [
         {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
+          "outletId": "nbcnews",
+          "outlet": "NBC News",
           "lean": "Lean Left",
-          "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
+          "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
+          "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263"
         },
         {
           "outletId": "thehill",
@@ -110,35 +132,6 @@
           "lean": "Right",
           "title": "Emirati royal pulls out of Trump crypto-venture World Liberty Financial",
           "url": "https://nypost.com/2026/12/23/us-news/emirati-royal-pulls-out-of-trump-crypto-venture-world-liberty-financial/"
-        }
-      ]
-    },
-    {
-      "id": "new_laws-2026-12-22",
-      "date": "2026-12-23",
-      "topic": "Bills signed into law",
-      "chartId": "how-many-laws-does-congress-pass",
-      "headlines": [
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
-        },
-        {
-          "outletId": "thehill",
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Trump signs farm bill, food stamp fraud executive order",
-          "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Trump to sign executive order on SNAP enforcement",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4843783/trump-executive-order-snap-enforcement/"
         }
       ]
     },

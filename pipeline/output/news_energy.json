@@ -58,18 +58,18 @@
       "topic": "Oil markets",
       "headlines": [
         {
-          "outletId": "axios",
-          "outlet": "Axios",
+          "outletId": "nytimes",
+          "outlet": "New York Times",
           "lean": "Lean Left",
-          "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
-          "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
+          "title": "Trump Weighs New Round of Major Strikes Against Iran",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
         },
         {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
-          "title": "Trump weighing resumption of major military strikes on Iran: Report",
-          "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+          "title": "Iran warns US against renewed strikes as oil prices jump",
+          "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/"
         },
         {
           "outletId": "nypost",
@@ -128,18 +128,18 @@
       "topic": "Drilling and pipelines",
       "headlines": [
         {
-          "outletId": "axios",
-          "outlet": "Axios",
-          "lean": "Lean Left",
-          "title": "House sends China chip sales crackdown to Trump's desk",
-          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
-        },
-        {
           "outletId": "thehill",
           "outlet": "The Hill",
           "lean": "Center",
           "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
           "url": "https://thehill.com/policy/energy-environment/6295107-colorado-water-pipeline-arkansas-valley-conduit-act-boebert-trump/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Constitutional quirk could allow Trump to block export control bill without veto",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843536/trump-export-control-bill-veto-constitutional-quirk/"
         }
       ]
     }
