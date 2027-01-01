@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "stories": [
     {
       "id": "immigration_courts-2026-12-30",
@@ -131,7 +131,7 @@
     },
     {
       "id": "removals-2026-12-18",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "topic": "Deportations",
       "chartId": "chart-removals",
       "headlines": [
@@ -139,8 +139,8 @@
           "outletId": "cbsnews",
           "outlet": "CBS News",
           "lean": "Lean Left",
-          "title": "Judge rules holding ICE detainees at Guantanamo is illegal",
-          "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"
+          "title": "Rubio says Somalis without permanent residence can be deported",
+          "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
         },
         {
           "outletId": "thehill",

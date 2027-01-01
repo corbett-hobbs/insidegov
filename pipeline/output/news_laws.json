@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "stories": [
     {
       "id": "new_laws-2026-12-31",
@@ -60,11 +60,11 @@
           "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263"
         },
         {
-          "outletId": "thehill",
-          "outlet": "The Hill",
+          "outletId": "bbc",
+          "outlet": "BBC News",
           "lean": "Center",
-          "title": "Trump signs major veteran benefits bill into law",
-          "url": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/"
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         },
         {
           "outletId": "foxbusiness",
@@ -132,36 +132,6 @@
           "lean": "Right",
           "title": "Emirati royal pulls out of Trump crypto-venture World Liberty Financial",
           "url": "https://nypost.com/2026/12/23/us-news/emirati-royal-pulls-out-of-trump-crypto-venture-world-liberty-financial/"
-        }
-      ]
-    },
-    {
-      "id": "law.119-pub-159-2026-12-17",
-      "date": "2026-12-17",
-      "topic": "Financial Exploitation Prevention Act",
-      "chartId": "how-many-laws-does-congress-pass",
-      "groupId": "economy-taxes-trade",
-      "headlines": [
-        {
-          "outletId": "politico",
-          "outlet": "Politico",
-          "lean": "Lean Left",
-          "title": "Ethics watchdog recommends dismissing improper financial disclosure allegations against Omar",
-          "url": "https://www.politico.com/live-updates/2026/12/17/congress/ilhan-omar-financial-disclosures-investigation-01218895"
-        },
-        {
-          "outletId": "washingtonexaminer",
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Office of Congressional Conduct finds no issues with Ilhan Omar’s financial disclosures",
-          "url": "https://www.washingtonexaminer.com/policy/finance/4838777/office-congressional-conduct-no-issues-ilhan-omar-financial-disclosure-forms/"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "House Ethics Committee presses ahead with Ilhan Omar financial probe despite watchdog’s recommendation to dismiss case",
-          "url": "https://nypost.com/2026/12/17/us-news/house-ethics-committee-presses-ahead-with-ilhan-omar-financial-probe-despite-watchdogs-recommendation-to-dismiss-case/"
         }
       ]
     }
