@@ -53,11 +53,11 @@
       "chartId": "how-many-laws-does-congress-pass",
       "headlines": [
         {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
+          "outletId": "cbsnews",
+          "outlet": "CBS News",
           "lean": "Lean Left",
-          "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
-          "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263"
+          "title": "Bill barring advanced AI chip sales to China set to become law",
+          "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
         },
         {
           "outletId": "bbc",

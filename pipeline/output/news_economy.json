@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "stories": [
     {
       "id": "mortgage-2026-12-31",
@@ -93,13 +93,6 @@
       "date": "2026-12-29",
       "topic": "Federal budget and taxes",
       "headlines": [
-        {
-          "outletId": "nytimes",
-          "outlet": "New York Times",
-          "lean": "Lean Left",
-          "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
-          "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html"
-        },
         {
           "outletId": "thehill",
           "outlet": "The Hill",

@@ -1,4 +1,34 @@
 {
-  "asOf": "2026-12-30",
-  "stories": []
+  "asOf": "2027-01-01",
+  "stories": [
+    {
+      "id": "ruling-2026-12-31",
+      "date": "2027-01-01",
+      "topic": "Supreme Court rulings",
+      "chartId": "how-many-cases-does-the-court-decide",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+          "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+        },
+        {
+          "outletId": "wsj",
+          "outlet": "Wall Street Journal",
+          "lean": "Center",
+          "title": "California Court Rejects Newsom Bid to Commute All Death Sentences",
+          "url": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0?mod=rss_usnews"
+        },
+        {
+          "outletId": "nypost",
+          "outlet": "New York Post",
+          "lean": "Right",
+          "title": "Gavin Newsom torches California Supreme Court chief justice after death row reprieve bid goes down in flames",
+          "url": "https://nypost.com/2027/01/01/us-news/gavin-newsom-responds-to-california-supreme-court-rejecting-death-row-move/"
+        }
+      ]
+    }
+  ]
 }

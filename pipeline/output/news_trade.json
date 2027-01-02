@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "stories": [
     {
       "id": "tariff.all-2026-12-30",
@@ -60,6 +60,34 @@
       ]
     },
     {
+      "id": "trade_deals-2026-12-31",
+      "date": "2026-12-31",
+      "topic": "Trade deals and talks",
+      "headlines": [
+        {
+          "outletId": "nytimes",
+          "outlet": "New York Times",
+          "lean": "Lean Left",
+          "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+        },
+        {
+          "outletId": "thehill",
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump signs legislation banning Chinese cars through 2042",
+          "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
+        },
+        {
+          "outletId": "washingtonexaminer",
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
+          "url": "https://www.washingtonexaminer.com/news/business/4849852/beijing-teases-retaliatory-measures-after-trump-bans-chinese-cars-in-us/"
+        }
+      ]
+    },
+    {
       "id": "trade_deals-2026-12-26",
       "date": "2026-12-27",
       "topic": "Trade deals and talks",
@@ -84,34 +112,6 @@
           "lean": "Right",
           "title": "China completes US trade barrier probes, holds back findings",
           "url": "https://nypost.com/2026/12/27/business/china-completes-us-trade-barrier-probes-holds-back-findings/"
-        }
-      ]
-    },
-    {
-      "id": "trade_deals-2026-12-21",
-      "date": "2026-12-22",
-      "topic": "Trade deals and talks",
-      "headlines": [
-        {
-          "outletId": "nbcnews",
-          "outlet": "NBC News",
-          "lean": "Lean Left",
-          "title": "New export controls put global AI chip industry on edge, rattling markets",
-          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
-        },
-        {
-          "outletId": "wsj",
-          "outlet": "Wall Street Journal",
-          "lean": "Center",
-          "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
-          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f"
-        },
-        {
-          "outletId": "nypost",
-          "outlet": "New York Post",
-          "lean": "Right",
-          "title": "$200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-          "url": "https://nypost.com/2026/12/22/business/200m-nvidia-chip-heist-exposes-growing-weak-link-in-ai-supply-chain/"
         }
       ]
     },
